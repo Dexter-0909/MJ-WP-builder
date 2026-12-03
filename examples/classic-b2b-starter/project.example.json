@@ -36,11 +36,6 @@
   "disabledPlugins": [
     "advanced-custom-fields"
   ],
-  "acfPro": {
-    "archive": "vendor/acf-pro.zip",
-    "version": "6.8.9",
-    "sha256": "6dc25d3fe1b12b546bb64dd1ee8587f8da6293157dc7551634701fdc222c2725"
-  },
   "media": {
     "sources": []
   },

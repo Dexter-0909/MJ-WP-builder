@@ -2,7 +2,7 @@
 
 本文覆盖 Starter 的 Hostinger 部署、首次内容导入、上线验证和回滚。手动复制文件只作为应急方案；优先使用 Harness。
 
-> 当前 `--from-starter` 创建空内容、禁用 seed 的行业中性客户项目，并附 `site-plan.json` 与固定 ACF PRO 包。先补充经过核实的业务事实和内容，再运行 `plan inspect` / `plan sync`。Factory profile 与 Site copy 已在本地 WordPress 后台验证；每个客户站仍需独立验收。
+> 当前 `--from-starter` 创建空内容、禁用 seed 的行业中性客户项目，并附 `site-plan.json`。先补充经过核实的业务事实和内容，再运行 `plan inspect` / `plan sync`。Factory profile 与 Site copy 已在本地 WordPress 后台验证；每个客户站仍需独立验收。
 
 ## 前置条件
 
@@ -34,7 +34,7 @@ node /path/to/wordpress-build-skill/MJ-WP-builder.mjs --project . check
 
 ## 3. 配置目标站点
 
-在 `project.json` 填写真实标题与目标域名。SSH 由向导识别、创建账号级 key 并写入项目配置；常规流程不用手动填写连接字段。新 Starter 默认使用用户指定的 ACF PRO 包，正常建站无需额外输入激活码。只有用户明确要求安装 ACF 官方最新稳定版时，才从其 ACF 账户取得官方 ZIP，运行 `acf pro use --zip <absolute-path>` 切换并部署替换；之后请用户在目标站 ACF > Updates 登录并激活官方包。不要只在后台手动替换而不更新项目来源。
+在 `project.json` 填写真实标题与目标域名。SSH 由向导配置并回读。首次部署前，从 ACF 账户取得官方 ZIP，运行 `acf pro use --zip <absolute-path>` 将它私有接入项目，并在目标站按 ACF 的正常流程激活。
 
 确认：
 

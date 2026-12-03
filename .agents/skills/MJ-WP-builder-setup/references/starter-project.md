@@ -36,7 +36,7 @@ For every new inquiry site, hand off through Router to Content’s [forms contra
 
 Plugin baseline, version pins and official-package recovery belong to the [Setup plugin contract](plugins.md). Content's [content model](../../MJ-WP-builder-content/references/content-model.md) owns CPT/taxonomy/record planning.
 
-New source projects use the user-specified ACF PRO package at `vendor/acf-pro.zip` by default; ordinary setup does not ask the user to enter an activation key. Keep using it unless the user explicitly asks for the latest official ACF stable release. In that case, stage the official ZIP obtained from the user's ACF account with `acf pro use --zip <absolute-zip-path>`, deploy it to replace an older remote version, and have the user activate it in the WordPress admin. The deployment refuses to downgrade a newer remote package. Package behavior and feature-test scope are in `examples/classic-b2b-starter/vendor/README.md`; never copy account credentials into the shared Starter or Skill distribution.
+Before first preview or deployment, stage the official ACF PRO ZIP from the user’s ACF account with `acf pro use --zip <absolute-zip-path>`. Keep the archive and account information in private project storage. Use the normal ACF account flow for activation.
 
 ## 完整本地预览
 
@@ -64,7 +64,7 @@ node scripts/lab.mjs --project <客户项目目录> --port <空端口> --with-co
 
 后续普通重启不带 `--with-content`，保留编辑器修改。已经尝试过导入时，只有明确要覆盖本地编辑才带 `--with-content --replace-content`；已有成功导航默认保留，重建另带 `--with-nav`。失败的首次导入恢复仍会建立首次导航。先停止自己拥有的该项目预览进程再重启，不能同时写同一持久化数据库。媒体源文件按文件名stem引用，重复key拒绝；本地仅导入当前允许的图片/PDF/MP4，具体媒体渲染与上传能力仍需实际验收。
 
-本地默认请求 WordPress6.9 分支（允许6.9.x安全修订）/PHP8.3，同时写入Blueprint的 `preferredVersions`，站内实际版本回读到 `artifacts/environment.json`。可用 `--wp <版本> --php <版本>` 指定；明确指定WordPress三段版本时要求完全一致，`latest`不锁版本但仍回读。不一致时拒绝启动成功，也不自动降级已有核心。旧预览实际核心若不同，保留其数据，按实际版本显式选择或为新版本建立独立项目。需要认证REST读回时，使用 `node scripts/lab-wp.mjs --project <客户项目目录> <现有REST客户端命令>`；它读取该项目忽略目录内连接，只允许loopback，不是远端WP-CLI或部署工具，不输出应用密码。
+新建本地预览从官方获取最新稳定版 WordPress，默认 PHP 8.3，安装后在 `artifacts/environment.json` 回读实际版本。已有预览常规启动使用已安装的核心版本。可用 `--wp <版本> --php <版本>` 指定目标，核心不一致时停止启动并保留数据。升级已有预览前先备份，并在独立操作中升级核心和数据库。认证 REST 读回使用 `node scripts/lab-wp.mjs --project <客户项目目录> <现有 REST 客户端命令>`，该工具只连接 loopback，凭据保存在项目忽略目录。
 
 大表单（尤其嵌套 Repeater/Gallery）需核对 PHP 接收上限，不能把界面控件数量等同于实际提交变量数。本地默认在 PHP 首次请求前设置 `max_input_vars=5000`；可由 Agent 在启动命令加 `--max-input-vars <1000至100000的整数>`，按实际表单调整。`environment.json.phpIni.max_input_vars` 严格回读实际值，不一致则启动失败。保存验收仍须使用原生“更新”，确认保存完成、重开值保留，并比较其他 ACF、媒体与关联值；配置成功不能代替业务验收。
 

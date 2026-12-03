@@ -4,12 +4,13 @@ import {existsSync, readdirSync, readFileSync, statSync, writeFileSync} from 'no
 import {join, relative, resolve} from 'node:path';
 
 const root = resolve(process.cwd());
-const excluded = new Set(['node_modules', 'dist', '.lab', 'output', '.git', '.worktrees', '.sessions', 'coverage']);
+const excluded = new Set(['node_modules', 'dist', '.lab', 'output', '.git', '.worktrees', '.sessions', 'coverage', '.migration-capture', '.wordpress-builder']);
 const files = [];
 const walk = directory => {
   for (const entry of readdirSync(directory, {withFileTypes: true})) {
     if (excluded.has(entry.name)) continue;
     const absolute = join(directory, entry.name);
+    if (/^acf-pro\.zip$/i.test(entry.name)) throw new Error('ACF PRO ZIPs are project-private and cannot be distributed');
     if (entry.isSymbolicLink()) throw new Error(`Distribution cannot contain symlink: ${absolute}`);
     if (entry.isDirectory()) walk(absolute);
     else if (entry.isFile()) files.push(relative(root, absolute).replaceAll('\\', '/'));
@@ -27,7 +28,7 @@ const output = {
   productVersion: JSON.parse(readFileSync(join(root, 'package.json'), 'utf8')).version,
   upstreamProductVersion: '2.39.23',
   upstreamDistributionRevision: 17,
-  forkRevision: 1,
+  forkRevision: 2,
   sourceMainCommit: '1f6b17d12446c1243daf6d0bb7eb584f757c5490',
   scope: 'MJ-WP-builder fork distribution. The ZIP does not contain Git history, client data, credentials, or author runtime state.',
   fileCount: entries.length + 1,

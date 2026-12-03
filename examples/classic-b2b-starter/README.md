@@ -72,7 +72,7 @@ node scripts/lab.mjs --project ../projects/my-factory-site --port 9473
 
 按项目清单安装、启用并核对全部依赖，挂载本项目主题和业务插件。状态保存在项目 `.wordpress-builder/local/`；此入口不会自动导入内容，也不会将本地后台数据库修改自动复制到线上。首次发布须核对内容与配置来源；邮件送达另行验收。
 
-客户内容与媒体准备完成并启用 `seed.enabled` 后，在同一命令加 `--with-content` 执行本地导入，无需远端SSH。本地媒体ID与线上分开保存；普通重启保留后台编辑。已尝试导入的显式覆盖需 `--replace-content`，已有成功菜单重建再加 `--with-nav`。失败保留部分记录及附件，先检查回执再重试。默认请求WordPress6.9分支/PHP8.3，实际版本会回读；已有核心版本不同须保留数据并显式选择 `--wp`。完整操作和边界见 [本地预览合同](../../.agents/skills/MJ-WP-builder-setup/references/starter-project.md)。
+客户内容与媒体准备完成并启用 `seed.enabled` 后，在同一命令加 `--with-content` 执行本地导入，无需远端SSH。本地媒体ID与线上分开保存；普通重启保留后台编辑。已尝试导入的显式覆盖需 `--replace-content`，已有成功菜单重建再加 `--with-nav`。失败保留部分记录及附件，先检查回执再重试。新预览默认获取最新稳定的 WordPress 和 PHP 8.3，并回读实际版本。已有预览沿用其核心版本，升级前单独备份。完整操作和边界见 [本地预览合同](../../.agents/skills/MJ-WP-builder-setup/references/starter-project.md)。
 
 
 ```bash
@@ -137,7 +137,7 @@ Codex 自主使用已有浏览器工具核对原始 URL、实际视觉和后台�
 
 Tidio 接入由 Harness 现有 [Setup](../../.agents/skills/MJ-WP-builder-setup/references/plugins.md#tidio-live-chat)与 [Delivery](../../.agents/skills/MJ-WP-builder-delivery/references/release-verification.md#tidio-live-chat)负责：临时站可体验后主动引导账号连接，用户仅处理必要的本人确认，Codex 接续配置与验收。不需要逐页添加代码；保留主题全局 hook，不同时手工注入脚本。稍后开通可继续体验；换域名沿用同一 Project 并复核，代码更新保留绑定。插件免费安装与账户套餐分开，不自动购买，不替换已有表单或 Hostinger 邮件。
 
-用户指定的 `vendor/acf-pro.zip` 随 Starter 克隆，并在首次部署缺少 PRO 时安装；默认建站流程不要求用户另行输入激活码。默认继续使用该包，不主动提出版本替换。只有用户明确要求安装 ACF 官方最新稳定版时，才用其从 ACF 账户取得的官方 ZIP 执行 `acf pro use --zip <absolute-path>`，部署替换后由用户在 WordPress 后台登录 ACF 账户完成官方激活。当前 `npm run test:acf-pro:lab` 覆盖六类 PRO 能力：嵌套 Repeater 与设置、图库多图顺序和两种返回格式、多布局 Flexible Content 与嵌套 Repeater、Clone Group/前缀与 seamless、Options 主/子页保存回读、ACF Block v3 持久化内容及服务端渲染；运行环境为 WordPress Playground 7.1.2 / PHP 8.5.8。Hostinger clean-site 测试另确认了 Starter 实际 Gallery/Repeater 字段和后台编辑器；仍未穷举所有字段选项、后台交互或全部字段类型。需先启动仓库的 9462 本地实验站；结果写入忽略目录 `.lab/evidence/acf-pro/`。
+Classic Starter 使用 ACF PRO。首次预览或部署前，从 ACF 账户下载官方 ZIP 并私有接入项目。需要执行六类 PRO 能力探针时，使用实验站内已安装的同一份官方包运行 `npm run test:acf-pro:lab -- --zip <absolute-path>`，结果写入 `.lab/evidence/acf-pro/`。
 
 仅在用户明确要求安装 ACF 官方最新稳定版时，才从 ACF 账户取得官方 ZIP，并在初始化后的**客户项目**中切换来源：
 

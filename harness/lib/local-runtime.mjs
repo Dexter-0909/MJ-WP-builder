@@ -86,8 +86,17 @@ export async function bootLocalPhp({phpVersion, siteUrl, maxInputVars, onPHPInst
   });
 }
 
+/** Resolve the core once so the download and installed-version check use the same release. */
+export async function resolveLocalWordPressRelease(requested) {
+  const release = await resolveWordPressRelease(requested);
+  if (!/^\d+\.\d+(?:\.\d+)?$/.test(release.version)) {
+    throw new Error('Could not resolve a stable WordPress release for ' + requested);
+  }
+  return release;
+}
+
 /** Keep Playground's boot, mounts and Blueprint APIs; publish HTTP only after initialization. */
-export async function startLocalRuntime({versions, port, installed, blueprint, mounts, maxInputVars}) {
+export async function startLocalRuntime({release, port, installed, blueprint, mounts, maxInputVars}) {
   const siteUrl = `http://127.0.0.1:${port}`;
   const compiled = await compileBlueprintV1(blueprint);
   const phpVersion = compiled.versions.php;
@@ -102,7 +111,6 @@ export async function startLocalRuntime({versions, port, installed, blueprint, m
   try {
     let wordPressZip;
     if (!installed) {
-      const release = await resolveWordPressRelease(versions.wp);
       const response = await fetch(release.releaseUrl, {signal:globalThis.AbortSignal.timeout(120000)});
       if (!response.ok) throw new Error(`WordPress download failed: HTTP ${response.status}`);
       wordPressZip = new globalThis.File([await response.arrayBuffer()], 'wordpress.zip');

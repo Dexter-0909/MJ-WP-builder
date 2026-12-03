@@ -2,12 +2,13 @@ import {mkdirSync, writeFileSync, readFileSync, copyFileSync, existsSync, unlink
 import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {rankMathConfig, rankMathSetupPhp} from './seo.mjs';
-import {verifyAcfProProjectArchive} from './acf-pro.mjs';
+import {acfProSetupHint, verifyAcfProProjectArchive} from './acf-pro.mjs';
 import {gtranslateInitializationPhp} from './gtranslate.mjs';
 import {litespeedSetupPhp} from './litespeed.mjs';
 
 export function localPluginContract(project) {
   if (project.mode === 'external') throw new Error('Local provisioning requires a source project');
+  if (project.requiredPlugins.includes('advanced-custom-fields-pro') && !project.acfPro) throw new Error(acfProSetupHint);
   return project.requiredPlugins.map(slug => {
     const version = slug === 'advanced-custom-fields-pro' ? project.acfPro?.version : project.pluginVersions?.[slug];
     if (!/^[a-z0-9-]+$/.test(slug) || !/^\d+(\.\d+)+$/.test(version ?? '')) throw new Error(`Missing fixed plugin version: ${slug}`);

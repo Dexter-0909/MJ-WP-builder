@@ -5,7 +5,6 @@ import {existsSync, mkdirSync, readFileSync, readdirSync, realpathSync, writeFil
 import {join, relative, resolve} from 'node:path';
 import {checkAcfBinding, checkComponentDuplication, checkPageTemplates, checkStructure, checkUiComponentContracts} from '../harness/lib/quality.mjs';
 import {auditEditorPatterns} from '../harness/lib/editor-audit.mjs';
-import {verifyAcfProProjectArchive} from '../harness/lib/acf-pro.mjs';
 import {checkInquiryAttachmentSource} from '../harness/lib/inquiry-attachments.mjs';
 import {checkInquiryAttributionSource} from '../harness/lib/inquiry-attribution.mjs';
 
@@ -46,8 +45,9 @@ if (JSON.stringify(starterProject.pluginVersions) !== JSON.stringify(pluginVersi
 if (starterProject.seed?.enabled || starterProject.showroom || starterProject.routeCount) {
   throw new Error('Starter package must not enable a showroom seed or fixed route count');
 }
-if (!starterProject.requiredPlugins?.includes('advanced-custom-fields-pro')) throw new Error('Starter package must declare the pinned ACF PRO bundle');
-verifyAcfProProjectArchive(sourceRoot, starterProject);
+if (!starterProject.requiredPlugins?.includes('advanced-custom-fields-pro') || starterProject.acfPro) {
+  throw new Error('Starter must require ACF PRO and leave package selection to the project');
+}
 
 const forbidden = /cleanroom|Cleanroom|harness-cleanroom|novalux|NOVALUX|field_nova/;
 const rootFiles = new Set(['.gitignore', 'AGENTS.md', 'CUSTOMIZE.md', 'DEPLOY.md', 'DESIGN.md', 'README.md', 'REBUILD.md', 'project.example.json', 'site-plan.example.json']);
@@ -58,7 +58,7 @@ const allowed = {
   plugin: new Set(['.php', '.js', '.css']),
   scripts: new Set(['.php']),
   theme: new Set(['.php', '.css', '.js', '.svg', '.woff2', '.md', '.png', '.jpg', '.jpeg', '.webp', '.avif']),
-  vendor: new Set(['.zip', '.md']),
+  vendor: new Set(['.md']),
 };
 const files = [];
 const walk = relative => {
@@ -73,7 +73,7 @@ const walk = relative => {
     } else if (entry.isFile()) {
       const parts = path.split('/');
       const extension = path.slice(path.lastIndexOf('.'));
-      if (parts[0] === 'vendor' && !['vendor/acf-pro.zip', 'vendor/README.md'].includes(path)) {
+      if (parts[0] === 'vendor' && path !== 'vendor/README.md') {
         throw new Error(`Unexpected bundled vendor file: ${path}`);
       }
       const authorPortrait = path === 'plugin/assets/images/example-author.webp';

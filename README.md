@@ -1,6 +1,6 @@
 # MJ-WP-builder 用户版
 
-> **Fork 分发包**：本包基于授课老师授权改造的 `wordpress-builder-user-2.39.23-r17` 原包，保留原作者署名、上游来源与第三方许可声明。产品所有者已确认取得 ACF 官方书面商业捆绑授权，ACF PRO ZIP 随包提供；授权原件不随包嵌入，也不含任何激活码。详见 `FORK-NOTICE.md` 与 `examples/classic-b2b-starter/vendor/README.md`。
+> **Fork 分发包**。本包基于课程版 `wordpress-builder-user-2.39.23-r17`，保留原作者署名、上游来源与第三方许可声明。Classic Starter 使用 ACF PRO，首次预览或部署前请使用 [从 ACF 账户下载的官方插件 ZIP](examples/classic-b2b-starter/vendor/README.md)。
 
 **上游产品 2.39.23 · 上游分发修订 17 · Classic Starter 2.22.46**。让 Codex 使用可编辑的 WordPress 定制主题和询盘流程，创建并维护外贸 B2B 网站。
 
@@ -65,11 +65,11 @@ Codex会按[已有安装更新流程](.agents/skills/MJ-WP-builder-setup/referen
 
 - 五个完整 Skill、自有 Classic PHP Starter、业务插件、CPT/ACF 编辑模型及资源。
 - 询盘入库、归因、可选私有附件，以及邮件配置和验收流程。
-- 本地 WordPress 预览、SEO、备份、限定范围更新与恢复工具。
+- 本地 WordPress 预览（新预览从官方获取最新稳定版）、SEO、备份、限定范围更新与恢复工具。
 - Hostinger Managed WordPress 与 Hostinger Mail 工作流，以及按需使用的旧站接管/Block 专项能力。
 
 Starter 是可修改的技术示例，客户外观按选定设计实现。账户登录、付费选择和公网部署按具体任务处理。工具安装、网站完成和生产验收分别核对。
 
 使用细节见[用户手册](docs/HARNESS-GUIDE.md)，技术示例见[Starter说明](examples/classic-b2b-starter/README.md)。包身份、固定来源与保留范围见[发行清单](docs/DISTRIBUTION.json)。同产品版本仍可能有新的分发修订，升级应同时核对版本、修订和来源。
 
-本包身份为 `2.39.23-mj.1` / fork 修订 1，逐文件清单与 sha256 见[发行清单](docs/DISTRIBUTION.json)。升级时请同时核对产品版本、fork 修订与固定来源；优先复用已安装的完整用户包。当前树的 ZIP 不携带 Git 祖先历史。作者研发和旧测试站资料不随工具 ZIP 交付，客户自己的项目记录继续保留。
+本包身份为 `2.39.23-mj.2` / fork 修订 2，逐文件清单与 sha256 见[发行清单](docs/DISTRIBUTION.json)。升级时请同时核对产品版本、fork 修订与固定来源；优先复用已安装的完整用户包。当前树的 ZIP 不携带 Git 祖先历史。作者研发和旧测试站资料不随工具 ZIP 交付，客户自己的项目记录继续保留。

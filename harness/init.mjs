@@ -4,7 +4,6 @@ import {fileURLToPath} from 'node:url';
 import {dirname} from 'node:path';
 import {slug as projectSlugPattern, slugify} from './lib/config.mjs';
 import {initializeProjectWorkspace} from './lib/project-workspace.mjs';
-import {verifyAcfProProjectArchive} from './lib/acf-pro.mjs';
 import {attachmentFiles,defaultAttachmentContract} from './lib/inquiry-attachments.mjs';
 import {defaultAttributionContract} from './lib/inquiry-attribution.mjs';
 import {productPostTypeKey} from './lib/model-keys.mjs';
@@ -42,9 +41,7 @@ function scaffoldProject(root, {name, reference = referenceDir}) {
   if (!existsSync(join(reference, 'theme/functions.php')) || !existsSync(join(reference, 'plugin/site-model.php'))) {
     throw new Error(`PHP reference template not found: ${reference}`);
   }
-  const bundledAcf = JSON.parse(readFileSync(join(starterDir, 'project.example.json'), 'utf8')).acfPro;
   const pluginVersions = JSON.parse(readFileSync(resolve(moduleDir, '../config/wordpress-plugins.json'), 'utf8')).classicStarter.wordpressOrgVersions;
-  verifyAcfProProjectArchive(starterDir, {acfPro: bundledAcf});
   for (const relative of [defaultAttributionContract.module,defaultAttributionContract.script,...attachmentFiles]) {
     if (!existsSync(join(starterDir,'plugin',relative))) throw new Error(`Inquiry attribution source missing: ${relative}`);
   }
@@ -60,7 +57,6 @@ function scaffoldProject(root, {name, reference = referenceDir}) {
   mkdirSync(join(root, 'docs', 'media', 'products'), {recursive: true});
   mkdirSync(join(root, '.wordpress-builder'), {recursive: true});
   mkdirSync(join(root, 'vendor'), {recursive: true});
-  cpSync(join(starterDir, 'vendor/acf-pro.zip'), join(root, 'vendor/acf-pro.zip'));
   cpSync(join(starterDir, 'vendor/README.md'), join(root, 'vendor/README.md'));
 
   const themeSlug = `${slug}-theme`;
@@ -107,7 +103,6 @@ function scaffoldProject(root, {name, reference = referenceDir}) {
     requiredPlugins: ['advanced-custom-fields-pro', 'seo-by-rank-math', 'fluentform', 'fluent-smtp', 'classic-editor', 'google-site-kit', 'gtranslate', 'tidio-live-chat', 'litespeed-cache'],
     pluginVersions,
     disabledPlugins: ['advanced-custom-fields'],
-    acfPro: bundledAcf,
     seo: {initialIndexing: 'noindex'},
     ssh: undefined,
     hostinger: undefined,
@@ -132,8 +127,7 @@ function scaffoldStarter(root, {name, starter = starterDir, showroom = ''}) {
   if (!existsSync(join(sourceRoot, 'theme/style.css')) || !existsSync(join(sourceRoot, 'plugin/starter-model.php')) || !existsSync(join(sourceRoot, 'project.example.json'))) {
     throw new Error(`B2B starter template not found: ${sourceRoot}`);
   }
-  const starterContract = JSON.parse(readFileSync(join(sourceRoot, 'project.example.json'), 'utf8'));
-  verifyAcfProProjectArchive(sourceRoot, {acfPro: starterContract.acfPro});
+  if (existsSync(join(sourceRoot, 'vendor/acf-pro.zip'))) throw new Error('Use the current Starter without a bundled ACF PRO ZIP, then stage the official package per project');
 
   let fixture = null;
   let fixtureRoot = '';

@@ -41,7 +41,8 @@ export function prepareLocalContent(projectRoot, project, artifacts, {replaceCon
   return {mounts, step:{step:'runPHP', code:"<?php require '/wordpress/wp-load.php'; try { require '/artifacts/local-content.php'; } catch (Throwable $error) { echo $error->getMessage(); exit(1); }"}};
 }
 
-export function localRuntimeVersions({wp = '6.9', php = '8.3'} = {}) {
+export function localRuntimeVersions({wp, php = '8.3'} = {}, installedWordPress) {
+  wp ??= installedWordPress ?? 'latest';
   if (!/^(?:\d+\.\d+(?:\.\d+)?|latest)$/.test(wp) || !/^(?:7\.4|8\.[0-5]|latest)$/.test(php)) throw new Error('Invalid local WordPress/PHP version');
   return {wp, php};
 }
@@ -53,7 +54,7 @@ try {
 $requested = json_decode('${JSON.stringify(versions)}', true);
 $actual = ['wp' => get_bloginfo('version'), 'php' => PHP_VERSION, 'theme' => get_stylesheet(), 'isBlockTheme' => wp_is_block_theme(), 'permalinkStructure' => get_option('permalink_structure'), 'phpIni' => ['max_input_vars' => (int) ini_get('max_input_vars')], 'fixture' => true, 'requested' => $requested, 'checkedAt' => gmdate('c')];
 $wp_matches = $actual['wp'] === $requested['wp'] || (substr_count($requested['wp'], '.') === 1 && strpos($actual['wp'], $requested['wp'] . '.') === 0);
-if ($requested['wp'] !== 'latest' && !$wp_matches) throw new RuntimeException('Local WordPress version mismatch: requested ' . $requested['wp'] . ', actual ' . $actual['wp'] . '. Preserve this state; choose --wp with its actual version or a separate new project.');
+if ($requested['wp'] !== 'latest' && !$wp_matches) throw new RuntimeException('Local WordPress version mismatch: requested ' . $requested['wp'] . ', actual ' . $actual['wp'] . '. Preserve this state; restart without --wp or upgrade the existing local installation separately.');
 if ($requested['php'] !== 'latest' && strpos(PHP_VERSION, $requested['php'] . '.') !== 0) throw new RuntimeException('Local PHP version mismatch: requested ' . $requested['php'] . ', actual ' . PHP_VERSION);
 ${maxInputVars === undefined ? '' : `if ($actual['phpIni']['max_input_vars'] !== ${Number(maxInputVars)}) throw new RuntimeException('Local PHP max_input_vars mismatch');`}
 ${receipt ? "file_put_contents('/artifacts/environment.json', wp_json_encode($actual));" : ''}

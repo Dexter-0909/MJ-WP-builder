@@ -17,7 +17,7 @@ Starter is a working technical example for plugin setup, inquiry delivery and ed
 4. Rich category pages use `starter_category` content with a `product_collection` association and native publishing/templates. Read page-owned ACF through the category adapter; qualified `product_collection_{$term_id}` is only for unmigrated term archives. Preserve one public URL and saved empty/draft semantics.
 5. Use assigned page templates, not slug-bound `page-*.php` templates.
 6. Every editable ACF field needs a label, useful admin instructions and a valid location. Preserve the Starter's per-field REST audit metadata for public content; verify actual REST exposure separately from backend editability.
-7. The bundled ACF PRO package is the default for new Starter sites. Use its advanced fields when they fit the editing model, with a clear admin editing and server-rendering contract. Do not start a package replacement or official activation workflow unless the user explicitly requests the latest official ACF stable release.
+7. Use the official ACF PRO ZIP from the user’s ACF account. Stage it privately for the project before the first preview or deployment. Check field editing and frontend rendering after activation or replacement.
 8. Run `cms-audit` and `audit-fields` after changing content model:
    ```bash
    node /path/to/MJ-WP-builder.mjs --project <project> cms-audit

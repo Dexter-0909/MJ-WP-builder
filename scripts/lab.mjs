@@ -1,11 +1,11 @@
-import { mkdir, writeFile, access } from 'node:fs/promises';
+import {mkdir, readFile, writeFile, access} from 'node:fs/promises';
 import { resolve } from 'node:path';
 import {parseArgs} from 'node:util';
 import {loadProject, projectFile} from '../harness/lib/config.mjs';
 import {prepareLocalPlugins, prepareLocalSeo} from '../harness/lib/local-plugins.mjs';
 import {prepareLocalContent, localRuntimeVersions, localRuntimeCheckPhp} from '../harness/lib/local-content.mjs';
 import {localWordPressCoreStep} from '../harness/lib/wordpress-core.mjs';
-import {localMaxInputVars, startLocalRuntime} from '../harness/lib/local-runtime.mjs';
+import {localMaxInputVars, resolveLocalWordPressRelease, startLocalRuntime} from '../harness/lib/local-runtime.mjs';
 
 // Only creates a private local fixture. No customer credentials or production host changes.
 const {values} = parseArgs({options:{project:{type:'string'},port:{type:'string'},wp:{type:'string'},php:{type:'string'},'max-input-vars':{type:'string'},'with-content':{type:'boolean'},'replace-content':{type:'boolean'},'with-nav':{type:'boolean'}}});
@@ -13,7 +13,6 @@ const projectRoot = values.project ? resolve(values.project) : null;
 const project = projectRoot ? loadProject(projectRoot) : null;
 if (!values['with-content'] && (values['replace-content'] || values['with-nav'])) throw new Error('--replace-content/--with-nav require --with-content');
 if (values['with-content'] && !project) throw new Error('--with-content requires a customer --project');
-const versions = localRuntimeVersions(values);
 const maxInputVars = localMaxInputVars(values['max-input-vars']);
 const port = Number(values.port ?? 9462);
 if (!Number.isInteger(port) || port < 1024 || port > 65535) throw new Error('Invalid local port');
@@ -23,7 +22,17 @@ await mkdir(resolve(out, 'artifacts'), { recursive: true, mode: 0o700 });
 await mkdir(resolve(out, 'wordpress'), { recursive: true, mode: 0o700 });
 await mkdir(resolve(out, 'inquiry-private'), { recursive: true, mode: 0o700 });
 let installed = false;
-try { await access(resolve(out, 'wordpress/wp-load.php')); installed = true; } catch { /* First installation. */ }
+try { await access(resolve(out, 'wordpress/wp-load.php')); installed = true; }
+catch (error) { if (error.code !== 'ENOENT') throw error; }
+let installedWordPress;
+if (installed) {
+  const versionPhp = await readFile(resolve(out, 'wordpress/wp-includes/version.php'), 'utf8');
+  installedWordPress = versionPhp.match(/^\s*\$wp_version\s*=\s*['"]([^'"]+)['"]/m)?.[1];
+  if (!installedWordPress) throw new Error('Could not read the installed WordPress version; preserve this preview and inspect its core files.');
+}
+const requested = localRuntimeVersions(values, installedWordPress);
+const release = !installed || requested.wp === 'latest' ? await resolveLocalWordPressRelease(requested.wp) : null;
+const versions = release ? {...requested, wp:release.version} : requested;
 const bootstrap = `<?php
 require '/wordpress/wp-load.php';
 $user = get_user_by('login', 'admin');
@@ -64,7 +73,7 @@ if (project) {
 blueprint.steps.push({step:'runPHP', code:localRuntimeCheckPhp(versions, {receipt:true, maxInputVars})});
 await writeFile(resolve(out, 'blueprint.json'), JSON.stringify(blueprint, null, 2), { mode: 0o600 });
 console.log(`Starting ${project ? 'project preview with required plugins' : 'generic test fixture (not a Starter preview)'} at http://127.0.0.1:${port}; private state: ${out}`);
-const runtime = await startLocalRuntime({versions, port, installed, blueprint, maxInputVars, mounts:[
+const runtime = await startLocalRuntime({release, port, installed, blueprint, maxInputVars, mounts:[
   {hostPath:resolve(out, 'wordpress'), vfsPath:'/wordpress'},
   {hostPath:resolve(out, 'artifacts'), vfsPath:'/artifacts'},
   {hostPath:resolve(out, 'inquiry-private'), vfsPath:'/wordpress-builder-private'},

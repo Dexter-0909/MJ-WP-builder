@@ -1,14 +1,14 @@
 {
   "formatVersion": 2,
   "productName": "MJ-WP-builder",
-  "productVersion": "2.39.23-mj.1",
+  "productVersion": "2.39.23-mj.2",
   "upstreamProductVersion": "2.39.23",
   "upstreamDistributionRevision": 17,
-  "forkRevision": 1,
+  "forkRevision": 2,
   "sourceMainCommit": "1f6b17d12446c1243daf6d0bb7eb584f757c5490",
   "scope": "MJ-WP-builder fork distribution. The ZIP does not contain Git history, client data, credentials, or author runtime state.",
-  "fileCount": 662,
-  "totalBytes": 21897391,
+  "fileCount": 661,
+  "totalBytes": 12233040,
   "retainedSourceFiles": [
     ".agents/skills/MJ-WP-builder-content/SKILL.md",
     ".agents/skills/MJ-WP-builder-content/references/acf.md",
@@ -423,7 +423,6 @@
     "examples/classic-b2b-starter/theme/templates/products/simple.php",
     "examples/classic-b2b-starter/theme/templates/products/standard.php",
     "examples/classic-b2b-starter/vendor/README.md",
-    "examples/classic-b2b-starter/vendor/acf-pro.zip",
     "examples/starter-showrooms/excavator/category-example.json",
     "examples/starter-showrooms/excavator/category-image-prompts.json",
     "examples/starter-showrooms/excavator/category-list-products.json",
@@ -678,248 +677,248 @@
   "files": [
     {
       "path": ".agents/skills/MJ-WP-builder-content/SKILL.md",
-      "bytes": 6988,
-      "sha256": "c3cbb010568926d64883eb0d4f21ec62751b7903c14ef42a66aeba1511445678"
+      "bytes": 7060,
+      "sha256": "bd679e02a0ce43b6735a83cebf55cc0541158030909622c4cb7a86bbf08b254f"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-content/references/acf.md",
-      "bytes": 34461,
-      "sha256": "001d2846300009a32527104955c77c210757c193b528f0518efb827eab21594f"
+      "bytes": 34609,
+      "sha256": "e7f18ef463af6a7255af48218dae8ef6a2a7599e9688e53c0188f30984f04b6f"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-content/references/content-maintenance.md",
-      "bytes": 25043,
-      "sha256": "b7c195c476f23e132a482e5dc26100ce4b0a3e469114f1477efb57b9078ddd36"
+      "bytes": 25152,
+      "sha256": "3868d9bf53e169eb6d2fe1425341b765c8a777a0a86f0e0b6ee3250f295c985b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-content/references/content-model.md",
-      "bytes": 14053,
-      "sha256": "aa70f9a3d9e5d353950ccc621d56add1f13c51bc816717d77afeb14e2364b596"
+      "bytes": 14141,
+      "sha256": "db640cb1046dc6ce2f3d204731909276012254d38b9ed9da5bfc2c1b8033b758"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-content/references/forms.md",
-      "bytes": 32416,
-      "sha256": "cec17842e48c6eb37e497a4ad7fbaba259ae3047e2473fff10e90c1f501e30f5"
+      "bytes": 32577,
+      "sha256": "75b4a25e2697fffd983c64098b6a9be6f67178adfdefd0a5ba0acb1cc4c2dacc"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-content/references/media.md",
-      "bytes": 5281,
-      "sha256": "b0c08f4bd118bd030be22f3374d4a4ea80678c86e914bf53ec2125496ed01803"
+      "bytes": 5321,
+      "sha256": "5ef2fee4d56126e318712632a24dfb2357c4134b8dd1c283f502ca6b335d0eec"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-content/references/model-extension.md",
-      "bytes": 7380,
-      "sha256": "a45d030b59e2e5df80e04094ff09683b40ebcfff715d6047ccf48fabb586908e"
+      "bytes": 7420,
+      "sha256": "612e8972fe59ccc59fdb7d075453b0e1e280caaf800b56417f911eba690de1f6"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-content/references/navigation.md",
-      "bytes": 6135,
-      "sha256": "319f73daabb91192431859a05f9c6c06c57d42a745d46379f895d5b4bc85b4aa"
+      "bytes": 6204,
+      "sha256": "aaf44755042e058db3208dbf513e2609e8ad365ee8c9efcd101c786e970dbff2"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-content/references/pages-posts.md",
-      "bytes": 12937,
-      "sha256": "e5054fcdc8367cb19d185f0679dbba5c58e9fe784691e5a0fb1066146f4a047b"
+      "bytes": 13037,
+      "sha256": "56c75188397f45b61c4b2625c272a6dfe018e4b6eb235beec02b781464ebe405"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-content/references/search-quality.md",
-      "bytes": 8408,
-      "sha256": "0339553e1003ac6f3369ba15388896ba5fcca3be56fbe8cfd93d26cdd6cbdb8a"
+      "bytes": 8482,
+      "sha256": "c09d0863210656159b05c8e5d4249d417e096c587a9ca200921d4f26513b1e71"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-delivery/SKILL.md",
-      "bytes": 9714,
-      "sha256": "95cfb97b00cd3c480bce0c18185be65d9a48a644cea8e3d6fbfec88680c1d665"
+      "bytes": 9800,
+      "sha256": "baf2271190c3df1fddc6430cbbfed86ee030223369175e256e08f9e8ff8f289f"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-delivery/references/backup-rollback.md",
-      "bytes": 10224,
-      "sha256": "e814731d639bb3d4932bbd6becc0053853b8185911e3f91e8fd50ed18a8b6bde"
+      "bytes": 10270,
+      "sha256": "8ad676567aafe3127a7f11ad1f6fb636a5c66a716c771d856a6693111d1bf75a"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-delivery/references/deployment.md",
-      "bytes": 23155,
-      "sha256": "e73840a85f77b492ff3aece138ea941e1603de88d2628f4bb52e78a526e1a5be"
+      "bytes": 23242,
+      "sha256": "89061af2389aebe20bdef67e871f6ff29e596306f7001fb788d43b8e9b28419b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-delivery/references/incident-recovery.md",
-      "bytes": 10060,
-      "sha256": "25301cf8ea98eba628d4a7033db7569eae289f63dfb249d9f7396f676c4ebb74"
+      "bytes": 10117,
+      "sha256": "7febb0acf284e7b80e86dba147440127362bb1ce82b786dab15905a70cb57c08"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-delivery/references/indexing-release.md",
-      "bytes": 6055,
-      "sha256": "68ddf54f500e3b3420114b9bd8744e19efed2409c0c35b443b97a96ffc1fc2cc"
+      "bytes": 6097,
+      "sha256": "352c44df5a80175e5576c92fe3e56bae96d70a7c6533da23df1be46293a7271b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-delivery/references/local-checks.md",
-      "bytes": 4520,
-      "sha256": "2d80ad889d2d395bc666067dae55ed74fa66a1544928a749e057f8b29e46054c"
+      "bytes": 4545,
+      "sha256": "6bf1293472eff4742d0a63553412d587b78426676c4402e4faa1a8b3a22a7739"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-delivery/references/release-verification.md",
-      "bytes": 67059,
-      "sha256": "38a941c300a209bc43d431e71d5a3dfb214e93302f3f96661c2b74118f52ced7"
+      "bytes": 67345,
+      "sha256": "d8e74a7b31687e16745d47c6a19258fbf5a2b491374fd1ee2262f4fe2f74c634"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-delivery/references/seo-acceptance.md",
-      "bytes": 16478,
-      "sha256": "00360b3d4b812f348b918406b09ff530ded2ccc2cf6a9f2e70f6840e87cb8ce2"
+      "bytes": 16591,
+      "sha256": "592e311ebeb42fdd0619bdd33d631b0026012b4e804262c70d14065aad881595"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/SKILL.md",
-      "bytes": 11200,
-      "sha256": "385c397324cc8b12d073f7ebbcf2df6fb5384506852e87aed2fe8b558e6811cb"
+      "bytes": 11296,
+      "sha256": "4ad6e9d8c1d25d72502ce2cfe18c4ebafeade9b11828baccb57fb010d97dc48f"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/modules/wordpress-article/SKILL.md",
-      "bytes": 6682,
-      "sha256": "086323ae94b125651c8c0c6fc372dd21073ec1d06f44ce968e11730aa18f9619"
+      "bytes": 6732,
+      "sha256": "763128c88569d52d4ed9d55545b25c794121012c4a0abeed3456c1479a2a328a"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/modules/wordpress-industry-solution/SKILL.md",
-      "bytes": 6484,
-      "sha256": "a9b9717c69172c5675db5fb848311c4c42d6c78674f8b4b6240b767871f18aa0"
+      "bytes": 6542,
+      "sha256": "caff19855a5e507cf1525f5060d46496dfaab054254e498388b1693de159b2f8"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/modules/wordpress-product-category/SKILL.md",
-      "bytes": 11715,
-      "sha256": "cb3798ba3e2b2093a77ad78e7f02141acd6b566a747d7591da4841aff9260cc4"
+      "bytes": 11793,
+      "sha256": "d4b14d453775f238429a5833e1b06ae7b16da73847e7d7fb0ac6bdff9404f984"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/modules/wordpress-product-detail/SKILL.md",
-      "bytes": 6721,
-      "sha256": "c02e474dc129a599a7f701c2abfde5d886b4ef9046b79cca4cb77f2fa91d4697"
+      "bytes": 6775,
+      "sha256": "d339fc1e1c184526407850da0e8c8c7a57014f64742623b69ea58540ff64a0ac"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/references/accessibility.md",
-      "bytes": 1064,
-      "sha256": "6f399ba62abf931d8ddb32d7c28a13e83463f484ac65bf3eaf39519e3631fea7"
+      "bytes": 1082,
+      "sha256": "9edf68081961eb4a250fc563996ea05d96944285ce26802904f7c4e57e96a410"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/references/classic-design-history.md",
-      "bytes": 9123,
-      "sha256": "02d85f2eba35a8ac238a498f0d0557a36a3798a88395a3fe7a7a028b16d51693"
+      "bytes": 9189,
+      "sha256": "733985e89a5c9f81f2a6465d3ec85e1adde18d68f7561001cc7f63b5ff0603d9"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/references/component-contracts.md",
-      "bytes": 5988,
-      "sha256": "0f80591ee64a03b91c40268c54f4c28a47f21ea8e34a434003e3ecd0b3e1dd52"
+      "bytes": 6030,
+      "sha256": "f71ecd99436bee15100106891444cf333b701e50fe004d5797c8c6ff07294404"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/references/design-system-classic.md",
-      "bytes": 4548,
-      "sha256": "6945c6d6b5b2a84c7082805be701ac633f122ad259d91749e7304d38bae8356f"
+      "bytes": 4583,
+      "sha256": "68abc8c7f9f37276f6454b1d88f39d85016dd87377ed0878eccb099d63f43ab0"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/references/design-system.md",
-      "bytes": 8727,
-      "sha256": "7695e5d6b636a0ec77112c31a86a468aba4d22604ac7a94b7bcd16a57b21e96c"
+      "bytes": 8890,
+      "sha256": "475b3b9083d9b7eee64658ee6067c3475c918c3bdd0fb62edb7b7c61a7a31d7d"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/references/navigation.md",
-      "bytes": 14542,
-      "sha256": "ccdc39cb76076c52e020612dac06162c08db2b35da2effa74fd52f27f16267a5"
+      "bytes": 14627,
+      "sha256": "983e4b13b465f27d11d3d14c4598a7e67e62d587e8079fd44a1fabb43ff126d6"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/references/page-architecture.md",
-      "bytes": 7963,
-      "sha256": "1f17797b397984f3449b46151db2d4a7192f3c578f05edd9104a180ace1321df"
+      "bytes": 8017,
+      "sha256": "e5aaba0ebc0624dc470853f46d4b0417496b2d4e5bf04e9e361be905ddd4944b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/references/page-template-acf.md",
-      "bytes": 39313,
-      "sha256": "f13b258692b64f77652ff30579b85413988daf37579c7c92fa713e81cffc3458"
+      "bytes": 39561,
+      "sha256": "1d82dc836187bc87df9d76081bd65961c7df50d028fd83524707fe2a0c35718a"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/references/reference-site.md",
-      "bytes": 4710,
-      "sha256": "dcdee14eff57d72212e3dc653fd64c369f8bbddbbba7c282b67cf922f517171d"
+      "bytes": 4747,
+      "sha256": "16cb8ea799b424163413503ed2961e9f446bc49f7344c409480445f2e9403d7d"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-design/references/theme-code.md",
-      "bytes": 5170,
-      "sha256": "ae2487d863e8ff60eb85aef5cdefdba6d4a3d294658b9ac0b6e0233d46bdbfa5"
+      "bytes": 5203,
+      "sha256": "7c046f2ea31cd01d1cfa3a1fe0a2777c5695ba34a476a849576faf1f60a47fe6"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-setup/SKILL.md",
-      "bytes": 11567,
-      "sha256": "40eee80f9225ab470371c3a896e8c5dceb16dfceeaddba05afa636d59af232f7"
+      "bytes": 11658,
+      "sha256": "e1e865954782d4317fbb85ae55fde15faedac4f3f63bdc295d4b0c03a35884fc"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-setup/references/account-ssh-key.md",
-      "bytes": 953,
-      "sha256": "aab55371002f34a26277332cfc905c33acfb085886b345a6a99d5c688e771860"
+      "bytes": 968,
+      "sha256": "d5063ffcf892c9b77b255d52ba120ffe5a35bf50f376b412c39dd14f408aa9bf"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-setup/references/builder-core.md",
-      "bytes": 2590,
-      "sha256": "f73d358d1ec4b670fd3c25498c76d69a1fdbd00908cf45a59bef45868a405e45"
+      "bytes": 2658,
+      "sha256": "deefcf0f7c1e62e96242c69e3e64f8bb15a6a46194f9eabdfe46da5f06158861"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-setup/references/email-setup.md",
-      "bytes": 35255,
-      "sha256": "d80e3eba2e49f058312b4217321b5c53e24ee373a6ae12316e23065e259e8b96"
+      "bytes": 35456,
+      "sha256": "f98cf8ff8124bbad6c3e59e3d5a61216a91b79eabe7931d2cdad91a6f4658a0e"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-setup/references/environment.md",
-      "bytes": 16228,
-      "sha256": "00da5cbdc02b69543d0fb52c91c19d2729968db78c266412dfd3c426bd91c237"
+      "bytes": 16277,
+      "sha256": "ac768bab2b551094deda9183ec21fdfdf0e86b81303ac29e14f9d689adf7920a"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-setup/references/external-adoption.md",
-      "bytes": 910,
-      "sha256": "7a12d1e1a2406af7e7cc52e084262a29fadcebc3d4cba5c0dff2f77370194a3f"
+      "bytes": 925,
+      "sha256": "13f7c504ba9c42c5569fda0bc90fc055adb0f39e95a4bd51e895456f6a220ebb"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-setup/references/hostinger-account.md",
-      "bytes": 23021,
-      "sha256": "bd5cbb0a9f3f724371fea48a70adf8dc7db603fdab2a6768fe16d65e72e5d63f"
+      "bytes": 23155,
+      "sha256": "3aada301c0995ae0f57fb97873dd328d9927b5a5cdeede6213dc9a5f973dd3ac"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-setup/references/multilingual.md",
-      "bytes": 26994,
-      "sha256": "6c7e7a4142b706e5f635d0762e559c527b905c3330c4c7dd514d7e6f90db4394"
+      "bytes": 27156,
+      "sha256": "dac1634d0a07ffc00a2a853cfed46873f5f085816c95f1b54a2a70810e6f8fa6"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-setup/references/plugins.md",
-      "bytes": 27193,
-      "sha256": "e397171c7f82da14a9b4c58b18e060ea4b1cec821dc1df6d21e2ee9fd260a853"
+      "bytes": 26637,
+      "sha256": "b39420c2e21bfefbfb317189a34c833fb20cd6eff73d92d655f6fcff5f261872"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-setup/references/project-agents.md",
-      "bytes": 11284,
-      "sha256": "09c80a582ea24917750b67d2bc0aaba00de3f4eeaee20a1af250816acdf22812"
+      "bytes": 11354,
+      "sha256": "859a2d78f20ba2b0971a007b322b4d89aeda846dbacf082da86277093cc600d4"
     },
     {
       "path": ".agents/skills/MJ-WP-builder-setup/references/starter-project.md",
-      "bytes": 13280,
-      "sha256": "97a0b1428df5ea19c824dd87e0b712609d05538cc9e14ff6f3ba9ff8c239490f"
+      "bytes": 12725,
+      "sha256": "071ef76724b074fe9207fc636bb32bb3d9c8a0d6801a3a5ed071335ac3d4aa3c"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/SKILL.md",
-      "bytes": 14631,
-      "sha256": "fbe66e0ae72eb86dc7af26c4f0bebe05c8b5fba55918eb201607d09e6dbb0f19"
+      "bytes": 14716,
+      "sha256": "6642bd8e8c92ed0b70aabfcc9312703356e7ad5b2b046f1d46f1b588120d5cb1"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/THIRD_PARTY_LICENSES.md",
-      "bytes": 24032,
-      "sha256": "6bbd505012665024d6899af92138153eace1f697c981b452f7a5f40a6edc2e1d"
+      "bytes": 24057,
+      "sha256": "a4c8b19048df4708e992db89c181d4d7bbcf7924e55aa5abd4dddcf6b4faf5ba"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/agents/openai.yaml",
-      "bytes": 320,
-      "sha256": "3cece530f0468b1e2205e76dbf783494904e29c3efb7e977ef66661c376fc043"
+      "bytes": 324,
+      "sha256": "8854733783990dc4753ac955ccb9cd64c318dff330891ec11155527353cf9444"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/README.md",
-      "bytes": 1765,
-      "sha256": "c5e65c2a041e689f5ab9ce87a0011a031c618c5204723ee6b963ba9ead9989db"
+      "bytes": 1778,
+      "sha256": "c34c636c2bba3b1d2aec235c1a7d9e93c35594b437074edf4004c518d8ae44fd"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/manifest.json",
-      "bytes": 5214,
-      "sha256": "6dd29dd636d090cd0d635418f3fecbe81ffbe7923891753cf4105aeb98537f16"
+      "bytes": 5268,
+      "sha256": "0a8781d34048a8af48fde4a960c7b58a93fb1f245998231a852f4c86dec22f24"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/assets/editor.js",
@@ -928,88 +927,88 @@
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/blocks.php",
-      "bytes": 4820,
-      "sha256": "e42dc3f4cb21dc62ae5fb125cc01b28aa0d8f46ecc8c6097eaa139e9598f15d7"
+      "bytes": 4861,
+      "sha256": "0df91569717b826afb6d4697090eb3430f5c361e53511264293cf1d34484b988"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/blocks/application-links/block.json",
-      "bytes": 251,
-      "sha256": "0141c015ffaedaeb2884eb1b31e51145ba79bd0c7d976becc57870fac3437e84"
+      "bytes": 264,
+      "sha256": "492b153bc88eb6cfb461db11868c6cc3ad2f0690fbefc12372c24eb287342391"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/blocks/breadcrumbs/block.json",
-      "bytes": 237,
-      "sha256": "bcb8b89cca8d31f3280e60617d19fc0664ce7ff130d9ffee52f60535f68fb042"
+      "bytes": 250,
+      "sha256": "a378a12b871a59c60560fb5edf4f922de04e732918cd82f039c61196817faf64"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/blocks/category-controls/block.json",
-      "bytes": 323,
-      "sha256": "e8618b034030d0a9c7a957fa673a6ce026a569b816cafd3e3566294346c8c708"
+      "bytes": 338,
+      "sha256": "3bf599c51c2f30a47da0d9526023e44477cb6f15a0e9394787888b7cac86d91e"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/blocks/enquiry-form/block.json",
-      "bytes": 313,
-      "sha256": "8f89b8a405be4facd5742080b50a2e29d4def2cddf65df1b3ed2851386fa3c8a"
+      "bytes": 328,
+      "sha256": "5b12d0c411e7752b899bc5be1acf16448909f7045efd23f77cd5857d27a7c580"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/blocks/home-families/block.json",
-      "bytes": 315,
-      "sha256": "ca7f439379e76dfafc0a07346ecb2e2b53b7324ba7cdb9d737d6702c14167934"
+      "bytes": 330,
+      "sha256": "db5cd887368dddf5de1276c0e256d1c2188e7ac4ee4a06dc4167901a242c93dd"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/blocks/product-cta/block.json",
-      "bytes": 311,
-      "sha256": "c27b182022144a739355cad134445ba4cd526a0d686f4ab322c6e043e209d692"
+      "bytes": 326,
+      "sha256": "17532e1f2a087dc7b5ef9ef46ef9a2dc2094b419b8f69d94c7553cec59e90d3e"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/blocks/product-facts/block.json",
-      "bytes": 239,
-      "sha256": "6cf9bacb24a8de0f4d2f5958f71f7fcc2342acd5fd820f76c0752f23e7d3ca74"
+      "bytes": 252,
+      "sha256": "cffb48b32a3d801fa29020de7fd5b4302b630125d0a79bca91d45c0838b09aa1"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/blocks/related-products/block.json",
-      "bytes": 246,
-      "sha256": "a6a55dcaf72d2dccbdb5841f16db7c29a9bed8ab7db599c74ead201e90d1c2d3"
+      "bytes": 259,
+      "sha256": "ea870fa5f2e6a3ffdfd4a81ceeafa740e2026fda7ce20832c1c2eef9b47f7c33"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/blocks/specifications/block.json",
-      "bytes": 496,
-      "sha256": "9e0b7f39af488e5604eab8d32b49541179a235a93990546887391489c0ed2ae0"
+      "bytes": 521,
+      "sha256": "a4d649b9208c3bee3e1df54990a023451ecdd3e4233467607c1b8fbd4610e8d6"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/inquiry.php",
-      "bytes": 1292,
-      "sha256": "d9dcb17f47d19f9eb6ad949dba588d7a952d6092d5f757246c158ee64d8dd222"
+      "bytes": 1307,
+      "sha256": "2a3378e0a287e4216f8104b376559b0b17d2566fe8ba78ddd467a0d120bc71c3"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/seo.php",
-      "bytes": 1013,
-      "sha256": "c08eb2fc7cf91d1a712ae36bdf78cf0fb0ef0f7e341cf17c6240cecb22464913"
+      "bytes": 1036,
+      "sha256": "2e729708b7002e26a05044aded74dd65606725e6f458efe056f4c1609a78fb12"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/settings.php",
-      "bytes": 1222,
-      "sha256": "f2f697445227a1896b88c5ea7dca2f3a8e9f314c505598295c6a80ec9286f9e1"
+      "bytes": 1243,
+      "sha256": "b37af863439ee1607a6fc63d8fda324c95d4a32a52c11562cb0084fffb2896eb"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/site-model.php",
-      "bytes": 4499,
-      "sha256": "21bc618f2ccc3e0dcc6fbeb340f96744de8c9eeb3b5007b44160a1a0989a9ebd"
+      "bytes": 4551,
+      "sha256": "a06a26696b67d3387e93cc834f4858980a9a2ac4e83ca2cb5dfbce75efeb5c68"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/plugin/view.php",
-      "bytes": 2573,
-      "sha256": "af5d6dd09344b7daee6ccbf1cb0ec1ac70e6bef52bd90d1baf37b9054e39dd36"
+      "bytes": 2596,
+      "sha256": "86395051f225f993fdad320992eb4b11a4e2004d0f496608d1be0c21d389db8a"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/assets/fonts/OFL-body.txt",
-      "bytes": 4387,
-      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+      "bytes": 4480,
+      "sha256": "4b8929f05a122b7abb9059501dc7dc4df86f8c97d5a1769d60d82cf2d2795dde"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/assets/fonts/OFL-display.txt",
-      "bytes": 4377,
-      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+      "bytes": 4470,
+      "sha256": "b4cc842153e834885f3f9385ce26de4e1213d3ffbe473a6c0519e5522a8e3608"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/assets/fonts/body.ttf",
@@ -1023,803 +1022,803 @@
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/assets/site.js",
-      "bytes": 1631,
-      "sha256": "4e722dc1f23deda4678d00b3a1b3a26b0dbee6d90b38578abff3093a0af8d628"
+      "bytes": 1654,
+      "sha256": "4f1c27a0b36c8d6a0551dd651757167e2bbbfafc811c0c887e58340b370c550e"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/editor.css",
-      "bytes": 197,
-      "sha256": "0da22e52669bb4485e6e617cb2ec0821250ad04513e0bf3c6a9c3febff454ff4"
+      "bytes": 198,
+      "sha256": "ee267532551dff7359c27ad5299c36e6e9de8fa8bb559352acc46b963e85539d"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/functions.php",
-      "bytes": 1953,
-      "sha256": "1211acafa7818f0784454043fcb5e7fbc966e3f325034f8158a03867972607e2"
+      "bytes": 1980,
+      "sha256": "ea1e6f7dcd458ecfb2a6547948955d71de1b8dd186b4bed302d1044f17987c82"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/inc/view.php",
-      "bytes": 215,
-      "sha256": "5705ee3b0bff010525c2d694eea95cd200a11dd23927c6e2ae167f22bfa2c9e8"
+      "bytes": 219,
+      "sha256": "4f6eb7c5bb585cc68d924331c864278fb3cb6e3ecb165da62f34165068986342"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/parts/footer.html",
-      "bytes": 58,
-      "sha256": "929909ab130b7ba28a18e6f2524c24604482521e26fda94b10fb20f05c5510cb"
+      "bytes": 59,
+      "sha256": "03e0fc902d85785375831429f01f21a8a0827d8cf559e16472d2be58b7a29a5a"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/parts/header.html",
-      "bytes": 58,
-      "sha256": "fa7e4dab9afa3cf61f9b46bd930e8804e7f63132f4b3438c17dc33d96f2bdd2d"
+      "bytes": 59,
+      "sha256": "37d0b78753f43b288274415a9018cbfff8393b334c8e16efd9fc25a62c7c05f9"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/patterns/selection-guide.php",
-      "bytes": 1584,
-      "sha256": "6154d531cbe16835ba0c631aafa6a29c76c55481848dc959e08436cffb1e0ada"
+      "bytes": 1599,
+      "sha256": "744597148bfcf4071d2f609f9a3231787125731055cdec03c3c8f6f7f4ce0026"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/patterns/site-footer.php",
-      "bytes": 2271,
-      "sha256": "e10aad3d2b3c57b6461e576e8ac7145ff94afd3c0cb5507e0c30da98bca95709"
+      "bytes": 2286,
+      "sha256": "ae5e92106ef8c6181f9cdfa378b38d67caaaf11d99529ecbc02d99b8463dbdc5"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/patterns/site-header.php",
-      "bytes": 2311,
-      "sha256": "25d32d9c2e74273a1aa65948994bc2a9968a79a4f87dad9131d3ec9cbcc90798"
+      "bytes": 2337,
+      "sha256": "6d6894c8c2f6be856ba4d57e3c16a4d67e7d02b3bec9fbc184bae1fd28e23a87"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/presentation.php",
-      "bytes": 1421,
-      "sha256": "20142e456670b6083608163b0edd0ed7ca2985c7a6e1ade677a57b3482510c1e"
+      "bytes": 1435,
+      "sha256": "832992668e4e28e0a45f4e5bede3a877f95c215294f10f52c117a631d8c1543c"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/style.css",
-      "bytes": 22720,
-      "sha256": "afd8670c7105596b5b09be083e3d4827bbfdff5ba7656e54f09954ac2893d227"
+      "bytes": 22746,
+      "sha256": "ee698d69e14afcf289bdebc3960fca040ae1a8aae7e4564edb30060540ac35ad"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/404.html",
-      "bytes": 2247,
-      "sha256": "1907a186b4a24bcc3d7aed369adc72775b72ddc5295ee45fd30215ea581ae013"
+      "bytes": 2248,
+      "sha256": "1cf53f351171de213f8abc809330c5e8ce33a8fb3ce872defeb691c90f0ad2b7"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/archive-hd_product.html",
-      "bytes": 3422,
-      "sha256": "d7b075edaf191089541eb4c3ecce10b65325be475287beca864c796dbad54f4c"
+      "bytes": 3423,
+      "sha256": "bf3f550c42a8d4afe38fbd56790281bad9bf97adc322b7a5c313869796fdb85b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/archive-hd_solution.html",
-      "bytes": 3186,
-      "sha256": "1aec498695445c838e37292255c0f8f0b136c31bf67493854378037fafb62f84"
+      "bytes": 3187,
+      "sha256": "acd484411fb1b42c3328eda3292161a064812b42afaa0bdb3123c50505012ac5"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/company.html",
-      "bytes": 307,
-      "sha256": "c3685c851398db1a94a9db6c718e20c0443a7105f6123a0bc4330df5303c5b5c"
+      "bytes": 308,
+      "sha256": "57df30226211ab1d399ee92f407ea7357dbb73fb8ada746eadb2bfcb7c12cc48"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/enquiry.html",
-      "bytes": 3887,
-      "sha256": "383868b0fa45d65a2c0f8ed6cb2577f67107cfbc76abaa7e97725b71945c5f65"
+      "bytes": 3888,
+      "sha256": "3f7125da1d213b407309f0dcd858d293ffd20bc3f25e435cc3c645addf675eb3"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/front-page.html",
-      "bytes": 307,
-      "sha256": "c3685c851398db1a94a9db6c718e20c0443a7105f6123a0bc4330df5303c5b5c"
+      "bytes": 308,
+      "sha256": "57df30226211ab1d399ee92f407ea7357dbb73fb8ada746eadb2bfcb7c12cc48"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/home.html",
-      "bytes": 3153,
-      "sha256": "654fe1584aae3fa8c072b40cc5e9fd9fbb7ff8d3c1454e502680ea9da118bff5"
+      "bytes": 3154,
+      "sha256": "90c1c54da8e642e761f99f706a986489412c28cc1f9c39a6bacfa8f30fb9803b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/index.html",
-      "bytes": 2805,
-      "sha256": "49e44aeb6bd061b192b211f48cf74d4b6f24408962c0f6acdcda873c351a9b26"
+      "bytes": 2806,
+      "sha256": "3f04e4bed2f1cb24da67cd4e73bd26b641ce4e6ef3d7b6e8b8268e84bcca1a1f"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/page.html",
-      "bytes": 1922,
-      "sha256": "9b48c3a81f2a7d95e0511da60f2c2963fc69651c3c3505d56305578ce77bfa6f"
+      "bytes": 1923,
+      "sha256": "c280ced2d24a41cd0aecdb4d8c52dbf172a9eb785a7b20b7142910e52ce90b82"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/product-editorial.html",
-      "bytes": 6953,
-      "sha256": "9e6cb981b8438adfbdf0dcee18ada9c4b0bbcc56540fba4d17e612677da489c5"
+      "bytes": 6954,
+      "sha256": "0edfd5a686ef3b931b93aa562cba90834ce8878af40f5553673bce39bc7dce8d"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/product-standard.html",
-      "bytes": 6713,
-      "sha256": "a8f2aa013e02f7c04dafa3c40ebd034cd45e05435c84c0ba6d156dbd15c8726d"
+      "bytes": 6714,
+      "sha256": "5570e84ed9986d12a49d8013da6251c29d0d3ae9980cc4751dcd54cd25811374"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/search.html",
-      "bytes": 2833,
-      "sha256": "ea6e9ad9edb006a46d29d2b7fdd5eedc36f911bd2c735e8de86fecf0bdccbf7c"
+      "bytes": 2834,
+      "sha256": "6ecadddd4033154efe432aa7b5692c6a977cd6cef273582a6b1f6ed48f261440"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/single-hd_product.html",
-      "bytes": 6713,
-      "sha256": "a8f2aa013e02f7c04dafa3c40ebd034cd45e05435c84c0ba6d156dbd15c8726d"
+      "bytes": 6714,
+      "sha256": "5570e84ed9986d12a49d8013da6251c29d0d3ae9980cc4751dcd54cd25811374"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/single-hd_solution.html",
-      "bytes": 3043,
-      "sha256": "c3572b9b1b4f7a11ac9f6e61fc0f7f485ca7812128d818adb2b787debade66a1"
+      "bytes": 3044,
+      "sha256": "47e4b9a96a881de04aa20a451f62ee7daa52f5aad6cbc26a13b888e212106a8b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/single.html",
-      "bytes": 2077,
-      "sha256": "2ed80e0e770975145c87e2a4e166601e4dee2105c720c1cd022311bbde1fb389"
+      "bytes": 2078,
+      "sha256": "59e4992aee59f8521a7dd7f9a96ac2b8c56927b573a09cecff3d398496df3255"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/taxonomy-hd_category-editorial.html",
-      "bytes": 4469,
-      "sha256": "f4ac2bf7334c9c364ba08aa006beee4e7b6c286b309ca523044d5aa78fbce32d"
+      "bytes": 4470,
+      "sha256": "890756012ec4b9e07ff2841edc72172731ffb733d45fdbe9c09a738e03fcebd8"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/templates/taxonomy-hd_category.html",
-      "bytes": 3402,
-      "sha256": "448d07cac2a29b8872afd37cec9005439741b3c43f267e401d1a4b5638e77061"
+      "bytes": 3403,
+      "sha256": "10338a71e05ea2e72738d5d59a56191cef24207cb0df4709831c3e2527882267"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/block-starter/theme/theme.json",
-      "bytes": 2697,
-      "sha256": "f5029d00a5d19ef703c92f5b53fabcfe09dd65247fdba032fea7bed9e34e3eb6"
+      "bytes": 2835,
+      "sha256": "eb0d29d40fb667e09b8d29b130df8f3628d3630c73172bf596399daf32431e51"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/plugin/site-model.php",
-      "bytes": 2338,
-      "sha256": "0993391440c4093a9d63a240f2631cc572c7d50dd66bef1e9753117436e6c99f"
+      "bytes": 2380,
+      "sha256": "6ec1cc21226274e3ed01ecbc2e4f8fce5a95dd87121f2bdfd3dc4377a431110b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/404.php",
-      "bytes": 240,
-      "sha256": "ac3df9a1f151b7a6c67521e7b6ddd0847f45937cdae40368b3e64f421f536b0e"
+      "bytes": 241,
+      "sha256": "99bb85fcbc102f637e146503ca4a4addb80841905419bf005633a44565a5761a"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/archive.php",
-      "bytes": 423,
-      "sha256": "f87d71a52fab508fec2f1f2062b1e9fc5ba4659c80dcd06ae717a653f1138af7"
+      "bytes": 424,
+      "sha256": "a2408e78cfea50e2d55e3b2736b2dd0c87adb856b323faabb2820b267048d594"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/assets/css/language-switcher.css",
-      "bytes": 1694,
-      "sha256": "92dfda22e71370ef656567bac73fc1ad809fbf4793b32aa469cc7e201009fe7b"
+      "bytes": 1729,
+      "sha256": "85201259a2a005ea3295224ce6041a5071f8123a0af6afbf4bcb0ee732344317"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/footer.php",
-      "bytes": 153,
-      "sha256": "a9e75fe8b99f11bed5ba5210ba7d1aabdaf77aba8f5a752682bed51827d716b8"
+      "bytes": 155,
+      "sha256": "49c83cd2ced2587eb3f08d2e8164578ddb900c5bc832b11825933e5b6b40875d"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/front-page.php",
-      "bytes": 814,
-      "sha256": "c2ffb2027ed3a3235f1c82bce49b0d783fcdba1dfe3bef600188e173a457f07a"
+      "bytes": 824,
+      "sha256": "20cfdcb53679a1aee8a4a8f38f9f258523f134203d620a7b49577cb5df621363"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/functions.php",
-      "bytes": 1760,
-      "sha256": "f9e270fbbec34dbc5e8260a514e1c91b509bbc00b6dfe36f1652bb18a18e97cb"
+      "bytes": 1791,
+      "sha256": "8299d53cf5662b2e653facde3cfb34078ccec77f6cb1a04e1512541330951fcc"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/header.php",
-      "bytes": 650,
-      "sha256": "311e5ab712287bec73eeedb09ad0355b3ab989dba5079a0ce96684c3c4a4d2c2"
+      "bytes": 660,
+      "sha256": "37804facf1eac7334afdff7b0d0eb399b5b94f4ea3ec2a3c6f664b358ff3b086"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/index.php",
-      "bytes": 363,
-      "sha256": "fd8e7962ba910207dffa76829ebf48c79bb87a39451667b609497dba94ce5b4d"
+      "bytes": 364,
+      "sha256": "f67e2b6b92517128773ef2b7fed470558adeba1271c6c3f60563fd701566d235"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/page.php",
-      "bytes": 261,
-      "sha256": "01ed9eea30c8187c2fcf0019891c41f70308628c7728a114224e6f241f2fcb39"
+      "bytes": 262,
+      "sha256": "c3def3cfa57a237b558ecdd1ba38a13f8110adf4b181f2456a725b6c8f99a7e0"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/parts/card.php",
-      "bytes": 203,
-      "sha256": "9b8e13e6f95093143b6fc24531d6fd31733dbac9e8c321e3b7976fa0211ff49b"
+      "bytes": 207,
+      "sha256": "aa14ef7b668a4fe453549a339012adf2be6b26c1c1e8562308d525e55c560144"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/parts/language-switcher.php",
-      "bytes": 831,
-      "sha256": "72194546d4f3fce3b35f9146396de79f741ddbf94f48663f634bc7315ab2ef74"
+      "bytes": 845,
+      "sha256": "08519d31de169637ba463b022e2c538c9dbf72f98823e702a575b96d5ee78c02"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/search.php",
-      "bytes": 403,
-      "sha256": "95921119dc57074e88c162a1f6d36eb35a12f3756f64a710a60a2155529d8db3"
+      "bytes": 404,
+      "sha256": "19efeafa6ef3a7a40fb4a8335cf5fd1393705674e6e26ebb974bef396f6dad76"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/single-site_product.php",
-      "bytes": 1272,
-      "sha256": "b3fa6249510ed60a49ebab76ce8e5a2bd40311c9385a7a753903cfa9dd49b46b"
+      "bytes": 1281,
+      "sha256": "2ee52d9dfb22f184819673f7c8b2cdbb9acbf2e130930275c08da3dded9ef619"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/single.php",
-      "bytes": 261,
-      "sha256": "01ed9eea30c8187c2fcf0019891c41f70308628c7728a114224e6f241f2fcb39"
+      "bytes": 262,
+      "sha256": "c3def3cfa57a237b558ecdd1ba38a13f8110adf4b181f2456a725b6c8f99a7e0"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/style.css",
-      "bytes": 3045,
-      "sha256": "9281d54eefd7dbb1df10fccfaea3c056ea1756f52b16d6219e0fdd0d428ab224"
+      "bytes": 3055,
+      "sha256": "d858ad9f239b547bb1d9132344fe6b98550c3a0af14810ba1844cd5b7bca6752"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/taxonomy-product_collection.php",
-      "bytes": 417,
-      "sha256": "92624e7e5ed994155b10288fc2ddbdc3ce9b732d62defc863de2f7c00486ad7d"
+      "bytes": 418,
+      "sha256": "dd8254e68a6706f15796a8dbe6d5b5302b625148377882a30acf4b54ae9b2245"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/php-reference/theme/theme.json",
-      "bytes": 386,
-      "sha256": "741a00b2307feb6f84462025cfd4b9206031417a416efdb0cbbebd7e046fc08a"
+      "bytes": 398,
+      "sha256": "b7530869401c6eaf92bc14fdeb0445ffb83b5d6b5225345bc17e2467b56df953"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/plugin-profile.json",
-      "bytes": 2418,
-      "sha256": "eaf5571abf17bdcbb3f1c1e09b6c07b5809c540b252f8574d51465ff287f2c69"
+      "bytes": 2438,
+      "sha256": "b63b49dce88b731397891cbeffba5209371054e325a51b59ca4296f0473e30c8"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/assets/project/AGENTS.md.template",
-      "bytes": 3684,
-      "sha256": "a5eb5a78b7d88975cf6b5dd2a5f697f2cb38ed31c38debee0d9c7edc3b4a0746"
+      "bytes": 3717,
+      "sha256": "12a1b7372522a5c9500879b1a468389b2933a62f548db11e1a367a2c896032d2"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/capabilities.json",
-      "bytes": 14721,
-      "sha256": "484b25259045927e478eefa8e870dbcbb34e6aa8ebd15b4a3c024b1fecca85cf"
+      "bytes": 15078,
+      "sha256": "4fae0cf918d34a71f16da8cb13b21cd483592298ae91a143df889a6f763e838b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/architecture.md",
-      "bytes": 215,
-      "sha256": "bdee6d268dcd91a2f6d6845506ceb1213809dfdf1285dc60bbd62b838bd3c075"
+      "bytes": 220,
+      "sha256": "f1af801099811557540e8b4b2e2512cbf8bc8c56ea38e626368d614dfb1c5025"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/b2b-pages.md",
-      "bytes": 231,
-      "sha256": "088fcd33758ac52b5a1da66f655351c17c4d74d43f9da9e568970f2a7cbac557"
+      "bytes": 236,
+      "sha256": "8ab8208bf1dc337d7016480d68c28037be567e0f9d5fcc87e9c77be10dd1957b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/classic-acf-default.md",
-      "bytes": 205,
-      "sha256": "204b1f8dfd5c10f92407e662c03886a096706a072ee942d9fc9f948025e0c4a3"
+      "bytes": 210,
+      "sha256": "f364e3af2df9a1f71fc32cf3a3e224817acb99122dc23e32a9bbc354ac459dd8"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/command-map.md",
-      "bytes": 10974,
-      "sha256": "bc830931bdee986f9cc90572b51ca51e7cef94ba2d74f4ba8e6661ffefea9c84"
+      "bytes": 10962,
+      "sha256": "47b16d028a82eb4f88c3e4589fe43e9fd874a07e98cb35f0fd035fcabaf21baa"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/content.md",
-      "bytes": 225,
-      "sha256": "54602c783b73bed55bd65c0e78561e1975dedb94f4979139ca8ec99745c15dcb"
+      "bytes": 230,
+      "sha256": "945978ff7e6fa42c39cc2c08ad05ca6c48218ada1825a6fa6426b104f5364749"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/design-classic.md",
-      "bytes": 239,
-      "sha256": "cbdeded4ad994261d38320e66c3cfb628a8ca038f40e8b11b01b402924d5c5d5"
+      "bytes": 244,
+      "sha256": "30b070209b68aa04475dc8a54f247427cd6ce393fb49ad5d62c89af01f3465db"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/design.md",
-      "bytes": 223,
-      "sha256": "d852398d576a93ba2db1938c7c42c66097aed8db1fbd7821d1cdda32df0e290d"
+      "bytes": 228,
+      "sha256": "4a14779ee6ddf2da2b36242a91ae80a5c4588a64b60912b124d04ab69e26229d"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/handoff-rules.md",
-      "bytes": 2265,
-      "sha256": "93a6bd2c36352713fcace0cca34861bdbf90f4e5d157f9efac6be9c941f42e25"
+      "bytes": 2287,
+      "sha256": "8e695566d0c5d295a93a9c1f25b4c11247ac0330edd57ec2ee3c8af37772e8de"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/hostinger.md",
-      "bytes": 229,
-      "sha256": "b0a67772d759f78efef64231053dafdfd40b14d8328858cd16b237cf84fdf2c3"
+      "bytes": 234,
+      "sha256": "594fa5438cbe4707963927e1e706a86c5ac9ef460260eaf0f630f5845aafd9e4"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/media.md",
-      "bytes": 209,
-      "sha256": "d3e2a403c6ceb558452264b3df6a00ad1cfd361c75cf935ab7f9d9d66e3ec021"
+      "bytes": 214,
+      "sha256": "12a781e4ecb63e30ec76eb6d3b514e31be2970642e4d598bd46951e223868c23"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/mode-safety.md",
-      "bytes": 1938,
-      "sha256": "49225c1ea48b586ab032a9fb373f4b56dde04b8467ae37af4a30f513d46aebb8"
+      "bytes": 1968,
+      "sha256": "a2a00024cbf85e8e288634570c4d7bbe4c4f7e01ddcf469ba3f4153647e758b7"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/orchestration.md",
-      "bytes": 209,
-      "sha256": "4c8178df546076ba3548d7b48da830ac97df8548c91ba39a693e05211759d8a4"
+      "bytes": 214,
+      "sha256": "6e68284ab1b2ffb5cf41ed694c5f93dd4908e24b99ad91f0597d38bad80ffb55"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/plugins.md",
-      "bytes": 209,
-      "sha256": "12ddb425b97aa4d278fb7c991de1e54e319fd362fa3687ff39d8fdeea7139f75"
+      "bytes": 214,
+      "sha256": "37fc6aeb52f294c68264f508a7e4337d71612a2a4e3b72981f759a83a2e12153"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/project-contract.md",
-      "bytes": 5400,
-      "sha256": "25c12228e61dd865e481cf538f0cbc94ed78b6c62550bab97de775910bc79e39"
+      "bytes": 5443,
+      "sha256": "11cea4b02de88b571a3bed68aa76e29d7e0258345795e72115a0a08e1a743a39"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/project-instructions.md",
-      "bytes": 223,
-      "sha256": "35b7b7731f2473396ba104023bf73444b16ab36b4b9c970be8a9c01c0cc4b877"
+      "bytes": 228,
+      "sha256": "3c758de551a0ed8d70db61db90655b43e777818fb0d1b21b7fb9657b64662a8a"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/reference-site.md",
-      "bytes": 225,
-      "sha256": "187fab70dbb6098c26a9f7ba8b4b7dadbc1afe5d11fcd89fa65a97b208b7743d"
+      "bytes": 230,
+      "sha256": "17aac6aa8ea683632ec49ffa2d9cea13b513405aec6823f8026c49b71d8b8051"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/release.md",
-      "bytes": 241,
-      "sha256": "8fd635012f55500b451c07d18846a88a31efd9286cd72d4b9bfce2d913acf96b"
+      "bytes": 246,
+      "sha256": "0cca85cf198ea63be55400f8b7ea8f7c237260fedab829d2c71a1914e57775b0"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/runtime.md",
-      "bytes": 205,
-      "sha256": "ee83cd372918b7b7017fd10b8ff6a5b6595a211775684a37d3d44dd7fabcb40a"
+      "bytes": 210,
+      "sha256": "fd6ae333ad51f4aef011d01fa8527b6f402f11df887f5ff75f1274bdbd8d9233"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/search-quality.md",
-      "bytes": 227,
-      "sha256": "7d2ad901c3c3342ae5512f1e171ca6d92fc74a1953de759b051bfa0b47253796"
+      "bytes": 232,
+      "sha256": "5cc02fdcd8ad13d131a0c173c2a2d4d6f64dbb98ed3b13e93dd8778ed9c7ec76"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/seo.md",
-      "bytes": 229,
-      "sha256": "4278184e0dbc764e4a6b21bca89c68391b26c7d8267bd9fb3fcda1badc636cb5"
+      "bytes": 234,
+      "sha256": "b5e8ebc0f56408e5c67cc26f572acc66267ccf5a047c0245940f77db84b8e7a7"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/site-workflow.md",
-      "bytes": 171,
-      "sha256": "44313adff2f95c65c6e1cbcb8d549d048e966d451e7ac56c321e6b705e15a0c8"
+      "bytes": 176,
+      "sha256": "32bb293e3bad620cf45206b581eac2ef69adb3a89386993e0bda2c15f667751d"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/starter-v2-workflow.md",
-      "bytes": 19222,
-      "sha256": "1d0683d96bdd0ee2826c4fdfc36df0e051405b455465843e81028b5f4764183c"
+      "bytes": 18932,
+      "sha256": "e4000e73cfd483d3ced5892a30caf7629600032091ec57d9b7c5dd7a032a4a40"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/starter-vs-existing.md",
-      "bytes": 6697,
-      "sha256": "b6f14633c10eccddee16b9e53f63288a76b513e5c1020a3754b91b67a261067a"
+      "bytes": 6734,
+      "sha256": "713fcc4278ee99384fecd8ca0d3d82076ec2dd5555c00c4b804b716b538d4924"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/theme-code.md",
-      "bytes": 217,
-      "sha256": "aa130ea4563fdbde3ea28a65c04280a1875586bfb495902ab38ffbf46ed39bd8"
+      "bytes": 222,
+      "sha256": "b5de35a29cb419f7a3e21e5734bca8c231934a012446e90b6ebcb8689ea78287"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/verification.md",
-      "bytes": 241,
-      "sha256": "8fd635012f55500b451c07d18846a88a31efd9286cd72d4b9bfce2d913acf96b"
+      "bytes": 246,
+      "sha256": "0cca85cf198ea63be55400f8b7ea8f7c237260fedab829d2c71a1914e57775b0"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/references/workflow-routing.md",
-      "bytes": 21164,
-      "sha256": "416d99488dd01f2a6ff6ef8c01112a6f86716c8dcbd310e1bac3e24ee713a03c"
+      "bytes": 21249,
+      "sha256": "a903377ad45d550452672190e1fde346862a16c8e8c6a0a53a8be0581697b162"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/scripts/hostinger-setup.mjs",
-      "bytes": 3112,
-      "sha256": "c601d74ed1e043dc3f70a07ee6f9412fb5a3423964184f08be14b4191a298edc"
+      "bytes": 3139,
+      "sha256": "72046cd905039a35d2e27254f488c31d9118810b6696d89e167624dc72f579d3"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/scripts/wp.mjs",
-      "bytes": 873202,
-      "sha256": "fb55cfbbd6a898fc79c325ba7ad40f290045e9131e2f5a69e812c567d96ddba5"
+      "bytes": 877570,
+      "sha256": "cd0707dbb0c16611ba6bca633b3cea32edf9f8c0b2a46421ddb9c3373b818e5f"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/suite-manifest.json",
-      "bytes": 25321,
-      "sha256": "4834f848ec88d4517e6e3a9208fb04ad25cbd99a009510e9c2a7a6f9244dc712"
+      "bytes": 26030,
+      "sha256": "42bdbf50fca96c6198cc19c3916407f4319e74db8681b3e5bb1eda95d6e1a408"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/LICENSE",
-      "bytes": 750,
-      "sha256": "e32a315ba45df64329783a922f7bf457064b7a8fa1f46c1bda55a95850d5377c"
+      "bytes": 766,
+      "sha256": "c459163edc9603ee54f98f42e252a76c03287c9eedd80329a2af732562c39094"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/blueprint/SKILL.md",
-      "bytes": 16201,
-      "sha256": "e5770f02397f18005fb176def00c7dbc76dc3e8ce84407e7025734336d973747"
+      "bytes": 16620,
+      "sha256": "c1e1f01f769a36218486f4fc932c5a390ea5db8c48f71672d01b23508dc56925"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-development/SKILL.md",
-      "bytes": 6491,
-      "sha256": "d0db3166a84e2efeaa56a697f2b9879be96893bb8dc24f45438f444503699b36"
+      "bytes": 6665,
+      "sha256": "2d01371d1f64c73db7f26cb760280662721b06c433be6edf3994b5a25245c937"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-development/references/attributes-and-serialization.md",
-      "bytes": 759,
-      "sha256": "953725785cda47a6f6fc0ee19d5c96b9b4016300278b68eb64bdaaabf5d41a45"
+      "bytes": 781,
+      "sha256": "8b6fd807ff8b94cf8600d447af716a707be75874da2406ae413797f0922be36c"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-development/references/block-json.md",
-      "bytes": 2336,
-      "sha256": "a6f9f3f56f75caf54ece9beaa61835fda4fa241afc9c91cc3db39a9c396f2d63"
+      "bytes": 2385,
+      "sha256": "005c0350acc4aee72961d3e504c0b1f5a5dc13422f2ee5533dde398a1d887304"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-development/references/creating-new-blocks.md",
-      "bytes": 1594,
-      "sha256": "45a437e3a4bc78e517ed478fb550cdb70c88b5b7bd05fe2b61525c95e2a35e0c"
+      "bytes": 1640,
+      "sha256": "b753f43b9bd3d5cdfc6546db5a83117eb30bd8f8f5ab374cc8b2304ba33c69aa"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-development/references/debugging.md",
-      "bytes": 1372,
-      "sha256": "eced905202c692f626a4ffbf7282579b1463e0301496e1464d0e917a964e1e77"
+      "bytes": 1408,
+      "sha256": "060f152740df2f3bd42d9e277023f9d7655d463349dbc6e957cfe10c6f15108a"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-development/references/deprecations.md",
-      "bytes": 665,
-      "sha256": "136b1328823964ae7a7c638398c5662304db5b9d6f45f318a3523705ffd5e937"
+      "bytes": 689,
+      "sha256": "d9fad8ad7bbc4ee657c8e5295d0a4cfca5816859008367f452abfde2854acda7"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-development/references/dynamic-rendering.md",
-      "bytes": 685,
-      "sha256": "fee9acc6909290cf3549f7d23d23cc12fc3003f4db07ba9c49f0e165b2e39dd1"
+      "bytes": 708,
+      "sha256": "5fede1a194d6e436c0587ea38b1bb225fd1e601dc35fe3e0b115253edd291b5f"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-development/references/inner-blocks.md",
-      "bytes": 1196,
-      "sha256": "06d5b2b929d9e27d7c9114ecb14b2d7ee538d24088d80d1e9b3e49890ce16355"
+      "bytes": 1221,
+      "sha256": "57e00637f0d1851905c6b12cf3fc10273ab417d7958266bdc2d5776ee2f16859"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-development/references/registration.md",
-      "bytes": 932,
-      "sha256": "b5b0386a03b6c5eabcd9076e3067f78231fef471018e88c1bcf4e4745e9d1e9c"
+      "bytes": 962,
+      "sha256": "0198f278e121e71494b78098c6901ab54c5d62c9de1a284c5c52f928fae1e0ea"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-development/references/supports-and-wrappers.md",
-      "bytes": 512,
-      "sha256": "e4001355e8e6c1117da157881589a2267520a7846666ee7540251114f88f697a"
+      "bytes": 530,
+      "sha256": "fdd9c6655299d449bdb01c20e81c67b2233d08e14dd1619abad2feff2aace6ab"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-development/references/tooling-and-testing.md",
-      "bytes": 928,
-      "sha256": "571c08dbc19c99bfdc59d277189e8391bb7651e6ee3ea8f09c2b7c412a2cf9d5"
+      "bytes": 949,
+      "sha256": "e604af9c6f852924a6b529764b5e7ffe462dfc61a0f24ce3423ead743d6d4ed6"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-development/scripts/list_blocks.mjs",
-      "bytes": 2889,
-      "sha256": "01bd752371dd13d3e8c0b1f7a240eed382c0177594449c102e8853a288023951"
+      "bytes": 3010,
+      "sha256": "0a24d57da4ea7d86f1cb93629a249d98c9c78f64e72cabad54706a49c94b6e25"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-themes/SKILL.md",
-      "bytes": 3967,
-      "sha256": "ae92ea0d67010c0e68a798dfd9ca8d196e66fa9602414bfa7fcca00dc1a95fa5"
+      "bytes": 4083,
+      "sha256": "1fdcec821283d2450d10791573c8f734bf22464bad3db6b9465f29365d35d49b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-themes/references/creating-new-block-theme.md",
-      "bytes": 1378,
-      "sha256": "3dcb5bb2ed6c1298b9bb26e3f665f7c3ebebe69e94810a0a0a065fa8a054b774"
+      "bytes": 1415,
+      "sha256": "80da1daf0c19fe0bc74b0742dcf52ab957fcbe1f27cb189ce2b22c9642b0daf2"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-themes/references/debugging.md",
-      "bytes": 1008,
-      "sha256": "a1387e6e34220613ae1292a6d86b5c2f4479f443392037ff6977aa68cf9c8239"
+      "bytes": 1033,
+      "sha256": "5cfba5d3db9642ddf20d0bddf8281621389c2e2a3e06d11884095d0c2f0c84be"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-themes/references/patterns.md",
-      "bytes": 592,
-      "sha256": "43a2f184a42a80d4784cb0ce064339aead8d411c18827f7d958b247d633453a4"
+      "bytes": 610,
+      "sha256": "b9cd6ad29a6f3bf92feb85265b925f725ec0e2c30480512d11787ef2013a9226"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-themes/references/style-variations.md",
-      "bytes": 439,
-      "sha256": "6f50b6055d3da1dd89543bbafcef2b726756c1901bedf55574f7f5bc1cbd208d"
+      "bytes": 453,
+      "sha256": "dee9e43a0086894d08d5dea2fb97c147a32b6eb467cbcb16c3efed4722f5dae8"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-themes/references/templates-and-parts.md",
-      "bytes": 442,
-      "sha256": "05e9491404e434fe66711d4fcb63ceddb52385365ccb5a5c8ce9b7020a859edc"
+      "bytes": 458,
+      "sha256": "e8bf7931d0b7533eab2508065ab5b7d5678788ab8ffee06acfcfd07b893fc32d"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-themes/references/theme-json.md",
-      "bytes": 3491,
-      "sha256": "27c8a68465aa3fdf23cdb411242323ee930149048ed3e524ee1584a92e170fa1"
+      "bytes": 3566,
+      "sha256": "5372eca3499435f457b4175cf43234e02ec7c34c054266bb746e35ee935316cb"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-block-themes/scripts/detect_block_themes.mjs",
-      "bytes": 2736,
-      "sha256": "63bfa8dfbb6d71f615ff62581dec4f361a9da8e11b99ea6faf6c2d9d8c79d13f"
+      "bytes": 2853,
+      "sha256": "43e2844d3ad030b3533c62de1e467c380fb61f013c5d806795d919b8a97c688a"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-patterns/SKILL.md",
-      "bytes": 9870,
-      "sha256": "662d1e312d8103f5be52a149e31257fb32e8b88c6be2897748fbfe78bb8a01a7"
+      "bytes": 10032,
+      "sha256": "72bd32f15850eb48b45e6e5a8f00d181e2bf6c91e2dca70d13b1194362faa91e"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-patterns/references/anti-patterns.md",
-      "bytes": 5772,
-      "sha256": "3ac8deb9c3085f2cf7be273d48d9c33d79c653f3ceaf8e6a1043e456bce50bb6"
+      "bytes": 5922,
+      "sha256": "79422b6ef16bc0474b0b1b7429f5ae7787b93dd42a062d5e6ef2934508302574"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-patterns/references/block-markup-reference.md",
-      "bytes": 7139,
-      "sha256": "af8b544bea2111274798e544b19197dc634bc879d4e04955529f3a4332640d3e"
+      "bytes": 7359,
+      "sha256": "815893239c0c56db8e650e873d273bedfb1431edaf3e98f92e06db17ca52a549"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-patterns/references/design-with-tokens.md",
-      "bytes": 8218,
-      "sha256": "4f15bc8d4fb7f629309a84902eea3b8628b27ffbb226ba77a867bee322086c70"
+      "bytes": 8405,
+      "sha256": "dd97cd41d0e7119cb2e8304359ab1913e4b04458934a537fc391c5510dfcafcc"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-patterns/references/example-prompts.md",
-      "bytes": 1471,
-      "sha256": "783397b05a5e12b3d068cf18f95df6f49c1d204a4bad88cf9dc8376a6554e0d6"
+      "bytes": 1496,
+      "sha256": "4ec62ee573de4c0a0ebc83b6d3cfe62f1bfb8a85b006a40b4f33829608b4c15c"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-patterns/references/pattern-categories-and-types.md",
-      "bytes": 5047,
-      "sha256": "398e39733320c52663c25965e003ca4697c8e256016a6f005fdb2d145798556c"
+      "bytes": 5195,
+      "sha256": "88399476c83e3d1dc947b977bc9222a2f6b3068088e5b40adb4d56166f43314e"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-patterns/references/pattern-registration.md",
-      "bytes": 4673,
-      "sha256": "b3db41735dc8e7f9c4124ca2e4f82eb42e8805c6909abe0f274a9c546878f19b"
+      "bytes": 4842,
+      "sha256": "177ac87adeb75f5e86aa319be79b045970e544efa379f3ded82f748ff284f161"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-patterns/references/visual-composition.md",
-      "bytes": 1622,
-      "sha256": "f4416789a8c29c7e6f3baaea5c4eb11d68085f61db25fbf80ba02d70f8485739"
+      "bytes": 1636,
+      "sha256": "658d8aabfef475f5d22930b27137dc49a110b718bf1fb80a769a08429b905a15"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-phpstan/SKILL.md",
-      "bytes": 4100,
-      "sha256": "fda508d51ddbcbb1f0f98d89a20c6a89e2684b3774b8ab1e859352b5e6676450"
+      "bytes": 4197,
+      "sha256": "bdc88a1a312014ae7eb9cf9aa6a2305561da05aeca56d7932827cf38069a060c"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-phpstan/references/configuration.md",
-      "bytes": 1366,
-      "sha256": "444869ffacca37ea38eb79b01a0ec0ffc8cd68a701282232b058d490fb83aeb7"
+      "bytes": 1418,
+      "sha256": "d236afef85fbc838242e26be563c584418f013ad160a716376ace748c0fe2998"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-phpstan/references/third-party-classes.md",
-      "bytes": 2901,
-      "sha256": "5cc8488188cdb917e6998f77ded6da136c6fe24a8b0f991efd06d2a03855ab0e"
+      "bytes": 2977,
+      "sha256": "661fcbd69a07a48ce8168e6f5eb3df1256849d84391a7a6baf651c518545ceb1"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-phpstan/references/wordpress-annotations.md",
-      "bytes": 3041,
-      "sha256": "340b6299d539ab7fc34357842cd67187ef0ebdcfdca44f5439794f5c3148199a"
+      "bytes": 3165,
+      "sha256": "65a6ab0d8cbcf4ece24e59740590a531e41297caede9f31ea4d7d893ad48084a"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-phpstan/scripts/phpstan_inspect.mjs",
-      "bytes": 8033,
-      "sha256": "035a73b0d47de4464bbcbf85f12bafbc432496f5cf393da3ca6071eeee44bb5d"
+      "bytes": 8296,
+      "sha256": "1f105b02cb51141f7f82cc54ff04301c8ee5b8acf158acfcf9c5c551b8f78957"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-playground/SKILL.md",
-      "bytes": 3701,
-      "sha256": "548f46447bcde96a65b131c360b9e5a01f7d9a3a031f90ec9912a1aca607d44d"
+      "bytes": 3753,
+      "sha256": "08acee3a18a5b12d2102dba8c477576245359f1f347584a6cbcdf46103da8288"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-playground/references/cli.md",
-      "bytes": 4658,
-      "sha256": "f00d5957ee321a03466d3448c1335c6c07dda2b103334a9810a81e1e082aad08"
+      "bytes": 4777,
+      "sha256": "ae03580a9648e08b07909a926eac6829c4cc327d38c39d374a164bfc64a0929b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-playground/references/debugging.md",
-      "bytes": 975,
-      "sha256": "33a4613f8b2617965f56d3aa66cb65c48b4012128a367af9e6347b02991cc10e"
+      "bytes": 991,
+      "sha256": "d8b6a9ef6adfe62324f6d0f4b841c448fcb0c18d11171eb60d92082692e153e4"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-playground/references/website.md",
-      "bytes": 11539,
-      "sha256": "2f2c1be3178e5ef57b7657a321a61215addb69bde12e0eea7e200b59fd87c861"
+      "bytes": 11703,
+      "sha256": "920c71ea06f7ccf81a8ed1867ae10d18d35df7d5d98f09800510dceebeb5f77b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-plugin-development/SKILL.md",
-      "bytes": 3996,
-      "sha256": "a9b8af653897ac150e52de1430ad0c51cefe19553ac932c48cfc54639270c5bc"
+      "bytes": 4108,
+      "sha256": "972acd4151b050d81cdbc4d4a03875e433331ef8fa1a84957db68e9f6b458259"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-plugin-development/references/data-and-cron.md",
-      "bytes": 678,
-      "sha256": "6a21d6a919b536ca8c748649450031ec71b7606845cabb089540dddb0313626f"
+      "bytes": 697,
+      "sha256": "44680a54d5631e29bbc2112216804934c31ec2ceb8c66dc57eff8bac941631ff"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-plugin-development/references/debugging.md",
-      "bytes": 559,
-      "sha256": "045e6cfe9bfc77ddec277d4ce9b2ca3e90d3047281dbe4a58f18b4406c59cb6f"
+      "bytes": 578,
+      "sha256": "7e88d7648b9140ebef2d30ea0217c518cb096f42350b0d69fc5a29375d895777"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-plugin-development/references/lifecycle.md",
-      "bytes": 854,
-      "sha256": "231fb911cff2402b6701591a10e202e86cef0c4ea4d7053168fdd7ba02d0a91e"
+      "bytes": 887,
+      "sha256": "df3c63424c2e7a8b36ef1a31b019ca25827dc629558931ddb5205989235db042"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-plugin-development/references/security.md",
-      "bytes": 787,
-      "sha256": "95c92315721242f3ad55eec47518acb3ed833fd9c751adb84cfe45642307cb1b"
+      "bytes": 816,
+      "sha256": "10dd9bbc75afc6dd669cda11225162bbe3c299f9224a7d37e0ffa2df78b7cc1d"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-plugin-development/references/settings-api.md",
-      "bytes": 703,
-      "sha256": "535fde7f0194f6f14e999d6d691f3e9b696d0da2425fa737254628c9c5d20ceb"
+      "bytes": 725,
+      "sha256": "e9e2dbe2231b18a08df23e065b3a63f71120fa9e0005120b3df93a8fdf3216a2"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-plugin-development/references/structure.md",
-      "bytes": 401,
-      "sha256": "00ae05f608a594e7be557d41aa8bf3b9240a4ce84986cbf11ab7a419f48fdb03"
+      "bytes": 417,
+      "sha256": "7fe9b0dffb290328ca3c808c5051ade4ffcb81031c6849c3d03e5dffd3330e55"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-plugin-development/scripts/detect_plugins.mjs",
-      "bytes": 2842,
-      "sha256": "3fe7315c575699e25aea56ad7b2a09f424892a6cfcaba8fbe196617b85844354"
+      "bytes": 2964,
+      "sha256": "7db18df2680da16bfb1cdbe143ca4617899e0969605a877be1017256fe09113e"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-project-triage/SKILL.md",
-      "bytes": 1484,
-      "sha256": "6475b01679576ded3113a5d12f08b789c1def02249f0fcdd23d119593e72ce5c"
+      "bytes": 1522,
+      "sha256": "d29a1d8220779227f77d616478cff07b45df096714fad643e17c14fa0ac820c1"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-project-triage/references/triage.schema.json",
-      "bytes": 4480,
-      "sha256": "f24dd91e56c2268a8026ca97235ada9240c70aded32c1c70985c62af4f306903"
+      "bytes": 4623,
+      "sha256": "5b7773a78acaa3bb1ebf2d747e4cdecd1c8ce0dc1db12f5214301ba21ed595b1"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-project-triage/scripts/detect_wp_project.mjs",
-      "bytes": 19183,
-      "sha256": "3b9c42cdc3652dad0b3be1d00e0efbe6a416fe206775b8231ec82f920b1b25d2"
+      "bytes": 19775,
+      "sha256": "47c4d792bcef122a71fce634b9b2c04d4221237694a5c86ad09ee87f9e84cb1d"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-rest-api/SKILL.md",
-      "bytes": 4876,
-      "sha256": "46c17297230f9f8f0f43f273277dad4d2fd4bee9849ae95cdcce8ae4cc04bb5b"
+      "bytes": 4990,
+      "sha256": "b590eace05b8cf13349777a5d9e0c3040d0d3329924ac68f41e94783dbeb3511"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-rest-api/references/authentication.md",
-      "bytes": 627,
-      "sha256": "5ec3a866c0d4e956779f1048703835b70f5ba183442ad6a2239d4c1313ae4703"
+      "bytes": 645,
+      "sha256": "a4bc5c707f48e9590a8b4f7ca5873a301049a88000b7a464a789f0309543a69b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-rest-api/references/custom-content-types.md",
-      "bytes": 760,
-      "sha256": "a14caa1cc672022f9773e7fa9fec97f524b59e0a6fe62ea4aa4dcafd53780a75"
+      "bytes": 780,
+      "sha256": "dffcae103452053dc373ad015b4b1cbd3228db44e4f3b10eef64a629dad56beb"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-rest-api/references/discovery-and-params.md",
-      "bytes": 730,
-      "sha256": "7fd320f42b0b3d75f750a84c91d15281eec273701fe4b89fe194a2c323d3f71b"
+      "bytes": 750,
+      "sha256": "329aedc4d451c3c7245e8114fb5c043fa05e21f8d1be8b9382c728a9974b388a"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-rest-api/references/responses-and-fields.md",
-      "bytes": 1091,
-      "sha256": "1a10fe4b8b73d82421456a9e864590bb061d96dc5f4a79c236e74445f404df54"
+      "bytes": 1121,
+      "sha256": "fab667da1fa74eb392cdea2a52dfded7e7162466b75678f6709e8242cec5e231"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-rest-api/references/routes-and-endpoints.md",
-      "bytes": 1370,
-      "sha256": "abcb570b61bc114337db7845f6da72d9f3c581d9b3a32997d703be0b586f0b35"
+      "bytes": 1406,
+      "sha256": "6c442a8a58df9adcd628812f107d9470bbf0f8e457fb273d12389aee8985c938"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-rest-api/references/schema.md",
-      "bytes": 964,
-      "sha256": "05e2c9557d9d8a89010ac1b0f7b17dadbdf596490bcecedfc62c3c4a28333a4e"
+      "bytes": 986,
+      "sha256": "517111657eadc68429b80a0a303ad9bacc89ed2470db1bffbeaabb80402ae7f9"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-wpcli-and-ops/SKILL.md",
-      "bytes": 3975,
-      "sha256": "0d3e3524058326ff05bc47acb104a5a12035a155968bd685549b59f992ec3045"
+      "bytes": 4098,
+      "sha256": "07652034a2d62bb6f8aaf08636c745cf16470661b36c555f2617ada5696ce955"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-wpcli-and-ops/references/automation.md",
-      "bytes": 628,
-      "sha256": "06b967e13ad5f6e02df1a520987c06dc0b6ffcb289ea4e92bf1df66169bd70aa"
+      "bytes": 658,
+      "sha256": "46ecc3ca057907fe5e7a16e74773e27ba5e35eb0d7f49a02c4caf4bc2c68778f"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-wpcli-and-ops/references/cron-and-cache.md",
-      "bytes": 490,
-      "sha256": "670c3a996fba891b64589e419265ae27b95705aebed3eeee3bfb331f0762bffe"
+      "bytes": 513,
+      "sha256": "9edfd29ca62290576703cd5c84b37c93c25cb1e17eaf19fd24e18cb74c527c04"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-wpcli-and-ops/references/debugging.md",
-      "bytes": 519,
-      "sha256": "50105f756f8562d6bef454623c196614fba914c23136b7f4c0653ac550c4a388"
+      "bytes": 536,
+      "sha256": "2c59722ff7575a0ce6dd00dfc63a91480e2e2e99cc6d06ad0d2771d80a576d2f"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-wpcli-and-ops/references/multisite.md",
-      "bytes": 568,
-      "sha256": "44e4322ce8fec4a4f5ed65b7cf7509b958fb314f756fc3e0d5ed4453fe229413"
+      "bytes": 590,
+      "sha256": "d5c61177f6493a07a0560c8ec3fbbf7013b19f13fd2406e5fcc8d4e750f394f6"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-wpcli-and-ops/references/packages-and-updates.md",
-      "bytes": 530,
-      "sha256": "6b619fc294734078b758121e6bfab6e36e7de119a6a3a50bf3d004749136420d"
+      "bytes": 552,
+      "sha256": "23231f1073390f08dffe48b3ad0b536ecf4a2131fc87113c9147f59aaab8cc7b"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-wpcli-and-ops/references/safety.md",
-      "bytes": 804,
-      "sha256": "74628dbc5b0a6b78df40e2bcc4a1c2f9038ad2f0fe08734591868d944aa2d3fb"
+      "bytes": 834,
+      "sha256": "590863265e53a4f52ee7c834cf1df1a2b5a2865017e5d084e9dd01cfdd7d9ef6"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-wpcli-and-ops/references/search-replace.md",
-      "bytes": 995,
-      "sha256": "12b8f7d8aea1dfbca5610ab1680dca761c0512ee4ff628a4894e7bd56453b8ee"
+      "bytes": 1035,
+      "sha256": "13c8c05bcab2274ed25dbe3950090193e8bd1abd5ecf9dcbecc2e67a333791e3"
     },
     {
       "path": ".agents/skills/MJ-WP-builder/vendor/wordpress/skills/wp-wpcli-and-ops/scripts/wpcli_inspect.mjs",
-      "bytes": 3048,
-      "sha256": "156d432ad3867fa9e8d53d09c0614350c4d9e2f6909b861779de9b137e0857c1"
+      "bytes": 3138,
+      "sha256": "20b7349a4e884f710efaaf6870bfe1504cf33e6a78e52cd10af07a84e2ca99d5"
     },
     {
       "path": ".gitattributes",
-      "bytes": 13,
-      "sha256": "547f59603028195ff9f8a87d04c4651551e8bd0d68f075257dfd549cd846b25b"
+      "bytes": 14,
+      "sha256": "fdfa7b607b52326cb536a984c43634aaa9afd5fb2c3df583c525f68615a80fad"
     },
     {
       "path": ".gitignore",
-      "bytes": 423,
-      "sha256": "b3befc14aaee2660c1e45081ef116a582b408e188cc425cb3ae03b55e56aa2c3"
+      "bytes": 447,
+      "sha256": "65cd7efd44933fa5ad9ad2ed4300862fe535d69bad8e8b33abfb921e2ec57c73"
     },
     {
       "path": "AGENTS.md",
-      "bytes": 9139,
-      "sha256": "abff6b0b435df5e350e232d2ea7b2ab5b2012cdc30ecd5ca727c7136959a6f77"
+      "bytes": 9188,
+      "sha256": "07dcbcb5eb446e823c6340f08ce0a045ee1a1f244986c3de106305620552b8c5"
     },
     {
       "path": "FORK-NOTICE.md",
-      "bytes": 4448,
-      "sha256": "33cf2112c2cd8ccf7396993362760c0adf1c5d02d278d12908c1f9e618beeb0d"
+      "bytes": 4280,
+      "sha256": "7d95e07c883b026e72e99a5589eaf45b61ee240f2f08a0ed6e78bf9ccaf9c05a"
     },
     {
       "path": "MJ-WP-builder.mjs",
-      "bytes": 104,
-      "sha256": "5b223dd02c4d802714890a439babad6b96f361e8fa56cf03c979c5c20b619911"
+      "bytes": 108,
+      "sha256": "3016db05fd36fd623963a34e362ba409ea45e28bd600b02f49e426b256f0e515"
     },
     {
       "path": "README.md",
-      "bytes": 6667,
-      "sha256": "321a557d49c0ad5d9bc3631611ba76407829ccf89acd62efdf3777230a0c107c"
+      "bytes": 6690,
+      "sha256": "960f37a7fee7e50d424683a0e7cf86bd644363224af356c97a4bfc2124ca7a26"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 1318,
-      "sha256": "099e8f4dd53bffaff82ba230da45f085c6687489c0b2212d8aeda8cf3719d9da"
+      "bytes": 1343,
+      "sha256": "63ed28ef222498da1d47bdcc40dc5ced9d0f4740a6ee757fdfa203b99fb08450"
     },
     {
       "path": "config/hostinger-staging.example.json",
-      "bytes": 224,
-      "sha256": "e323be755980e4f7f52ab83912e9690839078b89dae276ed45d98781805c3768"
+      "bytes": 231,
+      "sha256": "8bacee87f1122aefabe506878780b17634b9e83d33e43e40ccfc71b9c275829d"
     },
     {
       "path": "config/wordpress-plugins.json",
-      "bytes": 3202,
-      "sha256": "491482b2b023c8ede0e65c499060d62caeb3842945e87e0734e394ab08cded52"
+      "bytes": 3240,
+      "sha256": "077a344e012e7e90169bda3f1246633ddb84eb1826277da2c9280fba50104be3"
     },
     {
       "path": "docs/HARNESS-GUIDE.md",
-      "bytes": 15289,
-      "sha256": "f8799dfe77c0de6dac82cced12244b7bcae065aefb73c3262a07f5a1105bbdfa"
+      "bytes": 15388,
+      "sha256": "a98f3600c01598eaf8a2e5c657fc70a234383a0e67f0ed42d3d2f5b3d9d9b3d0"
     },
     {
       "path": "docs/LEARNER-CARDS.md",
-      "bytes": 4797,
-      "sha256": "fbb49bea3fae43f2cf4ff0c0437ed6be3a9b2899a5d1bcbeea876e82851f3442"
+      "bytes": 4907,
+      "sha256": "0ec3805e71d837ad0bf99c323d31feac7af828cb8c58e715ed4b4cce7f99e2ce"
     },
     {
       "path": "eslint.config.mjs",
-      "bytes": 500,
-      "sha256": "af1c9fc66f89f620dc15526379513d14e3b7fc435b8fa7dc1b6cbf743fe158ab"
+      "bytes": 508,
+      "sha256": "cd025c6cd9d456e9f62da0f03074a456af16d8f86e0dfdd6d27a18f6adda56eb"
     },
     {
       "path": "examples/b2b-block-starter/AGENTS.md",
-      "bytes": 425,
-      "sha256": "5cdf4a8d971674783a1b3cf06e052105ed9118965e5dd1ed00e4e18d76f63933"
+      "bytes": 428,
+      "sha256": "d50763228055c1f89f6ce5a181e451f3028c81aea48931be1912692a42f95101"
     },
     {
       "path": "examples/b2b-block-starter/DESIGN.md",
-      "bytes": 2411,
-      "sha256": "2806076de0567a6affe2b82fc04152c253694dd03f686e4aa6766a15831846b0"
+      "bytes": 2430,
+      "sha256": "d0ab34d49d0f32a668fbd9ee4abb510d76a6bd9349d0613812c05f7ef1f04af9"
     },
     {
       "path": "examples/b2b-block-starter/README.md",
-      "bytes": 763,
-      "sha256": "b65709bbf53f62b146ddd2c56974424415248eb6e15bbe7fd7f575d8c06e6767"
+      "bytes": 770,
+      "sha256": "4f511c8bf26a763426fc6d9d6649a6bcb50c7f94fd81532d42a1fa7869709596"
     },
     {
       "path": "examples/b2b-block-starter/plugin/assets/editor.js",
@@ -1828,118 +1827,118 @@
     },
     {
       "path": "examples/b2b-block-starter/plugin/blocks.php",
-      "bytes": 4820,
-      "sha256": "e42dc3f4cb21dc62ae5fb125cc01b28aa0d8f46ecc8c6097eaa139e9598f15d7"
+      "bytes": 4861,
+      "sha256": "0df91569717b826afb6d4697090eb3430f5c361e53511264293cf1d34484b988"
     },
     {
       "path": "examples/b2b-block-starter/plugin/blocks/application-links/block.json",
-      "bytes": 251,
-      "sha256": "0141c015ffaedaeb2884eb1b31e51145ba79bd0c7d976becc57870fac3437e84"
+      "bytes": 264,
+      "sha256": "492b153bc88eb6cfb461db11868c6cc3ad2f0690fbefc12372c24eb287342391"
     },
     {
       "path": "examples/b2b-block-starter/plugin/blocks/breadcrumbs/block.json",
-      "bytes": 237,
-      "sha256": "bcb8b89cca8d31f3280e60617d19fc0664ce7ff130d9ffee52f60535f68fb042"
+      "bytes": 250,
+      "sha256": "a378a12b871a59c60560fb5edf4f922de04e732918cd82f039c61196817faf64"
     },
     {
       "path": "examples/b2b-block-starter/plugin/blocks/category-controls/block.json",
-      "bytes": 323,
-      "sha256": "e8618b034030d0a9c7a957fa673a6ce026a569b816cafd3e3566294346c8c708"
+      "bytes": 338,
+      "sha256": "3bf599c51c2f30a47da0d9526023e44477cb6f15a0e9394787888b7cac86d91e"
     },
     {
       "path": "examples/b2b-block-starter/plugin/blocks/enquiry-form/block.json",
-      "bytes": 313,
-      "sha256": "8f89b8a405be4facd5742080b50a2e29d4def2cddf65df1b3ed2851386fa3c8a"
+      "bytes": 328,
+      "sha256": "5b12d0c411e7752b899bc5be1acf16448909f7045efd23f77cd5857d27a7c580"
     },
     {
       "path": "examples/b2b-block-starter/plugin/blocks/home-families/block.json",
-      "bytes": 315,
-      "sha256": "ca7f439379e76dfafc0a07346ecb2e2b53b7324ba7cdb9d737d6702c14167934"
+      "bytes": 330,
+      "sha256": "db5cd887368dddf5de1276c0e256d1c2188e7ac4ee4a06dc4167901a242c93dd"
     },
     {
       "path": "examples/b2b-block-starter/plugin/blocks/product-cta/block.json",
-      "bytes": 311,
-      "sha256": "c27b182022144a739355cad134445ba4cd526a0d686f4ab322c6e043e209d692"
+      "bytes": 326,
+      "sha256": "17532e1f2a087dc7b5ef9ef46ef9a2dc2094b419b8f69d94c7553cec59e90d3e"
     },
     {
       "path": "examples/b2b-block-starter/plugin/blocks/product-facts/block.json",
-      "bytes": 239,
-      "sha256": "6cf9bacb24a8de0f4d2f5958f71f7fcc2342acd5fd820f76c0752f23e7d3ca74"
+      "bytes": 252,
+      "sha256": "cffb48b32a3d801fa29020de7fd5b4302b630125d0a79bca91d45c0838b09aa1"
     },
     {
       "path": "examples/b2b-block-starter/plugin/blocks/related-products/block.json",
-      "bytes": 246,
-      "sha256": "a6a55dcaf72d2dccbdb5841f16db7c29a9bed8ab7db599c74ead201e90d1c2d3"
+      "bytes": 259,
+      "sha256": "ea870fa5f2e6a3ffdfd4a81ceeafa740e2026fda7ce20832c1c2eef9b47f7c33"
     },
     {
       "path": "examples/b2b-block-starter/plugin/blocks/specifications/block.json",
-      "bytes": 496,
-      "sha256": "9e0b7f39af488e5604eab8d32b49541179a235a93990546887391489c0ed2ae0"
+      "bytes": 521,
+      "sha256": "a4d649b9208c3bee3e1df54990a023451ecdd3e4233467607c1b8fbd4610e8d6"
     },
     {
       "path": "examples/b2b-block-starter/plugin/inquiry.php",
-      "bytes": 1292,
-      "sha256": "d9dcb17f47d19f9eb6ad949dba588d7a952d6092d5f757246c158ee64d8dd222"
+      "bytes": 1307,
+      "sha256": "2a3378e0a287e4216f8104b376559b0b17d2566fe8ba78ddd467a0d120bc71c3"
     },
     {
       "path": "examples/b2b-block-starter/plugin/seo.php",
-      "bytes": 1013,
-      "sha256": "c08eb2fc7cf91d1a712ae36bdf78cf0fb0ef0f7e341cf17c6240cecb22464913"
+      "bytes": 1036,
+      "sha256": "2e729708b7002e26a05044aded74dd65606725e6f458efe056f4c1609a78fb12"
     },
     {
       "path": "examples/b2b-block-starter/plugin/settings.php",
-      "bytes": 1222,
-      "sha256": "f2f697445227a1896b88c5ea7dca2f3a8e9f314c505598295c6a80ec9286f9e1"
+      "bytes": 1243,
+      "sha256": "b37af863439ee1607a6fc63d8fda324c95d4a32a52c11562cb0084fffb2896eb"
     },
     {
       "path": "examples/b2b-block-starter/plugin/site-model.php",
-      "bytes": 4499,
-      "sha256": "21bc618f2ccc3e0dcc6fbeb340f96744de8c9eeb3b5007b44160a1a0989a9ebd"
+      "bytes": 4551,
+      "sha256": "a06a26696b67d3387e93cc834f4858980a9a2ac4e83ca2cb5dfbce75efeb5c68"
     },
     {
       "path": "examples/b2b-block-starter/plugin/view.php",
-      "bytes": 2573,
-      "sha256": "af5d6dd09344b7daee6ccbf1cb0ec1ac70e6bef52bd90d1baf37b9054e39dd36"
+      "bytes": 2596,
+      "sha256": "86395051f225f993fdad320992eb4b11a4e2004d0f496608d1be0c21d389db8a"
     },
     {
       "path": "examples/b2b-block-starter/scripts/release/baseline.mjs",
-      "bytes": 3994,
-      "sha256": "98ae381071b5d5489266796f14bf38a080628ee642ec49c15456a82e37b49fa1"
+      "bytes": 4054,
+      "sha256": "b0113b111df847fd51a3c5d1dd96eb25b36ced341e6eef7dbf6f49e10d6c500e"
     },
     {
       "path": "examples/b2b-block-starter/scripts/release/files.mjs",
-      "bytes": 1611,
-      "sha256": "70378a131686aae4da25c6f35d024ff533330434b08b76e77d62faa08cc81074"
+      "bytes": 1637,
+      "sha256": "54db84539a5921036285cf47aeff981bcf439f199629007f502e675a78566535"
     },
     {
       "path": "examples/b2b-block-starter/scripts/release/overrides.mjs",
-      "bytes": 1294,
-      "sha256": "2686713e3badbb5416b7440bae36a3b222363fb5400b5b5afe143db76b997da5"
+      "bytes": 1310,
+      "sha256": "ace99e9b1563192cf745ab0128bbebc24cf87a47bc1164b6b1170eee18663629"
     },
     {
       "path": "examples/b2b-block-starter/scripts/release/resolve.mjs",
-      "bytes": 2330,
-      "sha256": "2eb1f90eb6293fc78a43f0cbea0ab4e815f2a05701fe788ad50851d4620289b8"
+      "bytes": 2362,
+      "sha256": "facd39e861b27f57360b34eaf88de0dd89ed39219d6ad1d0015236c6f8b91e3a"
     },
     {
       "path": "examples/b2b-block-starter/scripts/release/theme-diff.mjs",
-      "bytes": 1853,
-      "sha256": "f37cfe18418c4718e074fa2859885e487139437e13b1fd36f80b16fd9e5ae250"
+      "bytes": 1880,
+      "sha256": "fcd9938bc31455434fef4f222cd3d17dbe61077a1281a935f1e32a84497cd5dd"
     },
     {
       "path": "examples/b2b-block-starter/scripts/update-preflight.mjs",
-      "bytes": 2224,
-      "sha256": "54aab35c1a44e3569c5658c91b1a54e83e9e4d798c1707b8860cd77e8733d16a"
+      "bytes": 2259,
+      "sha256": "435550222ea1748d164d8d7f164493cba82d26778b1a90e4ca6510e2a586c36b"
     },
     {
       "path": "examples/b2b-block-starter/theme/assets/fonts/OFL-body.txt",
-      "bytes": 4387,
-      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+      "bytes": 4480,
+      "sha256": "4b8929f05a122b7abb9059501dc7dc4df86f8c97d5a1769d60d82cf2d2795dde"
     },
     {
       "path": "examples/b2b-block-starter/theme/assets/fonts/OFL-display.txt",
-      "bytes": 4377,
-      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+      "bytes": 4470,
+      "sha256": "b4cc842153e834885f3f9385ce26de4e1213d3ffbe473a6c0519e5522a8e3608"
     },
     {
       "path": "examples/b2b-block-starter/theme/assets/fonts/body.ttf",
@@ -1953,288 +1952,288 @@
     },
     {
       "path": "examples/b2b-block-starter/theme/assets/site.js",
-      "bytes": 1631,
-      "sha256": "4e722dc1f23deda4678d00b3a1b3a26b0dbee6d90b38578abff3093a0af8d628"
+      "bytes": 1654,
+      "sha256": "4f1c27a0b36c8d6a0551dd651757167e2bbbfafc811c0c887e58340b370c550e"
     },
     {
       "path": "examples/b2b-block-starter/theme/editor.css",
-      "bytes": 197,
-      "sha256": "0da22e52669bb4485e6e617cb2ec0821250ad04513e0bf3c6a9c3febff454ff4"
+      "bytes": 198,
+      "sha256": "ee267532551dff7359c27ad5299c36e6e9de8fa8bb559352acc46b963e85539d"
     },
     {
       "path": "examples/b2b-block-starter/theme/functions.php",
-      "bytes": 1953,
-      "sha256": "1211acafa7818f0784454043fcb5e7fbc966e3f325034f8158a03867972607e2"
+      "bytes": 1980,
+      "sha256": "ea1e6f7dcd458ecfb2a6547948955d71de1b8dd186b4bed302d1044f17987c82"
     },
     {
       "path": "examples/b2b-block-starter/theme/inc/view.php",
-      "bytes": 215,
-      "sha256": "5705ee3b0bff010525c2d694eea95cd200a11dd23927c6e2ae167f22bfa2c9e8"
+      "bytes": 219,
+      "sha256": "4f6eb7c5bb585cc68d924331c864278fb3cb6e3ecb165da62f34165068986342"
     },
     {
       "path": "examples/b2b-block-starter/theme/parts/footer.html",
-      "bytes": 58,
-      "sha256": "929909ab130b7ba28a18e6f2524c24604482521e26fda94b10fb20f05c5510cb"
+      "bytes": 59,
+      "sha256": "03e0fc902d85785375831429f01f21a8a0827d8cf559e16472d2be58b7a29a5a"
     },
     {
       "path": "examples/b2b-block-starter/theme/parts/header.html",
-      "bytes": 58,
-      "sha256": "fa7e4dab9afa3cf61f9b46bd930e8804e7f63132f4b3438c17dc33d96f2bdd2d"
+      "bytes": 59,
+      "sha256": "37d0b78753f43b288274415a9018cbfff8393b334c8e16efd9fc25a62c7c05f9"
     },
     {
       "path": "examples/b2b-block-starter/theme/patterns/selection-guide.php",
-      "bytes": 1584,
-      "sha256": "6154d531cbe16835ba0c631aafa6a29c76c55481848dc959e08436cffb1e0ada"
+      "bytes": 1599,
+      "sha256": "744597148bfcf4071d2f609f9a3231787125731055cdec03c3c8f6f7f4ce0026"
     },
     {
       "path": "examples/b2b-block-starter/theme/patterns/site-footer.php",
-      "bytes": 2271,
-      "sha256": "e10aad3d2b3c57b6461e576e8ac7145ff94afd3c0cb5507e0c30da98bca95709"
+      "bytes": 2286,
+      "sha256": "ae5e92106ef8c6181f9cdfa378b38d67caaaf11d99529ecbc02d99b8463dbdc5"
     },
     {
       "path": "examples/b2b-block-starter/theme/patterns/site-header.php",
-      "bytes": 2311,
-      "sha256": "25d32d9c2e74273a1aa65948994bc2a9968a79a4f87dad9131d3ec9cbcc90798"
+      "bytes": 2337,
+      "sha256": "6d6894c8c2f6be856ba4d57e3c16a4d67e7d02b3bec9fbc184bae1fd28e23a87"
     },
     {
       "path": "examples/b2b-block-starter/theme/presentation.php",
-      "bytes": 1421,
-      "sha256": "20142e456670b6083608163b0edd0ed7ca2985c7a6e1ade677a57b3482510c1e"
+      "bytes": 1435,
+      "sha256": "832992668e4e28e0a45f4e5bede3a877f95c215294f10f52c117a631d8c1543c"
     },
     {
       "path": "examples/b2b-block-starter/theme/style.css",
-      "bytes": 22720,
-      "sha256": "afd8670c7105596b5b09be083e3d4827bbfdff5ba7656e54f09954ac2893d227"
+      "bytes": 22746,
+      "sha256": "ee698d69e14afcf289bdebc3960fca040ae1a8aae7e4564edb30060540ac35ad"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/404.html",
-      "bytes": 2247,
-      "sha256": "1907a186b4a24bcc3d7aed369adc72775b72ddc5295ee45fd30215ea581ae013"
+      "bytes": 2248,
+      "sha256": "1cf53f351171de213f8abc809330c5e8ce33a8fb3ce872defeb691c90f0ad2b7"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/archive-hd_product.html",
-      "bytes": 3422,
-      "sha256": "286e27e505e954ed816d92447d6ce7a527bd35c3011c5b67a14cb4e282d759ff"
+      "bytes": 3423,
+      "sha256": "02ee9e92e57362d7712e85043332f1631bc8134d6ffadaedd24d0269c6ef13fb"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/archive-hd_solution.html",
-      "bytes": 3186,
-      "sha256": "921529c4f261434612a79a9227df03fbcd4b18fb8919a0032518e6b77d037288"
+      "bytes": 3187,
+      "sha256": "bb692006c12f5c26f76ebe0e876318bb541fa757e8c3fe7bc4d2cd752a027469"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/company.html",
-      "bytes": 307,
-      "sha256": "c3685c851398db1a94a9db6c718e20c0443a7105f6123a0bc4330df5303c5b5c"
+      "bytes": 308,
+      "sha256": "57df30226211ab1d399ee92f407ea7357dbb73fb8ada746eadb2bfcb7c12cc48"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/enquiry.html",
-      "bytes": 3887,
-      "sha256": "383868b0fa45d65a2c0f8ed6cb2577f67107cfbc76abaa7e97725b71945c5f65"
+      "bytes": 3888,
+      "sha256": "3f7125da1d213b407309f0dcd858d293ffd20bc3f25e435cc3c645addf675eb3"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/front-page.html",
-      "bytes": 307,
-      "sha256": "c3685c851398db1a94a9db6c718e20c0443a7105f6123a0bc4330df5303c5b5c"
+      "bytes": 308,
+      "sha256": "57df30226211ab1d399ee92f407ea7357dbb73fb8ada746eadb2bfcb7c12cc48"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/home.html",
-      "bytes": 3153,
-      "sha256": "fa36fe906d864fa186f8503d4f87440fa74c5c0466b661458b090cd7d536ed49"
+      "bytes": 3154,
+      "sha256": "e4e97994152413243f45fb98bcb6b1bb4d0b8143e2bf5ab3ae7ac40595ebe438"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/index.html",
-      "bytes": 2805,
-      "sha256": "c8161be5b4a226f21209282618d07d75bcf59fd461af67f63b2f27b0f0cf678c"
+      "bytes": 2806,
+      "sha256": "8334ce94cc5ec754abe5d0ab917aa6079ac6e4d1e9dae20ea27ba5786dcccd62"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/page.html",
-      "bytes": 1922,
-      "sha256": "9b48c3a81f2a7d95e0511da60f2c2963fc69651c3c3505d56305578ce77bfa6f"
+      "bytes": 1923,
+      "sha256": "c280ced2d24a41cd0aecdb4d8c52dbf172a9eb785a7b20b7142910e52ce90b82"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/product-editorial.html",
-      "bytes": 6953,
-      "sha256": "9e6cb981b8438adfbdf0dcee18ada9c4b0bbcc56540fba4d17e612677da489c5"
+      "bytes": 6954,
+      "sha256": "0edfd5a686ef3b931b93aa562cba90834ce8878af40f5553673bce39bc7dce8d"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/product-standard.html",
-      "bytes": 6713,
-      "sha256": "a8f2aa013e02f7c04dafa3c40ebd034cd45e05435c84c0ba6d156dbd15c8726d"
+      "bytes": 6714,
+      "sha256": "5570e84ed9986d12a49d8013da6251c29d0d3ae9980cc4751dcd54cd25811374"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/search.html",
-      "bytes": 2833,
-      "sha256": "c5b1818227b7aaf6beccb898e21a415e2c1ece59fc026b8cea12952549dce070"
+      "bytes": 2834,
+      "sha256": "e68a567ed85a9556fe914ca3a6df99abda1256f2d776b0d4966766efd4b99847"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/single-hd_product.html",
-      "bytes": 6713,
-      "sha256": "a8f2aa013e02f7c04dafa3c40ebd034cd45e05435c84c0ba6d156dbd15c8726d"
+      "bytes": 6714,
+      "sha256": "5570e84ed9986d12a49d8013da6251c29d0d3ae9980cc4751dcd54cd25811374"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/single-hd_solution.html",
-      "bytes": 3043,
-      "sha256": "c3572b9b1b4f7a11ac9f6e61fc0f7f485ca7812128d818adb2b787debade66a1"
+      "bytes": 3044,
+      "sha256": "47e4b9a96a881de04aa20a451f62ee7daa52f5aad6cbc26a13b888e212106a8b"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/single.html",
-      "bytes": 2077,
-      "sha256": "2ed80e0e770975145c87e2a4e166601e4dee2105c720c1cd022311bbde1fb389"
+      "bytes": 2078,
+      "sha256": "59e4992aee59f8521a7dd7f9a96ac2b8c56927b573a09cecff3d398496df3255"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/taxonomy-hd_category-editorial.html",
-      "bytes": 4469,
-      "sha256": "f4ac2bf7334c9c364ba08aa006beee4e7b6c286b309ca523044d5aa78fbce32d"
+      "bytes": 4470,
+      "sha256": "890756012ec4b9e07ff2841edc72172731ffb733d45fdbe9c09a738e03fcebd8"
     },
     {
       "path": "examples/b2b-block-starter/theme/templates/taxonomy-hd_category.html",
-      "bytes": 3402,
-      "sha256": "708d20fa7a9439bf84aae427c6e04efa2d7e27496dc54ab7767e8a91cdc77e33"
+      "bytes": 3403,
+      "sha256": "cc01bff577d529940d1cc6c8cbce5dc7baec8055384d91bc67a82a7d24c73510"
     },
     {
       "path": "examples/b2b-block-starter/theme/theme.json",
-      "bytes": 2697,
-      "sha256": "f5029d00a5d19ef703c92f5b53fabcfe09dd65247fdba032fea7bed9e34e3eb6"
+      "bytes": 2835,
+      "sha256": "eb0d29d40fb667e09b8d29b130df8f3628d3630c73172bf596399daf32431e51"
     },
     {
       "path": "examples/classic-b2b-starter/.gitignore",
-      "bytes": 168,
-      "sha256": "1dbacbbd7c7103b235e5f57f23a2488f1878168b7e9ad411dcc1498da157f2a4"
+      "bytes": 180,
+      "sha256": "9e186ceaac961af5d98851f65ca8b146446cfb0516f1bf7ea90a64748c09774a"
     },
     {
       "path": "examples/classic-b2b-starter/AGENTS.md",
-      "bytes": 3534,
-      "sha256": "964863c3733aefcb634c0fdd9a6a10bcba105bc738706f084c9789322b3de0a1"
+      "bytes": 3454,
+      "sha256": "50e264ed1c6e0769de7c7b33681927cce53194373511c7153287e98b84b1c263"
     },
     {
       "path": "examples/classic-b2b-starter/CUSTOMIZE.md",
-      "bytes": 10629,
-      "sha256": "99a86a2793a806c10b78ca740bd46e973f4bcfd8899b31ccce51e2ae25bed4f5"
+      "bytes": 10794,
+      "sha256": "528258b707be9f0ac3004c24aecd31ee8f8e9597f696ffb596459ebf5fa086b3"
     },
     {
       "path": "examples/classic-b2b-starter/DEPLOY.md",
-      "bytes": 9794,
-      "sha256": "aaa1e7a43ba26220e8f49ee1a510fb9975124377886ff29c4313715503823f9f"
+      "bytes": 9621,
+      "sha256": "04e54506778b0b91427842e4f81520fc1930224255c765136607416174678695"
     },
     {
       "path": "examples/classic-b2b-starter/DESIGN.md",
-      "bytes": 17743,
-      "sha256": "367d4483bd20bb4345dd6fbef5a54fc62acb60fad4aa80b8cef54f6fb6e550d2"
+      "bytes": 17845,
+      "sha256": "07ca73a00454b4cd98c2f517ecdf6fa824b30358aa51bf386caee226e803bf9a"
     },
     {
       "path": "examples/classic-b2b-starter/README.md",
-      "bytes": 36453,
-      "sha256": "cc73c08f2eea1a4e081f18269b5faea8d7d01e1fd769d836cccd3137a79792c4"
+      "bytes": 35996,
+      "sha256": "6dfe0177f37b27224fed520d0684fc901774c5f68602da140409e8cd2bdc36bc"
     },
     {
       "path": "examples/classic-b2b-starter/REBUILD.md",
-      "bytes": 1134,
-      "sha256": "02dd22f3f010551a16ccb618cd38256f38bd609ceadaf8ac78689634a5dcaf45"
+      "bytes": 1152,
+      "sha256": "d3075b89b37f18a35863ded9e6256285a98bb3da4d803dabf8a121a9bdbca810"
     },
     {
       "path": "examples/classic-b2b-starter/config/editor-block-patterns.json",
-      "bytes": 2818,
-      "sha256": "5d65b113a96999c48cb0f168fae75300cc5600fadd888e8ae03aa699ad0d28ee"
+      "bytes": 2862,
+      "sha256": "ecc05996fad22a36e833d93443d192469a5a755f3930bc9ac3550e9cddf79ff0"
     },
     {
       "path": "examples/classic-b2b-starter/config/release-checklist.example.json",
-      "bytes": 434,
-      "sha256": "36bf2322a256f7f5c8c65792cea998da269f722a4e3b88c56593a31b1345a046"
+      "bytes": 456,
+      "sha256": "5a9624f1762f556151448072c31d1b86841ae5e4d3e39021a4b2ba89f974e65d"
     },
     {
       "path": "examples/classic-b2b-starter/content/media-map.json",
-      "bytes": 3,
-      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+      "bytes": 4,
+      "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
     },
     {
       "path": "examples/classic-b2b-starter/content/site-data.json",
-      "bytes": 197,
-      "sha256": "18f4b0eae5d4bdbeef09f9492ae453b047f5a69529b8e239ec0f0f1173c3ffe6"
+      "bytes": 210,
+      "sha256": "d66ebcbb526399c106e6ae374793fce3399503460d84cdbbeecebb07a139e20b"
     },
     {
       "path": "examples/classic-b2b-starter/docs/ARCHITECTURE-COMPONENTS.md",
-      "bytes": 3080,
-      "sha256": "b5d5a6f8486e8305bcdeb145dd4c3cf4cc3e03afc196aa2065bec8d29153a061"
+      "bytes": 3128,
+      "sha256": "71843e00224900acfc26a8e7a404be118667279eeb6c7a4a3d044d5cca88dca2"
     },
     {
       "path": "examples/classic-b2b-starter/docs/BLOG-EDITORIAL-DESIGN.md",
-      "bytes": 6072,
-      "sha256": "c7e34148398212041e9ba4d73118e631a7a23dd68a112bcd84fa4a6e1f3597a1"
+      "bytes": 6119,
+      "sha256": "269dae62c248e45676b00f1c327ac79b02ecac0383cd51f8fe2ad1de5c24ee88"
     },
     {
       "path": "examples/classic-b2b-starter/docs/CMS-CONTENT-MODEL.md",
-      "bytes": 6499,
-      "sha256": "dd0921846cf113012c96fd826714fd07ec96034a1f03122e1205251a2ac02c75"
+      "bytes": 6594,
+      "sha256": "685b1a70eeb525029bf69a74836c1e85e7eb3ce602bd9cd153efacf06899fad6"
     },
     {
       "path": "examples/classic-b2b-starter/docs/CORE-TEMPLATE-IA.md",
-      "bytes": 3027,
-      "sha256": "db9da64573af69072f0ca308cdea37fe4d095729fb1abd8e2655aea5e3be0fcf"
+      "bytes": 3167,
+      "sha256": "eada64a3ee61ab128ddf2cef076bc79ae8ed2c7057334460a05789d3597cb2c3"
     },
     {
       "path": "examples/classic-b2b-starter/docs/EDITOR-OWNERSHIP.md",
-      "bytes": 23085,
-      "sha256": "c9b90ed17b1657e59d627f0a9b3dce99aeda0695f6b1f392e4fffce5a5400b10"
+      "bytes": 23219,
+      "sha256": "fd9ad1157264e25e3e1d83c3b7967b0b8946b3700313aa54498f2a59bb077fb9"
     },
     {
       "path": "examples/classic-b2b-starter/docs/HOME-DESIGN.md",
-      "bytes": 10021,
-      "sha256": "fee1a4b7d554b310432df2ef4b34161efd41d9a437958384dd3f96c178bccd1b"
+      "bytes": 10073,
+      "sha256": "b6e5e12aa3203f47737d3fb32db8387b8d5880d42c44a81530a98aee064f5376"
     },
     {
       "path": "examples/classic-b2b-starter/docs/INDUSTRY-DETAIL-DESIGN.md",
-      "bytes": 5664,
-      "sha256": "9e0e1066e5e9d47b8d4b38e4b67a9c72fa463cfa930b0ec0c0ba91a43a6affaa"
+      "bytes": 5704,
+      "sha256": "5d4936d56511aa5b7f1118699019f071585e28aac9bcc777adc83a81a9a253bb"
     },
     {
       "path": "examples/classic-b2b-starter/docs/INQUIRY-ATTACHMENTS.md",
-      "bytes": 10539,
-      "sha256": "4958dad2cbfd5d379e344301428a16ed644707c1bb9c4cfc58b4abed084f2583"
+      "bytes": 10582,
+      "sha256": "0d2d65cfc1d31cedab82954ddf68ff04558f1639950ebeb38a4152b45518c71a"
     },
     {
       "path": "examples/classic-b2b-starter/docs/INQUIRY-ATTRIBUTION.md",
-      "bytes": 13886,
-      "sha256": "3b638b65bb39317d0f513f828a7323362f812e01965b5b1763d4660276226c2a"
+      "bytes": 13957,
+      "sha256": "88a6244fe83a7c58271dee5108618f373d6a6d619fcc5caf14d0e13ec620d055"
     },
     {
       "path": "examples/classic-b2b-starter/docs/PAGE-ARCHITECTURE-V2.md",
-      "bytes": 6252,
-      "sha256": "41558557dc29306c7998abee7d09f6ac51bc4207a5be7d4a4c84ad4b02b40f36"
+      "bytes": 6386,
+      "sha256": "d5cfab7eff2c06715a04e9813d18b7f92fc5569f7c2b31f8523b21a5a587b327"
     },
     {
       "path": "examples/classic-b2b-starter/docs/PRODUCT-CATEGORY-DESIGN.md",
-      "bytes": 15578,
-      "sha256": "c984a8143e331c1a36ed68ff17330dbda7c179dc928053c653b60a05a503c31a"
+      "bytes": 15684,
+      "sha256": "114b1b4585d6fbcad95e34c90e43d31add1e7954616666ff7fa1d9c95bb51e18"
     },
     {
       "path": "examples/classic-b2b-starter/docs/PRODUCT-DETAIL-DESIGN.md",
-      "bytes": 21814,
-      "sha256": "c397ea12be83c08418a258fbcf3ffa2b57226c92b135177b803366c778b0e717"
+      "bytes": 21978,
+      "sha256": "eb4cdbb3fc1fc895b661e5c882f68a74437895b89dbbb8e1e4c7c9675a7faa53"
     },
     {
       "path": "examples/classic-b2b-starter/docs/RELEASE-CHECKLIST.md",
-      "bytes": 3630,
-      "sha256": "c9acf71e7dcaa0bec2b990e741746371999f9b99587da42d7ebd76716d5a0a60"
+      "bytes": 3666,
+      "sha256": "6bd78977e3c13efe768dc39a11788c1d2cb5d3ab9557950b6e9d85c5c544a79c"
     },
     {
       "path": "examples/classic-b2b-starter/docs/TEMPLATE-SUITE.md",
-      "bytes": 5726,
-      "sha256": "950d81d1e6f421f9d25852dfbc842c4cda4f8b3c69142524890874a882e74fb5"
+      "bytes": 5814,
+      "sha256": "2d74db98d02e08a34f62bff29bb991eaa1902a970eec09c02f8381eea6b8084d"
     },
     {
       "path": "examples/classic-b2b-starter/docs/brief.md",
-      "bytes": 108,
-      "sha256": "29dfdfea569d28d5fac53730b274dc99f37d2560ffd46a23493d266f6cfb48b5"
+      "bytes": 115,
+      "sha256": "cf797360492212b29eb8872b2a9cf1bfe734fffa4cdd7e993a85b147be72ea3d"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/assets/css/category-management.css",
-      "bytes": 593,
-      "sha256": "cdf2270e2cfcde860fc7d24f2f44a5886d400e0e2fb7487cf244049fea90a3bf"
+      "bytes": 602,
+      "sha256": "0486654e6e1fe03868db0650f68045cb2ce553f28079f3eddc2777cec370cd50"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/assets/css/inquiry-attachments.css",
-      "bytes": 1514,
-      "sha256": "73c85a1b4a1ab6d2b2cdae72d494f255a640ee96506d1ed85f6864ed4da21c2b"
+      "bytes": 1528,
+      "sha256": "614ca7a578d00db8f830cfa7194867211dbad1b7397c224cf88676df7020d82e"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/assets/images/example-author.webp",
@@ -2243,213 +2242,213 @@
     },
     {
       "path": "examples/classic-b2b-starter/plugin/assets/js/classic-submit.js",
-      "bytes": 921,
-      "sha256": "2495b19feb69268e8bf59b522b66384ad05609204e668bc562726ab3a810c4b7"
+      "bytes": 942,
+      "sha256": "f3ea3d1431928d43845881095dd4f45b9ed0bd6951c051d631dbaf0d97229c52"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/assets/js/inquiry-attachments.js",
-      "bytes": 4689,
-      "sha256": "e13f251e1deac3846d8bd5f0d0888bd4fc2f375567c7c156f33946402e6b7c04"
+      "bytes": 4761,
+      "sha256": "79c4dc26253b853885b8fbdf3548e0f9b23af0dae0cd823fc4131b3556e8a35a"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/assets/js/inquiry-attribution.js",
-      "bytes": 12121,
-      "sha256": "332ac927511605792e09ecf3d5e0ba92491e4adc6591385f1c8942f2cfeb1519"
+      "bytes": 12371,
+      "sha256": "6b8d6988483e647683788d2ea5ec708407fe7c956298eb6feab241b03efa82bb"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/assets/js/template-switch.js",
-      "bytes": 995,
-      "sha256": "3b1a661671a63e2c0289d2e817859a89b96c7bea90f676183dead7186f557438"
+      "bytes": 1018,
+      "sha256": "4a7e8ce092a646524129c11d244fd2bd0b23c3bfe892b78ff010dcbb00135120"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/about-content.php",
-      "bytes": 3335,
-      "sha256": "10ac8c6c1d1eb0a1eeee4fab98bdfde73236b1dfac900d08edbd6e60a48885a5"
+      "bytes": 3378,
+      "sha256": "9358eb1df340cd68d52dc8db7f83bbe69ba9a8ba3049c1bc634a1508b24a7a84"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/acf-rest-revisions.php",
-      "bytes": 5188,
-      "sha256": "989ed91d0804191382fabcbf26c9215eda94089e53e54968d85b835a22fd43bf"
+      "bytes": 5285,
+      "sha256": "1f9cb1ad09b5764c52d008905582bd4788da030d4d53daa55272a952f17bea12"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/author-profile.php",
-      "bytes": 6811,
-      "sha256": "80b4b437ba859f87b3caacd914164cdba286a6a7716e0177f8104998c8cb0e11"
+      "bytes": 6892,
+      "sha256": "df0881588f2f8b33ffcfef2388e647e5baeb4dcb5c051ace1d2c97526a287a93"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/category-associations.php",
-      "bytes": 4872,
-      "sha256": "058d9c0fa2bf99c2da0ae6b0eb7a6fbe3153d31dedda5c83bbf4686ea9991a00"
+      "bytes": 4948,
+      "sha256": "52e35d17c1fd9acd67795bbef791c95a3072ecf9bce257c11b4dbb0876e5f21b"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/category-fields.php",
-      "bytes": 10038,
-      "sha256": "c0ca89782e73265beab2a8626fdea0c017880692a519883b5ade8e49d397d340"
+      "bytes": 10130,
+      "sha256": "09081053aa30d5c9e5c4898eb0986c7ae84d7c95007a0af655bd2ef40216564f"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/category-management.php",
-      "bytes": 7958,
-      "sha256": "c2ea22b1fbd454c0a546932aab558b3d73702b0927174018145f573427ba5540"
+      "bytes": 8090,
+      "sha256": "cbbb65ab5ef8a35e55a9b6bb75a878aa624d1eaa754eabc8ec730c97706f3d03"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/category-pages.php",
-      "bytes": 14320,
-      "sha256": "d7f4bd02b04d589a4cd974efab3fd051fc45d6aff15619ab4b86d8b50145c2a5"
+      "bytes": 14552,
+      "sha256": "e7d29713c06ac66733c7ea7bb01c03be63788e3a502e68c932e7c1fd3d1bcc55"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/classic-submit.php",
-      "bytes": 989,
-      "sha256": "a6ac81b8e98c913dac0f1f6f14f6c749b638b854a7ad6c2fad408f4d9949e916"
+      "bytes": 1010,
+      "sha256": "95a4e1cc24df38cf317e5130783de521327c7e6f9ea8513f15e6a0707fce3334"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/contact-content.php",
-      "bytes": 2162,
-      "sha256": "621b09a5d77c7dff0ca30231baab0f9350d43f8a4a61c77e4d835e2df7c8f926"
+      "bytes": 2201,
+      "sha256": "3a96c3c841b59dd0f190e258876b364c6fcc10654d36d07b9204233040a3aadb"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/editor-help.php",
-      "bytes": 6064,
-      "sha256": "c9b0188d3f70adde5682ba9877816d258e9b2c500b8b1916b3bf6350c4aabb05"
+      "bytes": 6119,
+      "sha256": "1977bec507f71f014fb6519dd78dee83c368f9663065f183d2f62474aacfd21e"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/home-content.php",
-      "bytes": 11869,
-      "sha256": "324dc5a4a6fbde81aa021f0ab035a5d2f0e4be7c7889b69ec3a76351a38bd743"
+      "bytes": 11991,
+      "sha256": "4fb1efb74e96b72d5c746eaecf6a03e7823fad6ee7551835ef9d6ee9adbc46f2"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/industry-fields.php",
-      "bytes": 7065,
-      "sha256": "b40022dc02e9d2ee99289f82168a5ebd39cd50e6b9f01e282614be7b98681ad6"
+      "bytes": 7131,
+      "sha256": "d79536f17ef26a0caec3e638ba3c8ffb66d5b1e4de0a7c0eedba3699145270a2"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/inquiry-attachment-field.php",
-      "bytes": 1848,
-      "sha256": "4e7626c69e36d343f961817f4ede695f84e3f72e656defd2307890d89a9fe460"
+      "bytes": 1867,
+      "sha256": "01487e44274afffb74f81ce32919f8cf2bad9f09ee980266cc0b647acb93b0cb"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/inquiry-attachments.php",
-      "bytes": 19517,
-      "sha256": "7d4d62d7faef4852a27391be95ca2d1a7a5de3a46299304cb3b6ca4802b87d49"
+      "bytes": 19790,
+      "sha256": "2df86d6ee94200c0c78f292e6fbc1c8fd16f90ee4349ac54f7cb542d95e250c3"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/inquiry-attribution.php",
-      "bytes": 20077,
-      "sha256": "e841291b54f6e664e381f67e7fe40263e84754559cc49ffad33e11ebd3dfb76c"
+      "bytes": 20444,
+      "sha256": "dd0e3a89bf152d791ef0fd13bbd220609c94a1f2fce0114042579243f1545f1d"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/inquiry-thank-you.php",
-      "bytes": 7438,
-      "sha256": "2ac8b87e1b3cc6555e142697f59a3235a0930907befb2af8bab28844f806828c"
+      "bytes": 7558,
+      "sha256": "ff569a34371e418075ce853f8aaacbec4c66f1fcdb6702252f5f3502ddbc7d7a"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/includes/template-switch.php",
-      "bytes": 939,
-      "sha256": "4c24ed1e51da6b8bd91c6d8fda62f3c04dbe4af2a88a2e649d1a6aa2979550e6"
+      "bytes": 954,
+      "sha256": "2fea4110c28ad21ab3fcbc3917158499e9a196a536c899ba11e1562ec63f8e5a"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/modules/footer-fields.php",
-      "bytes": 5326,
-      "sha256": "d2fa52ad1a929ffe263f960303a3f6d3cad819e61c15970f788e7f460ee7bff0"
+      "bytes": 5406,
+      "sha256": "6e951981a4ebfd381424202f7328b0093a6279d95ba6ceabcb2147d3fbf51c63"
     },
     {
       "path": "examples/classic-b2b-starter/plugin/starter-model.php",
-      "bytes": 55098,
-      "sha256": "60239e1547db0b124302b323147f6b25573c6abe3bba9b88d55f06880f6cb9c7"
+      "bytes": 55946,
+      "sha256": "5b5659ecae3a76da895c6053a8686eb45e12a8845b044bc14daff41de4e771bb"
     },
     {
       "path": "examples/classic-b2b-starter/project.example.json",
-      "bytes": 2328,
-      "sha256": "e0e904cb61fb95410a126169a41b409fbf999f60ce6820db8ce7d51868ec585b"
+      "bytes": 2167,
+      "sha256": "6dbcd547c59d6a593a859987c6beed4da0eba4a9cb0c28cb9f4922c20ea429b7"
     },
     {
       "path": "examples/classic-b2b-starter/scripts/migrate-category-pages.php",
-      "bytes": 669,
-      "sha256": "3a00d5c7af5b1721352fc965eb12f4f27a75b096a759324208daf925f64ba39d"
+      "bytes": 680,
+      "sha256": "ae556369785638cdc76794a27240fd90d948b2c3536194e89cb89930943a38dd"
     },
     {
       "path": "examples/classic-b2b-starter/scripts/seed.php",
-      "bytes": 30535,
-      "sha256": "ee731ac5aea33a4d4bdb5611aba0e8f269d3ff14009978bf12484bf9bfe1e711"
+      "bytes": 31182,
+      "sha256": "d2878c8401182c0d495168aeb8f0bcab633cf479b4c463b944af943fad6e1cbb"
     },
     {
       "path": "examples/classic-b2b-starter/site-plan.example.json",
-      "bytes": 606,
-      "sha256": "3fdf76fae9b8a7d07eaceb47c757bc8edbe898597cb8e7daeac0bb263280cd61"
+      "bytes": 629,
+      "sha256": "b00b335e5287dad05c83d3f8e338c3d1a15deba58a8c7bf223a137b87d96f87b"
     },
     {
       "path": "examples/classic-b2b-starter/theme/404.php",
-      "bytes": 985,
-      "sha256": "6c929650788de19ba03c71303560d9a3ed275b27479d99f65e7f230dc357e88f"
+      "bytes": 1008,
+      "sha256": "372f0d35ee54ef4588908b51ed2ec693bc404bb7c263e5187530ebc7bff459dd"
     },
     {
       "path": "examples/classic-b2b-starter/theme/DESIGN.md",
-      "bytes": 6282,
-      "sha256": "28d94f3473e4605b621c0deefcdb8f200a2f29391e122c2312ad374da406e395"
+      "bytes": 6465,
+      "sha256": "dbbbc1ba06ba8ff9424458dd6635e8c448753c45b16b10655735c0354c918312"
     },
     {
       "path": "examples/classic-b2b-starter/theme/archive-starter_guide.php",
-      "bytes": 516,
-      "sha256": "da967b1792592f5433a568436445a5c1efe057a1bf480df09a0b30417da09fb8"
+      "bytes": 533,
+      "sha256": "5fc5a67976b86ba351860377260b37f039792e49b735d93fbaf43507cf862d48"
     },
     {
       "path": "examples/classic-b2b-starter/theme/archive-starter_industry.php",
-      "bytes": 525,
-      "sha256": "86cd027e5b4d5662673ca5436b19e3915ff9be0aa883c120e528a714c5231080"
+      "bytes": 542,
+      "sha256": "195867c8a941c6f9b07eea351520e11b621e7f99c51ac75e60755273f641839a"
     },
     {
       "path": "examples/classic-b2b-starter/theme/archive-starter_product.php",
-      "bytes": 1408,
-      "sha256": "eac92c56cb3ed1340aa2e3beefd79ebb0e46814496270bf34645bcd97c07f23b"
+      "bytes": 1435,
+      "sha256": "fe164990f84ba2130a8cdec9609c8c41eb8059dd9ee63efaf835acb38cd35b1e"
     },
     {
       "path": "examples/classic-b2b-starter/theme/archive.php",
-      "bytes": 854,
-      "sha256": "21222538e855877a1b9e69bbbac48e8eaaf56b063f5f6182a3155a9f9ccc11e2"
+      "bytes": 880,
+      "sha256": "c6a53504dfdc09fbcf7e81ad5db08e684f7e058c3d1472ad2fa3e9c456318299"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/css/about.css",
-      "bytes": 4296,
-      "sha256": "310da6d77ce94b9a7d9e62f998a05beebd97169ad9652910b6f9462d21db19e2"
+      "bytes": 4335,
+      "sha256": "38b824fd6f24b2069f1fa2b3b41eabccdae581401848e98c8dbd7e72548452a0"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/css/article.css",
-      "bytes": 10551,
-      "sha256": "c52452f0772ba91a8e17007383a8b26271a5ee472ea4eb51391164685912c277"
+      "bytes": 10682,
+      "sha256": "d1e8fa59f70284398b799f31a7166b2f2a11fd23ce2c2573fb4fb9665398150c"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/css/contact.css",
-      "bytes": 2280,
-      "sha256": "b12589fd0a939a61b676370353688f264237e4081f4c759661547488c2d908e2"
+      "bytes": 2315,
+      "sha256": "e34779b91253f4bdee3db95215e6a0d41ba5745de3d20f8961d47ff37df7f31b"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/css/footer.css",
-      "bytes": 4703,
-      "sha256": "5d08cb843e73fcf56266c2b8c9c2c33e181c1f2d74bb4318ada44ad162d89a08"
+      "bytes": 4740,
+      "sha256": "3cc75d4ec4f743081ffa60d0f97f950f820c8c6fa9ce07bb1251b29353afe794"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/css/home.css",
-      "bytes": 9752,
-      "sha256": "9854f7ea6bebd852412ee1526f5cdbb18fa0d4547305555f07c251a3fb371ad6"
+      "bytes": 9882,
+      "sha256": "9b87fbdf4ffae866fffa44aa38f6a9974f489e19f4dfa6c001bda405c7a73337"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/css/industry.css",
-      "bytes": 8276,
-      "sha256": "05e1592e9ca11758275307170495866b4e1935f02b32e6988e7f5d825caf5e7f"
+      "bytes": 8352,
+      "sha256": "bcca9571ee2b4db7a64e0b6990c95c3f49eccbcd0e52bcf02c9d34c66dd59f3e"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/css/language-switcher.css",
-      "bytes": 1694,
-      "sha256": "92dfda22e71370ef656567bac73fc1ad809fbf4793b32aa469cc7e201009fe7b"
+      "bytes": 1729,
+      "sha256": "85201259a2a005ea3295224ce6041a5071f8123a0af6afbf4bcb0ee732344317"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/css/navigation.css",
-      "bytes": 4642,
-      "sha256": "f9bda197e036ebe319375510e0a58007d6ecb17e6ac7aaad7dc497ec7b3cc9ad"
+      "bytes": 4761,
+      "sha256": "2cad301979084894e3b75a5b15bfad9428c0c84128b6c9412eaea5bd06f31e0f"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/favicon.svg",
-      "bytes": 242,
-      "sha256": "0b6d17792523da0d16d0e1b27fba01c772d7fcf8b2cbc576d5de89dae736e26c"
+      "bytes": 243,
+      "sha256": "117c462c664d3a35d8e7d4659a3ee5d3fd90e99dce69bc5a46c7f45029f1a844"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/fonts/InterVariable.woff2",
@@ -2458,318 +2457,313 @@
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/fonts/OFL.md",
-      "bytes": 4479,
-      "sha256": "df038149b99fd1dc21261f4c6bfc48b020bdbed8d0c1eefe70c634d35654dd69"
+      "bytes": 4579,
+      "sha256": "3ad00df7f363396229d4fda02d8603035e6a8916e9f66a9814ec8c0410fe25a5"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/js/about-gallery.js",
-      "bytes": 3725,
-      "sha256": "9ce92af0c4d66b655bad8236ff3d79411a1ba7d03940737b47b0018428b6e509"
+      "bytes": 3794,
+      "sha256": "3542d037e352a89c490c3acb35494dca3941f60473245f512f28a9cdd78978b2"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/js/article.js",
-      "bytes": 2156,
-      "sha256": "c6b1d21440b9505b904ff769800745aa5d65645271c6525aedf604d188a109fa"
+      "bytes": 2208,
+      "sha256": "cb409039729204d0b82876f2bceecbe3f7fb3ca1a437bf2e56aeea83c7bcfccf"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/js/nav.js",
-      "bytes": 11776,
-      "sha256": "333d885db438d8d0b03f7861450e07341d6bffa8ee850f496fe15185fbf04c58"
+      "bytes": 11996,
+      "sha256": "2386c5bb1c3fc5f2ec8fef68f77cf2f39c1eb4f70aad315b50a3ae3d24d7376a"
     },
     {
       "path": "examples/classic-b2b-starter/theme/assets/js/navigation.js",
-      "bytes": 6704,
-      "sha256": "616562cca019b9fa8e066df717aa53c6608e52773ea2b5ab3d3b8862985aa162"
+      "bytes": 6859,
+      "sha256": "f81698d3087d2cb9848c298c748b135f218cf379cc39db99c478580809661954"
     },
     {
       "path": "examples/classic-b2b-starter/theme/footer.php",
-      "bytes": 85,
-      "sha256": "92b00d94acf06fd7da9e0beae5d80ec25bd659354c8c37f2d3eea2d3d06ee4c2"
+      "bytes": 87,
+      "sha256": "c8102e5020b69f46cf613c2edfd045f2fc396ab9eb01896a6545696ac742676d"
     },
     {
       "path": "examples/classic-b2b-starter/theme/front-page.php",
-      "bytes": 186,
-      "sha256": "c7e914ecf7986c9fe6efb6f215af515e66aec32b977b26427c3161faaeaa3208"
+      "bytes": 194,
+      "sha256": "abf537308f3bdb90263a903e9d9e3018784ae039b4fb72b9f2a17875dd7a1bc5"
     },
     {
       "path": "examples/classic-b2b-starter/theme/functions.php",
-      "bytes": 20828,
-      "sha256": "e99b21aa2b66e45f0cd66107f46471f07048afa233647cf58ea0d74aecf9d144"
+      "bytes": 21205,
+      "sha256": "6379fed5150c8737087f5c4dadf190d3e360044c30f1cc3672b0d714cf3f052e"
     },
     {
       "path": "examples/classic-b2b-starter/theme/header.php",
-      "bytes": 359,
-      "sha256": "1853b9796aadf89a142b41ab154ed21435e19e6c2663399144d79ba41d45601e"
+      "bytes": 365,
+      "sha256": "8da4a41acba43f93ef4a302c7c2ac28fdef8fd5c44dee000dac4adf7d74798e7"
     },
     {
       "path": "examples/classic-b2b-starter/theme/home.php",
-      "bytes": 1183,
-      "sha256": "42dfc19b1aad96596af3b3f2fe2ba30f9717b70e51229981c5374a1276170170"
+      "bytes": 1219,
+      "sha256": "df605004b292efb55b3140af08641de92a1f0b3329fe3844e6e59488f0377ae9"
     },
     {
       "path": "examples/classic-b2b-starter/theme/inc/about.php",
-      "bytes": 4616,
-      "sha256": "83428a265583c0c3104474c97cb5abfe07431048fb7f7fe0aed030d9cf02b4cf"
+      "bytes": 4692,
+      "sha256": "fc8c1b4a465c0c31dd627065bd7ba4ddf9b937e478c4f5a3639ed3be7547705e"
     },
     {
       "path": "examples/classic-b2b-starter/theme/inc/author-profile.php",
-      "bytes": 3047,
-      "sha256": "f8d369fbcc8ad3a4376676cd1c65a2674094437cfba5b5552d313e1b7487c402"
+      "bytes": 3088,
+      "sha256": "fb0264538de5a7745284cc5ee619dc4b1eeb4255c4c136a32e5fb8bb0c547d33"
     },
     {
       "path": "examples/classic-b2b-starter/theme/inc/blog.php",
-      "bytes": 2991,
-      "sha256": "7071e2df6725333152ed3b67e8e44698c1cadfbe2330912611a0330757785a82"
+      "bytes": 3085,
+      "sha256": "ae3c46b71bd9e7bb1fdea9a6b29baf735b7c9a37b59ed77d06f2330826a39925"
     },
     {
       "path": "examples/classic-b2b-starter/theme/inc/category-pages.php",
-      "bytes": 4034,
-      "sha256": "f7de92f90b424bf18081a2587b328a514e9f0c406ffd59546d16f12a4d00b7fd"
+      "bytes": 4117,
+      "sha256": "942839f56f4c8b4e21e64e7d8dd195722def107a0a199a36f1aae449c4349feb"
     },
     {
       "path": "examples/classic-b2b-starter/theme/inc/components.php",
-      "bytes": 36632,
-      "sha256": "25ac75ce7d3e8de85bc1a887351a9bf6cbed4ccc8d418c262d72fdaeb8611397"
+      "bytes": 37342,
+      "sha256": "1cb63c5d524a788d734c67b885be81ec985f85df3dbdc5071c6ea1776f7a72fb"
     },
     {
       "path": "examples/classic-b2b-starter/theme/inc/footer.php",
-      "bytes": 7892,
-      "sha256": "9e2366ce761026b228b0f14208328ecd9ceaf69cb9b3a45c3db46a17b495c282"
+      "bytes": 7956,
+      "sha256": "f2207a3d99fc8b8181b01316ec218f84b5e4073902562c56abc084d5c700d211"
     },
     {
       "path": "examples/classic-b2b-starter/theme/inc/home.php",
-      "bytes": 9175,
-      "sha256": "02beab39c027192dc47b926c91cde267d228a1724ea6e84fc513df960fb9a4eb"
+      "bytes": 9328,
+      "sha256": "9e7720ce7dde4779ca17640fa227082d64c437f8419676fa4f3e5fcc0ba7e49a"
     },
     {
       "path": "examples/classic-b2b-starter/theme/inc/page-data.php",
-      "bytes": 33797,
-      "sha256": "d00dd6ab2a7ef4431893aa493da255ced2ececbb83292a8e6b335f6641fcd5af"
+      "bytes": 34448,
+      "sha256": "d49abfdbe34360ef1d694528816921074e0580d53b2c5a29b7c509f7c696161f"
     },
     {
       "path": "examples/classic-b2b-starter/theme/inc/template-loader.php",
-      "bytes": 7838,
-      "sha256": "0f6c2a176c9b8050c1b970b297f9ec08250dbe35bfc9ef5de503ad6ef2ce5078"
+      "bytes": 8017,
+      "sha256": "c0b449e59968be84d9a7e810555d2bb9f84a0ec1dfb8609f97199e624d7a47eb"
     },
     {
       "path": "examples/classic-b2b-starter/theme/index.php",
-      "bytes": 634,
-      "sha256": "b5f1b69523980e5f9e134a74d6678a976a6279a80b5f96dd27de26fe9e888e30"
+      "bytes": 653,
+      "sha256": "764b3cf5ef4266350e713b92a23df54a6548058f5b863ab38b09a8d0432d1e4e"
     },
     {
       "path": "examples/classic-b2b-starter/theme/page-templates/about.php",
-      "bytes": 1757,
-      "sha256": "c25bb5d6eba799013c32d6aa3d049b25176cbd58477ea7d97501511fd9b62576"
+      "bytes": 1801,
+      "sha256": "e0bce42afaaeba23f20aae3d0b2002215ce1881df1794cc63544b752346e4b0a"
     },
     {
       "path": "examples/classic-b2b-starter/theme/page-templates/case-study.php",
-      "bytes": 1061,
-      "sha256": "8f2f422f25aaa66ff1d5662d2c2b96e6fce6f4f628c6222e3e14cf12ae53c307"
+      "bytes": 1086,
+      "sha256": "34f501dc4647b55bbaa21a7bec193ac2e85d516cb79b36f375d83f5abe27638e"
     },
     {
       "path": "examples/classic-b2b-starter/theme/page-templates/contact.php",
-      "bytes": 2202,
-      "sha256": "f88d2f7dac0fbc00191276e9b36669c493071ff0a57b817998a1f6077db89d25"
+      "bytes": 2246,
+      "sha256": "4f70be5f78780ba476c3a248ce0943a072e268caf836fc633f50d2772e745b87"
     },
     {
       "path": "examples/classic-b2b-starter/theme/page-templates/factory-capability.php",
-      "bytes": 1472,
-      "sha256": "0f4ee627a39bde0510ad472be1d712d523d91f41b1ab655c7f0b0b16b2c26585"
+      "bytes": 1504,
+      "sha256": "f2f059dfec878f47a52cebed9ed0c4f062f41f8df1e88a2901ee7725479f5a11"
     },
     {
       "path": "examples/classic-b2b-starter/theme/page-templates/full-width.php",
-      "bytes": 476,
-      "sha256": "a35a54aec6b2419b4c49f11f5f14f99c4196e6985d3f0ad850901f1f018b70a5"
+      "bytes": 491,
+      "sha256": "e431fe5dbd14a5020fa315c6dc3c130a80823644ec546ee8d06f01b507fd904d"
     },
     {
       "path": "examples/classic-b2b-starter/theme/page-templates/landing.php",
-      "bytes": 1148,
-      "sha256": "106dbe891d847c6d3479eedb4a98c73d9086efbdce526e8b8f7c70029303162f"
+      "bytes": 1174,
+      "sha256": "78961c990ef55e6e7fe3eb6b86e6c3ac3e01cad3fe061b29181b20e769cbc581"
     },
     {
       "path": "examples/classic-b2b-starter/theme/page-templates/product-catalogue.php",
-      "bytes": 1283,
-      "sha256": "0be012ad662bea9f64f8f033ca3322d38cc89ab8e95589d6e3d492c7ffc88f7c"
+      "bytes": 1312,
+      "sha256": "c4a3a49a9c169b94b386b7f907ccbc63de7de177a6f66a3bffd880b46bcd3e4c"
     },
     {
       "path": "examples/classic-b2b-starter/theme/page-templates/product-simple.php",
-      "bytes": 194,
-      "sha256": "ea8edfef0432162e43854c1b0fb00ca20d36b0fe5cd0c41791a4cf363feeca25"
+      "bytes": 204,
+      "sha256": "6d681cf6214fe43f46fdde04075288d994380861a27e57e62bc70ea8850404d2"
     },
     {
       "path": "examples/classic-b2b-starter/theme/page-templates/resource-center.php",
-      "bytes": 1648,
-      "sha256": "58b7664f75328494457861fb714d7904507f2a29f087f33719f6a3a9f8ae63db"
+      "bytes": 1683,
+      "sha256": "b7546a7ca80a01cb0137a2c191e709273bc4041ed83d751d032f712f7994fe50"
     },
     {
       "path": "examples/classic-b2b-starter/theme/page.php",
-      "bytes": 754,
-      "sha256": "cc248541b220e6ac04cb543edb29935bad60041d77293752c51a28026becfc36"
+      "bytes": 776,
+      "sha256": "afa66bfe035d8621cd1b315e82285dcc5de7ffd5aed1527c74c78ae91f8bbd72"
     },
     {
       "path": "examples/classic-b2b-starter/theme/parts/article-author.php",
-      "bytes": 1610,
-      "sha256": "811d63607dc101f4635e6cdef25aa4d9065892ba20868385f18372210e899a1f"
+      "bytes": 1633,
+      "sha256": "5fe842abf15bedfd27eb4999609634b9efd8676ee03272c1456c8c7c2bb1e4a0"
     },
     {
       "path": "examples/classic-b2b-starter/theme/parts/blog-card.php",
-      "bytes": 1780,
-      "sha256": "2c5983e22b07357359d3517e99905f2449606ec04415d6a2cf6716d3c477c6e4"
+      "bytes": 1821,
+      "sha256": "1bb624bf9fdf0151a459db23f3b73ba0e7e7c0f12f7748339bb6782ef2ddf0d3"
     },
     {
       "path": "examples/classic-b2b-starter/theme/parts/card.php",
-      "bytes": 2230,
-      "sha256": "66cd4e74f8a0675f07a1514bff4ca0e59039ec6ffeae386491e8cb9fff5d0de5"
+      "bytes": 2267,
+      "sha256": "9fe306eaa75313382356919b2e513e16cd1ae2670cb30d0f6753ea56669a3aa1"
     },
     {
       "path": "examples/classic-b2b-starter/theme/parts/hero.php",
-      "bytes": 2183,
-      "sha256": "cca7520b9fdafd39cfb4fe174fcd86ab22b539b1c60d8f267db08527de01f429"
+      "bytes": 2221,
+      "sha256": "f55d97366a0165049451c8cc37282f554120af8a0098c07a450ab1a4bfd8c425"
     },
     {
       "path": "examples/classic-b2b-starter/theme/parts/language-switcher.php",
-      "bytes": 831,
-      "sha256": "72194546d4f3fce3b35f9146396de79f741ddbf94f48663f634bc7315ab2ef74"
+      "bytes": 845,
+      "sha256": "08519d31de169637ba463b022e2c538c9dbf72f98823e702a575b96d5ee78c02"
     },
     {
       "path": "examples/classic-b2b-starter/theme/parts/product-reading.php",
-      "bytes": 3547,
-      "sha256": "d5f8bcc3f9c232ce30f73301616fb59725832551bcb343e45325bcd7ac7005af"
+      "bytes": 3608,
+      "sha256": "a3687529eacbb99b58319624e519d5dd7c8e0fe33ee5f78a6f64498c557f0b64"
     },
     {
       "path": "examples/classic-b2b-starter/theme/parts/single-post.php",
-      "bytes": 6186,
-      "sha256": "28ab9d98b9387e9866f58de64a70d1ed37f685de0e7102424951f18036c37126"
+      "bytes": 6283,
+      "sha256": "d8b726a28fb7ca64c5839be4baa60f3de99a854c5cb454d4cba275674a557f6d"
     },
     {
       "path": "examples/classic-b2b-starter/theme/parts/site-footer.php",
-      "bytes": 3591,
-      "sha256": "9777f516bf215f9a9ae7b2604a2155cf700d6fc658cc4ad438747ad2eb59e9e8"
+      "bytes": 3628,
+      "sha256": "c1046c4b913945f14565750d2ce4c0c1ebb1a83eae7e1d91df35178061df3549"
     },
     {
       "path": "examples/classic-b2b-starter/theme/parts/site-header.php",
-      "bytes": 1287,
-      "sha256": "856e1696dbf877f4347031c3b1b5100773034ffd58b1461702620a4c1c163de5"
+      "bytes": 1312,
+      "sha256": "988b4fa4fd34c47caa5da18764bde55b654f3837c9c72593046e343c0a53edd4"
     },
     {
       "path": "examples/classic-b2b-starter/theme/search.php",
-      "bytes": 602,
-      "sha256": "ded941ad18cc0827dbe2bfeabab532fd69c171306ee5e6172969df0e1e5d63dc"
+      "bytes": 619,
+      "sha256": "7c735805ae7c28cd080ee06e79149796bceb0fd94d137fd44819645ac37fae50"
     },
     {
       "path": "examples/classic-b2b-starter/theme/searchform.php",
-      "bytes": 497,
-      "sha256": "3cb5dcf2a4a228c97ce0c6326d7be1686c592e7d285194a986543d8c1afa653f"
+      "bytes": 510,
+      "sha256": "f6c7341d5c9a95aca351364cc64afddbe841f01e644f5144039522cb1d718668"
     },
     {
       "path": "examples/classic-b2b-starter/theme/sidebar.php",
-      "bytes": 150,
-      "sha256": "63dd14011060a94f183269887e547de9d4594fdb235347970b7d02566cef0cf3"
+      "bytes": 151,
+      "sha256": "f70e9c6cd8e41cd5736a4b1c579de92581f76c1622bae084af140e3dcf03e812"
     },
     {
       "path": "examples/classic-b2b-starter/theme/single-starter_category.php",
-      "bytes": 146,
-      "sha256": "2baecca24d108e3b0bec1dae70d89f552d83fd235b11f5d5044f626e5c548ca2"
+      "bytes": 149,
+      "sha256": "6824145d0e521ccc41d4b641bafa72d265b5dfc93c73fe6bd480c0e5164c72ed"
     },
     {
       "path": "examples/classic-b2b-starter/theme/single-starter_guide.php",
-      "bytes": 1367,
-      "sha256": "5a34036ea5088b938f429abc4fd305f6825b44fefd1fa207e5416d3468ec4d2b"
+      "bytes": 1401,
+      "sha256": "a135c03ebd20ea39bfc260076b67306e2222beded569cb4d8754ac755ad979ea"
     },
     {
       "path": "examples/classic-b2b-starter/theme/single-starter_industry.php",
-      "bytes": 6630,
-      "sha256": "8ac716abb1a45e21a549364a5d201882db8141d63d6801fe294108476c314b19"
+      "bytes": 6686,
+      "sha256": "0a9f5662581a34109f8decf905dd8615f6cbad038a60f1d3d3ee744ee9e63071"
     },
     {
       "path": "examples/classic-b2b-starter/theme/single-starter_product.php",
-      "bytes": 159,
-      "sha256": "fa87b537be26efc2a85b3564a787f0b3d4420dc2413d38e49b2f31d1b25a9a19"
+      "bytes": 167,
+      "sha256": "b601aa4a9c2921d36472873342a42b20dde3f6b2635e85c713a3b21c93b6726a"
     },
     {
       "path": "examples/classic-b2b-starter/theme/single.php",
-      "bytes": 149,
-      "sha256": "f473a4a3eac63194337b88bb4a4433fdfc0eeeab4ac07f640d99188705272fa8"
+      "bytes": 154,
+      "sha256": "5c6424c2c5693738a5c6e45e44e15492a5dd339b97cdb25e0578da0e75e7fcc5"
     },
     {
       "path": "examples/classic-b2b-starter/theme/style.css",
-      "bytes": 56944,
-      "sha256": "1244d0711cd210616d30959c67fd2a4d9c128182ec83f12ccfab2cd6cd69e597"
+      "bytes": 57252,
+      "sha256": "71230d8e8250b5b66d3b2fdbae50735cd5e78ce740da29942d71188506ba6616"
     },
     {
       "path": "examples/classic-b2b-starter/theme/taxonomy-product_collection.php",
-      "bytes": 192,
-      "sha256": "41a69388e6e894506cfa8758844882726d15f5a36f2e32e6d37c1ba0b3209e97"
+      "bytes": 200,
+      "sha256": "38b7f2ebbb58659cacee85191329c0ab0c4f7cfd07efe6b94cbc0cabcc516609"
     },
     {
       "path": "examples/classic-b2b-starter/theme/templates/categories/standard.php",
-      "bytes": 4230,
-      "sha256": "8009cfa1db500009a76ff03ad96d48078eb32034554412b1b3f6a2f97809eb08"
+      "bytes": 4285,
+      "sha256": "87e8e1469fbca501b5532988ee72bf53b734d86314ee6acce5b29e6df3b05095"
     },
     {
       "path": "examples/classic-b2b-starter/theme/templates/home/conversion.php",
-      "bytes": 1931,
-      "sha256": "774495b1f6126e0c5bf7e1c0ca7ea153cc70507e548a74db5b41b4fa9a7c5c57"
+      "bytes": 1969,
+      "sha256": "cc30b3dab02d20b286ffd012ca064ba7ba3d50a137cdd0ae643c6e7e7e297810"
     },
     {
       "path": "examples/classic-b2b-starter/theme/templates/home/corporate.php",
-      "bytes": 7565,
-      "sha256": "778589b10a621b13f70f1f2a064c5e53d15446073c988c774aa646a0dfcca3a4"
+      "bytes": 7668,
+      "sha256": "805925e48f8b3665f4d744bfa5ee31bd57bc1e8d01a0a2b6ea1b06b4a79e79ea"
     },
     {
       "path": "examples/classic-b2b-starter/theme/templates/home/industrial.php",
-      "bytes": 2045,
-      "sha256": "5b0e42691bcb63c1db98c225bb3948bf7757a61cca5b74b2c3fcda947cb9c62c"
+      "bytes": 2083,
+      "sha256": "bbaacb1e9c07fd985dea9ca4b6defef241df239a6845a37e987e25c19eeda362"
     },
     {
       "path": "examples/classic-b2b-starter/theme/templates/home/product-led.php",
-      "bytes": 2735,
-      "sha256": "1530c0d703c64ceaabba058eeb891a5a04768c4ffadfda3a0fd46631b12b61ce"
+      "bytes": 2787,
+      "sha256": "73c395dfb435e4d05ac10dfb3ad3ce34daad54e6e0764e8facb829a1777b97b2"
     },
     {
       "path": "examples/classic-b2b-starter/theme/templates/products/simple.php",
-      "bytes": 919,
-      "sha256": "175a12fcd089b55af75f50534f35335597db87e3017e62ba51cf2dc26fc8a271"
+      "bytes": 934,
+      "sha256": "adc0bc1543ce79cb88e7b44eb4ee9651204b350c2c039d0bc3a426118797d553"
     },
     {
       "path": "examples/classic-b2b-starter/theme/templates/products/standard.php",
-      "bytes": 891,
-      "sha256": "4a13701e9d82a16927990bdf498c1dc7b850a3e086631abbcecdbf78afd79a7d"
+      "bytes": 906,
+      "sha256": "e429f87ca9210cdf9806466fdb8fb8ef29bb38039a6889e4cce8c8942ac2b812"
     },
     {
       "path": "examples/classic-b2b-starter/vendor/README.md",
-      "bytes": 1768,
-      "sha256": "5ea9cf89d5a829cdb2c261d2afb5bb37d57ab6b1a8224ddb95be663b037995d7"
-    },
-    {
-      "path": "examples/classic-b2b-starter/vendor/acf-pro.zip",
-      "bytes": 9726571,
-      "sha256": "6dc25d3fe1b12b546bb64dd1ee8587f8da6293157dc7551634701fdc222c2725"
+      "bytes": 807,
+      "sha256": "cdf6c5c2a2ab2a91695d831e235420cc2e9e80f4ad18ea73b2e6d52106f89063"
     },
     {
       "path": "examples/starter-showrooms/excavator/category-example.json",
-      "bytes": 9760,
-      "sha256": "d007459d64331ab8df31d8097224289dd3f4d2142160a1f9aa6843ec85a6706c"
+      "bytes": 9920,
+      "sha256": "6f19673323845c00a41abc9926659def9caf3a219ae4511d7221eb2d233cf568"
     },
     {
       "path": "examples/starter-showrooms/excavator/category-image-prompts.json",
-      "bytes": 5962,
-      "sha256": "360e5387943fe4bbfbfabab22ae704cc902d9427eecc9e90d41d9d6344916571"
+      "bytes": 5997,
+      "sha256": "ed291c425000c3ba148fdc741c5e998f619eb47239aeb94829f27e3dc8707fdb"
     },
     {
       "path": "examples/starter-showrooms/excavator/category-list-products.json",
-      "bytes": 1272,
-      "sha256": "52d8300c9c34c9a75bc7f7fa4634abb51d663ea5837e7fb42b2d0d11b67ffb33"
+      "bytes": 1297,
+      "sha256": "29879321c11202325bca3443f5b1631cc90a41a16ed4fceda5e21785eabe00ce"
     },
     {
       "path": "examples/starter-showrooms/excavator/media/README.md",
-      "bytes": 3773,
-      "sha256": "747b2b648e96b4052e05620994e67f4e319b6bc378372bc3a9db3b9cd69f7ab4"
+      "bytes": 3796,
+      "sha256": "b70aa1180ce6bcf64810809971d60860e33bb8912aa55f74e8b2a40f65a707f3"
     },
     {
       "path": "examples/starter-showrooms/excavator/media/about/assembly-workshop-v1.prompt.json",
-      "bytes": 2282,
-      "sha256": "43aaedae7e602505be265893a0eb27d226418f92d212f0b6bd29f33ea4908845"
+      "bytes": 2298,
+      "sha256": "d934d4c73e4398778506fba61dbe3bbaeda9e326daf1de687c786ccc1572a326"
     },
     {
       "path": "examples/starter-showrooms/excavator/media/about/assembly-workshop-v1.webp",
@@ -2778,8 +2772,8 @@
     },
     {
       "path": "examples/starter-showrooms/excavator/media/about/company-building-v1.prompt.json",
-      "bytes": 2308,
-      "sha256": "a11953b48dbd3870d8afb27e68b8ba644c1ec84620487d747648cdfee24df56e"
+      "bytes": 2324,
+      "sha256": "9df181e69ddb893006280eb879e82e2761a90e11828b8756023e15480992c138"
     },
     {
       "path": "examples/starter-showrooms/excavator/media/about/company-building-v1.webp",
@@ -2788,8 +2782,8 @@
     },
     {
       "path": "examples/starter-showrooms/excavator/media/about/engineering-office-v1.prompt.json",
-      "bytes": 2378,
-      "sha256": "1125d9f06adb69f35c5b5fdc54150ed83a157c8bd09d3a2de7ca2154288be4a7"
+      "bytes": 2394,
+      "sha256": "872872adbb1d68b76699a6a32dea95277b87da628267d470c6bbd977a9f17ce3"
     },
     {
       "path": "examples/starter-showrooms/excavator/media/about/engineering-office-v1.webp",
@@ -2798,8 +2792,8 @@
     },
     {
       "path": "examples/starter-showrooms/excavator/media/about/parts-warehouse-v1.prompt.json",
-      "bytes": 2254,
-      "sha256": "5034ab64a7b4d2948a821f3e457fde04ae501fa7952c025f748e9137b87ef7a8"
+      "bytes": 2270,
+      "sha256": "e23d028be6c042f5bf648c67fa8ddaa5b3e01f1e5e000341a300806c9550e71a"
     },
     {
       "path": "examples/starter-showrooms/excavator/media/about/parts-warehouse-v1.webp",
@@ -2808,8 +2802,8 @@
     },
     {
       "path": "examples/starter-showrooms/excavator/media/about/quality-inspection-v1.prompt.json",
-      "bytes": 2254,
-      "sha256": "8af9138257f14b349172f3a88d882e8435b80fadc061a7883db0e425c520b152"
+      "bytes": 2270,
+      "sha256": "3136c2e71fcd7698af9aec2cc1b5675a0693fcfc03c6423534384beac7fac0df"
     },
     {
       "path": "examples/starter-showrooms/excavator/media/about/quality-inspection-v1.webp",
@@ -2818,8 +2812,8 @@
     },
     {
       "path": "examples/starter-showrooms/excavator/media/about/team-portrait-v1.prompt.json",
-      "bytes": 2446,
-      "sha256": "baf82b0b7904f83ffb75e6364c7f9667641ea0976dc25ad9c10842de4d4d9d68"
+      "bytes": 2462,
+      "sha256": "7306e70ea2d02563adcfafd2a6532f7b95d7266c0bca7b08a56771b908a90013"
     },
     {
       "path": "examples/starter-showrooms/excavator/media/about/team-portrait-v1.webp",
@@ -2888,8 +2882,8 @@
     },
     {
       "path": "examples/starter-showrooms/excavator/media/home/home-evidence-map-v1.prompt.json",
-      "bytes": 1329,
-      "sha256": "76bfa1ed0faf7e832eb2d13fb7c290a8554eb8612d922cf48bb7cf951e3ff00e"
+      "bytes": 1337,
+      "sha256": "873818858501ed0be3e672a23aa8d2be2f4c7348174ce540da34a78aaf662444"
     },
     {
       "path": "examples/starter-showrooms/excavator/media/home/home-evidence-map-v1.webp",
@@ -2898,8 +2892,8 @@
     },
     {
       "path": "examples/starter-showrooms/excavator/media/home/home-factory-banner-v2.prompt.json",
-      "bytes": 2151,
-      "sha256": "01f13b4b79868e4a7c8a3744d0d2085baeaa690ff7fb5235c2f7c5a502983e0f"
+      "bytes": 2159,
+      "sha256": "24e74ebf0e063469a89f503c11910667028bacd5e14a920034e230e8d0f6e930"
     },
     {
       "path": "examples/starter-showrooms/excavator/media/home/home-factory-banner-v2.webp",
@@ -2913,8 +2907,8 @@
     },
     {
       "path": "examples/starter-showrooms/excavator/media/industries/landscaping-planting-v1.prompt.json",
-      "bytes": 558,
-      "sha256": "e085206d01cf53ec09fda43c4638b5362b6708ef8e7ee033068d6217f07da486"
+      "bytes": 565,
+      "sha256": "f2490dc560a7a21a657b56b0d00a711ee5c6526debd6489e0c176a49ee86394c"
     },
     {
       "path": "examples/starter-showrooms/excavator/media/industries/landscaping-planting-v1.webp",
@@ -2958,28 +2952,28 @@
     },
     {
       "path": "examples/starter-showrooms/excavator/project.overlay.json",
-      "bytes": 4706,
-      "sha256": "66e5bb4bb6a3e5448c335690c54fe8cec2a148f059293add56d876de09b7082a"
+      "bytes": 4877,
+      "sha256": "a9c5c6022c69d87be476a8d22e0330e4577eaf6de39d49c451c8ff933094bc85"
     },
     {
       "path": "examples/starter-showrooms/excavator/site-data.json",
-      "bytes": 53440,
-      "sha256": "61c097215b910cd8d29eefaa9bf6e329b013092e58bd927e16e9b21c4b888d78"
+      "bytes": 54480,
+      "sha256": "7474a35510908ac83d83eeaac92ef231d2def0fc0125852e08ad4b698faba004"
     },
     {
       "path": "examples/starter-showrooms/legacy-led/project.overlay.json",
-      "bytes": 4506,
-      "sha256": "7b5dac5acddb3b6eeb540ecc0f6b2b5fd5bce0cecb4147f19676ae1bbfe6ac48"
+      "bytes": 4696,
+      "sha256": "db30ba4c485787cc738fa82cafacc91be3af3402f4553fe0fbf1ff46f15eb08b"
     },
     {
       "path": "examples/starter-showrooms/legacy-led/site-data.json",
-      "bytes": 45875,
-      "sha256": "ce8f0b8b6e0984709a89ccc10df80d1e7447c0958c8a68b83f0ef4dd5a1aa17b"
+      "bytes": 46499,
+      "sha256": "817e8f4bee35bb82f9d56a9c7a0a2de973069bac4b15702816314820c34cae6a"
     },
     {
       "path": "examples/starter-showrooms/precision-components/media/README.md",
-      "bytes": 579,
-      "sha256": "ba3f4b829948c60846e27cce28c61a5c2010fe669214a7bb581dc979355d9181"
+      "bytes": 584,
+      "sha256": "34daafc224cbb7465b4c24ff3fc1dc12c6c374952437ec6f71cb5478964e44af"
     },
     {
       "path": "examples/starter-showrooms/precision-components/media/products/demo-machined-housings.jpg",
@@ -2993,993 +2987,993 @@
     },
     {
       "path": "examples/starter-showrooms/precision-components/project.overlay.json",
-      "bytes": 2758,
-      "sha256": "e04ab7a0b2ed57557f9fe6e2bc0a8e277010d0ba28a8c88f0d25cef90cc2e4e2"
+      "bytes": 2870,
+      "sha256": "f0fd9cb85152e22e71e0106966c5bbaac3d7d255eb77f8f28b7c9ce5e1d9cf43"
     },
     {
       "path": "examples/starter-showrooms/precision-components/site-data.json",
-      "bytes": 21501,
-      "sha256": "126bd709f30f4ae6d3728cc7662843177cd0e16e8f0a305940f6b3439e394f34"
+      "bytes": 21872,
+      "sha256": "52df7118686b7a82bdd1e0804421381b2b7dbd3254606ac2eb3fbad9052164dc"
     },
     {
       "path": "harness.mjs",
-      "bytes": 642,
-      "sha256": "75514e51da1cea8c53422a231b2faeb051e41e36aaaf72ce14691ac49d112e50"
+      "bytes": 658,
+      "sha256": "f6c801faa9aae47027e854034b0a787fc3efc71326432577d9accfea05fe9dfa"
     },
     {
       "path": "harness/assets/wordpress-builder-core/README.md",
-      "bytes": 2626,
-      "sha256": "69d67bd91aa0f28ec4a3be73368b0fe3c807fd76616203eb1232b2bcefba5ef3"
+      "bytes": 2699,
+      "sha256": "77a147b8175a384599350215fd13a745b2070c744474f55eb0ec7f7212c6f884"
     },
     {
       "path": "harness/assets/wordpress-builder-core/assets/css/wordpress-builder-core.css",
-      "bytes": 8967,
-      "sha256": "7fe6ee3baa6ede2a82a255b4edd738a67636f58c9d95f04439895d8aee633049"
+      "bytes": 9335,
+      "sha256": "9012de6a1e71dc3b6a27324b0a1d8d1974039b4ea71c7d145b05ee8640d21295"
     },
     {
       "path": "harness/assets/wordpress-builder-core/templates/canvas.php",
-      "bytes": 1824,
-      "sha256": "693f5594fd5501bdde4d307d28a0a61bf6ff09c5e2cf7f8931c59eb06ec40e1c"
+      "bytes": 1873,
+      "sha256": "cfcdf300613893298ab1b25ba8b399c36fb215168d76fae13e914034f2a3cb93"
     },
     {
       "path": "harness/assets/wordpress-builder-core/templates/landing.php",
-      "bytes": 7410,
-      "sha256": "393c298d5d51b8d972a8feed91f869a5a0e600b768f6af3d141a89895e3a962b"
+      "bytes": 7541,
+      "sha256": "af8b4d8478613997026b24a4cc7c6f0351b33d7ede06291454887d8228b5e7ef"
     },
     {
       "path": "harness/assets/wordpress-builder-core/wordpress-builder-core.php",
-      "bytes": 11043,
-      "sha256": "5874609c0ceba67f89a884238b9f15f2f538ca3988a21c38c0dd62306932fe22"
+      "bytes": 11336,
+      "sha256": "b4888deddba7786172306b6c812891ebde8f4285f5711519a3d8e5ffa39c63e6"
     },
     {
       "path": "harness/bootstrap.mjs",
-      "bytes": 3220,
-      "sha256": "1610aa32b6acadebbfcc9b9f269c644aa3d7cbdd5331d1d9ab3f1886508653cf"
+      "bytes": 3294,
+      "sha256": "439e83ea3388216708e949a0b6312a5a6cd594ba8db2dee168a05317521ec59b"
     },
     {
       "path": "harness/cli.mjs",
-      "bytes": 72353,
-      "sha256": "5b1b8288df875b89f70c039ae09fe27ae2bdb75408ae2a71961ffdc9af5c6d49"
+      "bytes": 73771,
+      "sha256": "d42a1ac86bddf03cb9e2ed40491f0162a59d08bb3c49a1c11ca91a4884c5dbdb"
     },
     {
       "path": "harness/init.mjs",
-      "bytes": 10752,
-      "sha256": "feee9dc99c5a476a62e4ec0517ecc4b0a18f6cdcc4384490da602d48ee6cc722"
+      "bytes": 10591,
+      "sha256": "70541a19074125b912f47d16c0770145b084160d50a65bc4b22ea5692bd401da"
     },
     {
       "path": "harness/lib/acf-meta.mjs",
-      "bytes": 2140,
-      "sha256": "11d0c0271fc266d497bdcaf361420f40308d2d04fbf25881e2884a5515291fbf"
+      "bytes": 2191,
+      "sha256": "04d0032a483c028c5bff7362fed6681615f0decbfb34a7b5383fe6fe9e347109"
     },
     {
       "path": "harness/lib/acf-pro.mjs",
-      "bytes": 4927,
-      "sha256": "bef137589fd10d59afd75169f7c6df6c2f82be1a68093013e83a54cda14cd192"
+      "bytes": 5054,
+      "sha256": "217e4b352fbd6d916cabc62ba62dcc31f1c4306868118f6602a265c313aede37"
     },
     {
       "path": "harness/lib/asset-verify.mjs",
-      "bytes": 2311,
-      "sha256": "84d9f79e69fbb90f8a8b8786af2b47757e9d23c406426d417d23006890338cd4"
+      "bytes": 2352,
+      "sha256": "1a8b441a257353cabb84eefb0ced1517910cadfc42cc430e6f14bddb76b8a185"
     },
     {
       "path": "harness/lib/block-navigation.mjs",
-      "bytes": 17744,
-      "sha256": "357626e63676737e45bff8506ad121975e09fbea4275915cdf7b23322edf4fb8"
+      "bytes": 18166,
+      "sha256": "22e2bf50a0903d1731777a0189cc4436f7e4ea4932429ebd47a39bc361decdec"
     },
     {
       "path": "harness/lib/block-template.mjs",
-      "bytes": 22249,
-      "sha256": "e04c637448055f4e83a430638f80b0f60542e6e7f37d38ab873c70772d80b51c"
+      "bytes": 22763,
+      "sha256": "7215573b208fce30aa59b6c385be8c4530eb585c7c8381817d3b1cf2e8f8033c"
     },
     {
       "path": "harness/lib/builder-form.mjs",
-      "bytes": 6594,
-      "sha256": "b419b7e80e28c6fd279dcf9e9dc141d7ff2a722bc421a659650520610829ced6"
+      "bytes": 6746,
+      "sha256": "a181fb1bdcc20684eb2d9761ff036f4d9c892720c2c92c141f4bcb6d3098c39b"
     },
     {
       "path": "harness/lib/builder-page.mjs",
-      "bytes": 16950,
-      "sha256": "82eeca4eb3bc7f2620c3a6cafc3c37cddebf2e2f8d244c9812b8a0fe470718d0"
+      "bytes": 17353,
+      "sha256": "287855122c88422e2e0b2c8b69526bda7a95ef70c0d1552a6cd76a2119c15a61"
     },
     {
       "path": "harness/lib/cms-audit.mjs",
-      "bytes": 22179,
-      "sha256": "ac6ee25cb28b259b5e1ffa6376ecdfa6bf56911f2cb2630a7d680fd010d1abe8"
+      "bytes": 22600,
+      "sha256": "cf3f9c019da3ee8c339636248c1cd4873b966c01ac459e400db72be478485741"
     },
     {
       "path": "harness/lib/command-map.mjs",
-      "bytes": 16806,
-      "sha256": "10cd248d7299d246883195ccc045437dec7ce13804381f8d698cb51184153370"
+      "bytes": 16930,
+      "sha256": "22e4c3c720a2c11b661419430d3573f9f5961957f5cc9c1c5b3d37b78747baa8"
     },
     {
       "path": "harness/lib/config.mjs",
-      "bytes": 14349,
-      "sha256": "0f649a8fe77f09a07b0a6b5b184d53dd1726e559d4643f2f6b6596fe1b59d7ce"
+      "bytes": 14672,
+      "sha256": "9d2550713bc992a037fd236a5e5bcb6c8ee60504468800111b5ea23b63c5f1eb"
     },
     {
       "path": "harness/lib/credentials.mjs",
-      "bytes": 2742,
-      "sha256": "5018b5d483c4679db3326c1a705b4a6e425137a676ed4064d1715ea1ad24ee43"
+      "bytes": 2813,
+      "sha256": "364baa8b856945b29a1ac67dcc075f36b78ab8a6a19a7585450ef86e44364457"
     },
     {
       "path": "harness/lib/directory-plugin-download.mjs",
-      "bytes": 11386,
-      "sha256": "73f7cb8f8e66c7f856bdb7bdb1c6885a0c2df8947373cc16c497a2bdd75d77d5"
+      "bytes": 11566,
+      "sha256": "735f6b903be8a4e0c67e00b981cf929f0d7c125fb460a08b4fc7778176076cb5"
     },
     {
       "path": "harness/lib/dns.mjs",
-      "bytes": 3928,
-      "sha256": "d5c0cf26820653188a4f6a31f708f139633f072aefab85b68e47ca14fe1dd600"
+      "bytes": 4006,
+      "sha256": "2156cc8261cff5e299034cdf8fa606491381a8f7bdcb46189197a6b1d311276c"
     },
     {
       "path": "harness/lib/editor-audit.mjs",
-      "bytes": 2062,
-      "sha256": "dfedd93a43d66c6258ac057e664329361382825f68ef50acc76e51f2b7eb8259"
+      "bytes": 2115,
+      "sha256": "dc547773db5419deb7f2b483e9cc39a921ee01c5bba2bb51c0752384fd8747ff"
     },
     {
       "path": "harness/lib/email-setup.mjs",
-      "bytes": 8768,
-      "sha256": "6e9f3be3e8b2428a11a2c418c5bc23425f2455f0e2ab2cd8322b408004a51c62"
+      "bytes": 8879,
+      "sha256": "f3c35a88df4471ed4c38a9d7102d54e9aa17d640bfaee0d42a31079849ea3cf7"
     },
     {
       "path": "harness/lib/environment.mjs",
-      "bytes": 5605,
-      "sha256": "0a4131400838a73b9b1f6818de459263097128d208565a7974c0eaa626bac051"
+      "bytes": 5725,
+      "sha256": "b3425aa2a341e918c6be2aa5c303076907679b7630fae308703a1eea51280366"
     },
     {
       "path": "harness/lib/evidence.mjs",
-      "bytes": 6583,
-      "sha256": "0bac7756650fb15b96dcf7b13abdb0064978464a951b2bd713b79de1641a304a"
+      "bytes": 6674,
+      "sha256": "91157f51fb574b1ea60b5282813219381099a3e617c2ff2120bd85298af269f0"
     },
     {
       "path": "harness/lib/external.mjs",
-      "bytes": 31053,
-      "sha256": "5b0613a8df1acb03ef96d6db94314e1f31f7b50bfbe81744173eed1cb3a31496"
+      "bytes": 31794,
+      "sha256": "ae34c3a96c3aec78b5663973f1f0e1ecc754f225a1f0d11cf7f883acd234a9a1"
     },
     {
       "path": "harness/lib/form-verify.mjs",
-      "bytes": 30640,
-      "sha256": "03cda16d04a2285e556dd6e9bbf9b355241950a376ca864b48690e5ef9e900df"
+      "bytes": 31016,
+      "sha256": "9b90591fab20115d38e626a870fbde274c04be83ad74b54038fd8e8cf5d09dde"
     },
     {
       "path": "harness/lib/gtranslate.mjs",
-      "bytes": 1468,
-      "sha256": "75e9ed3d08d7c1172a6bb25b8a13698ac8b6bbc5f9192f68c1bcaa2656467934"
+      "bytes": 1505,
+      "sha256": "af0a27e1a6634e783db6c0020c693c138097330a3c8199c97d2d0bf6eded0ed0"
     },
     {
       "path": "harness/lib/hostinger-mail.mjs",
-      "bytes": 12488,
-      "sha256": "16723facf7d1b7c84825a49898500f88a530a4ba5016d076e9e5acc3a16f5c95"
+      "bytes": 12687,
+      "sha256": "f74864af70ffaa6ba7274f7d64ca091d08a1917019897acc9d5e05333878de60"
     },
     {
       "path": "harness/lib/hostinger.mjs",
-      "bytes": 14638,
-      "sha256": "05e11097b2b8445513b4c7804d5f5e568e90e79030d6455ccb3391389e1a1fcb"
+      "bytes": 14935,
+      "sha256": "3e14dfd08a3638c6189e1b735118b4dccf8eb73690d25f67aa6e708963dcabc2"
     },
     {
       "path": "harness/lib/indexing-checks.mjs",
-      "bytes": 9216,
-      "sha256": "afc286df3cd6cca3360082c76d98ede22c8a2d4f56d04cae21ae580ceb726ba6"
+      "bytes": 9361,
+      "sha256": "378a96001ede62cefc76ecb34000a3e94a6d60d905c2e51f13616ae52e8302e2"
     },
     {
       "path": "harness/lib/indexing.mjs",
-      "bytes": 12958,
-      "sha256": "eb03260e1bad9c4bfa82b83af2b7f9deef7e7fa335fb476b6579b59b49aff60c"
+      "bytes": 13141,
+      "sha256": "02fb69e917104b8a7e774c036433547f92b6868086c91c3372098471454b417b"
     },
     {
       "path": "harness/lib/inquiry-attachments.mjs",
-      "bytes": 1362,
-      "sha256": "5b463e2fc79d8affed68fecd01f5ce9084022e48282e2220c593d16708e5f8c7"
+      "bytes": 1380,
+      "sha256": "fbc306aef7a44e1a21eac8f57e0b251a03500bc4ed1a766ddd5411553cc1b712"
     },
     {
       "path": "harness/lib/inquiry-attribution.mjs",
-      "bytes": 2700,
-      "sha256": "087b0ab63ee4d9da3b798623c0a66400b165bc8959d5bdd0fbb3e50cfc0fafca"
+      "bytes": 2746,
+      "sha256": "29ec388ef2a10d824bf2e9091878a55cfb562c26393c9d422d074ad6ba2d219a"
     },
     {
       "path": "harness/lib/litespeed.mjs",
-      "bytes": 2337,
-      "sha256": "d6bdb0ed69e728f54b8a1d8f210b3e7fde3a7e9a83c917e95634bdd9054930a2"
+      "bytes": 2399,
+      "sha256": "e5bf6089b712ad092785e0684b72151830a4fb1c0ac8c800bdaa3f8746582589"
     },
     {
       "path": "harness/lib/local-content.mjs",
-      "bytes": 4942,
-      "sha256": "2344d337cd067d049c345b9b29f390ff312391330784d3377a3543fbb8bf79d1"
+      "bytes": 5071,
+      "sha256": "6270cbbb3e38f0519b5b6958afae8e7369180cf64501dadd2492788f594ac023"
     },
     {
       "path": "harness/lib/local-plugins.mjs",
-      "bytes": 4615,
-      "sha256": "9c016bdd681478d08d301794d0c6455070a81917fbaf47d2e635cfe50aee341e"
+      "bytes": 4831,
+      "sha256": "d5baa357dd8da919f6da9e637ba3068b76eb4926a884c13e04735740dfcb49c5"
     },
     {
       "path": "harness/lib/local-runtime.mjs",
-      "bytes": 6877,
-      "sha256": "ef398249cf9c031980970a9eadc292353de7951784de3ce1d792c32786e22e3a"
+      "bytes": 7330,
+      "sha256": "29e2863255762b56e991019eb1b6192d1b90035e111c6fc22a340808f8c5ca71"
     },
     {
       "path": "harness/lib/maintenance.mjs",
-      "bytes": 31534,
-      "sha256": "adedc86a3c9e6d730b4efb9e1aed216e547f1b501b7b8e3dfdd6affcf8bbaee2"
+      "bytes": 32097,
+      "sha256": "54e9e95379aa514e3af96b79424b0a9dce31443b89e5406fa58d8ff0b691ddd9"
     },
     {
       "path": "harness/lib/model-keys.mjs",
-      "bytes": 880,
-      "sha256": "b6c4c26d60dcd7110e2f6ffaf14b1956a2d110ac7e61c5cf65849828706a5537"
+      "bytes": 900,
+      "sha256": "b39d1cf7adf1e1bee166753f3362309d60d4ccf2b7cfe7e0c31681f52038d174"
     },
     {
       "path": "harness/lib/operation-errors.mjs",
-      "bytes": 2340,
-      "sha256": "ce7e5153416e34680576d3b5e7c2f6daeb03765eefb22476d35326c95950da63"
+      "bytes": 2368,
+      "sha256": "ef3add64b681089634c1eca569ac4f4f6b4d3bc6f2157e938f075d999260247d"
     },
     {
       "path": "harness/lib/operation-lock.mjs",
-      "bytes": 2157,
-      "sha256": "9aaa0682062820173f8e4e377c7eb6398c24a3846cc2b25c4fb24f7037c081f3"
+      "bytes": 2192,
+      "sha256": "cac178ca1d24b0f6f0aeffc364d313779fc9e4298674a87adbb1705c4d9b8d0a"
     },
     {
       "path": "harness/lib/ops.mjs",
-      "bytes": 44151,
-      "sha256": "cf8385fb0d7213921f855ee988799b1863ed4c6137fe3e287ab3bffac61a1ba8"
+      "bytes": 44945,
+      "sha256": "96e5ed95c3e6bf4a8209f184be3945f8a3e51217c06e6c2fa810b36dbff0ca68"
     },
     {
       "path": "harness/lib/php-class-references.mjs",
-      "bytes": 3423,
-      "sha256": "03912f9dfd2cb9fa0b4dd8ebd6b359f1126ebfb541914616f5a8823637666cb1"
+      "bytes": 3496,
+      "sha256": "e9e02e9d554ca81065675e5fb2b820719b2a5af3476af3bb1b2d34ba8c8e9135"
     },
     {
       "path": "harness/lib/php-syntax-worker.mjs",
-      "bytes": 3329,
-      "sha256": "546202cb6bacc49c885c329b1bf343cc662078861f96b995ec8958d0e85fa9e3"
+      "bytes": 3401,
+      "sha256": "be53b54ebf9cbc1698c3131058b233f4e902aa7b3ed689b4735dbf365929481a"
     },
     {
       "path": "harness/lib/plugin-contract.mjs",
-      "bytes": 1314,
-      "sha256": "f59011bb0de1d96d94e5c752331c8fe5bc226c84b2cdc5ff85d89a4824092916"
+      "bytes": 1334,
+      "sha256": "2a28e16518aa2fc2009b36fed09acb8b357efc99c5e42676c1d1b911e53fda83"
     },
     {
       "path": "harness/lib/process.mjs",
-      "bytes": 2118,
-      "sha256": "45353dfaf40842e338ad12d21c8d87f355c1b269977ababab4912b1a8d714985"
+      "bytes": 2173,
+      "sha256": "9d62cc8fde0e9cafd553ad94f324c40bbe28de58dd359afddb52a3b777ce3aca"
     },
     {
       "path": "harness/lib/project-agents.mjs",
-      "bytes": 13210,
-      "sha256": "49bd1654a5ed4b1c533ef0fbdc5a2d712386bfcbc9abbf156e9619cfc0c4ad87"
+      "bytes": 13291,
+      "sha256": "a5ffc8985cd29d2fd0b40d71852dc274b71950733e7b0253b84a039c29d620d8"
     },
     {
       "path": "harness/lib/project-workspace.mjs",
-      "bytes": 11117,
-      "sha256": "70e1e48646b614446470b0e8ce8535a537d3f74fe5c763eaa475167da9d05363"
+      "bytes": 11326,
+      "sha256": "ceda6321fc577c5c1cd4fff0e7520ed05ac9b4d1c4b8fc9c20d24d214fe9fe54"
     },
     {
       "path": "harness/lib/published-routes.mjs",
-      "bytes": 39808,
-      "sha256": "c40771d361c66202cef70ff67b5abe486d519338d46feb663e39467a330483cc"
+      "bytes": 40365,
+      "sha256": "b226a713262305d473329dca740215b720550c8af13e9f0200d98648bdafc68a"
     },
     {
       "path": "harness/lib/quality.mjs",
-      "bytes": 29100,
-      "sha256": "0ad52aad3af54adea395b97cf9397d78db8b481ee246be384781cc9568ddf362"
+      "bytes": 29641,
+      "sha256": "cb229283180c69a59783ad54c382efcdd7e53e242e92a8b89e2404a4d74db9e9"
     },
     {
       "path": "harness/lib/secret-prompt.mjs",
-      "bytes": 2545,
-      "sha256": "9aa8035337c6b5dc22813aec95909cf49096781756858725966e73e5adbf6c35"
+      "bytes": 2623,
+      "sha256": "c470358b3cb192757b27a4f21f936c7749ff2c76a9355f899f355695158bbfe2"
     },
     {
       "path": "harness/lib/seo.mjs",
-      "bytes": 14468,
-      "sha256": "a3716c780e1e1266758a5f52ef26a29b619cc9f77d0d27fb22befb1cb0c45073"
+      "bytes": 14750,
+      "sha256": "62006ece59ad293bfce9fb263d9c973c58678d9fc9e2e0035c94a700874502aa"
     },
     {
       "path": "harness/lib/shape-diagnosis.mjs",
-      "bytes": 15050,
-      "sha256": "47444f616b9005ede73468301c0301d90af96aba461582ceb77778fdb733c5cb"
+      "bytes": 15447,
+      "sha256": "427f862d4ba690fc66b5b6d42bce8d40a3bf923d908b2a4b9b57a4dba1c812fd"
     },
     {
       "path": "harness/lib/site-plan.mjs",
-      "bytes": 23446,
-      "sha256": "60ef3ab90ccb90d8d54cc2cdd50bf59a7cb9647495f76b2c8dd48bc16167ff60"
+      "bytes": 23814,
+      "sha256": "64b4276ce56cbbe06189609325f97a29cde673b1e1c60ed0b258ffa0aff62352"
     },
     {
       "path": "harness/lib/site-status.mjs",
-      "bytes": 8518,
-      "sha256": "0bfc708b0a75bfebb113f3aaab2221fb1df7b87c4f59e0c9f95c762165a24cae"
+      "bytes": 8743,
+      "sha256": "a8032c886bda68a4badcd0966810f996bf0315569bad2c0a6c4c58b03741cdc4"
     },
     {
       "path": "harness/lib/skill-installation.mjs",
-      "bytes": 4748,
-      "sha256": "19f6ee819d760ca7a24bfe4c9088d33b45d24d88a059fda837e8a75b56b36e63"
+      "bytes": 4830,
+      "sha256": "23f296d0e54bde4f06cabf534fedcc1ff7093093ce0f0c35707c9f7acc24b2e2"
     },
     {
       "path": "harness/lib/smtp.mjs",
-      "bytes": 21234,
-      "sha256": "645488a543e8f8bf0e3dcf3f49f77e9063e2286e2b33c70a6582088377cdbd87"
+      "bytes": 21584,
+      "sha256": "df8e72552feea93c894d2c7659a512bb9be66d4e12c204f6daf05bbc83b94bab"
     },
     {
       "path": "harness/lib/ssh-setup.mjs",
-      "bytes": 17502,
-      "sha256": "6d5051169f6edff62440ad8a07afe5ca7b7aef2a1824015c1b1f5d68669a1ba1"
+      "bytes": 17946,
+      "sha256": "ab6e2963bb610a1a1d5a74ea2ef942eea25002a07b09159ceb2e7d76902d58d4"
     },
     {
       "path": "harness/lib/ssh.mjs",
-      "bytes": 5878,
-      "sha256": "f24238ace8cd788535bad8a01aea1de1e2b26bb7ca77dc66ca77a4e3c598a054"
+      "bytes": 6006,
+      "sha256": "ef8e13211914b013a7ed981da564845c6141b895e4424d19ae92b856fa8b5917"
     },
     {
       "path": "harness/lib/update-transport.mjs",
-      "bytes": 2278,
-      "sha256": "afcc148f65dd3f4f6086dc552e282617dffdf5e13cb23139ef220e374a1a2215"
+      "bytes": 2315,
+      "sha256": "d259a7f4f7de0a9f3d1e9996c72be63959ba219891d95aacaeee55cec577642a"
     },
     {
       "path": "harness/lib/update.mjs",
-      "bytes": 32538,
-      "sha256": "1ed191f0e1cbd452e788aee6b7c3f93f0180f74331dc11a8876045e654f280ad"
+      "bytes": 33040,
+      "sha256": "2885f076055376fab87c4e1c43e23ff61979b6509e654d7366dd56534ec5b978"
     },
     {
       "path": "harness/lib/verify.mjs",
-      "bytes": 9532,
-      "sha256": "009a5461c40f89e8e46692cc840e88088da187e9c0cec5148adaec4362fb7130"
+      "bytes": 9725,
+      "sha256": "d5718f1adbc5f80b3fb09e80fd4d368feb5883df0de111979665fa8b541d0473"
     },
     {
       "path": "harness/lib/wordpress-core.mjs",
-      "bytes": 1954,
-      "sha256": "58bd7f6d8dc9c842e88d91e642260797a45bef63c02d2f8cd90aaf6dc4391307"
+      "bytes": 1999,
+      "sha256": "87e32110f7fec79073a89d45f34bfbd31e979a4fa78a5ed6f59d9bb61b119dea"
     },
     {
       "path": "harness/templates/README.md",
-      "bytes": 1268,
-      "sha256": "beebf5cdef8574a72db0bc8e54f930e8c51d4ffb5302f372c56a6f005022dd37"
+      "bytes": 1285,
+      "sha256": "6453a1b8acca23bc44b7cd2af34565c6046b74c96237c2a68a0c73ec0ea1d73e"
     },
     {
       "path": "harness/templates/fluent-smtp-configure.php",
-      "bytes": 2323,
-      "sha256": "11844feaf2388c812933e168e83541c3c411d6853cfc93fe65993a99abd393e0"
+      "bytes": 2378,
+      "sha256": "9db01e2c4edc608ac935a10fc2a176cb8cbed5d134dd9b5c99c31b9e83b70b79"
     },
     {
       "path": "harness/templates/fluent-smtp-restore.php",
-      "bytes": 1529,
-      "sha256": "377f67ab011d4f2a23c04c85404bf1736c85bec5ca96df6f1e03a46ab931c663"
+      "bytes": 1554,
+      "sha256": "287a4295a3e18537911fa9c6876b4d55c397dbc084174161d6cf6a2aed8b78a2"
     },
     {
       "path": "harness/templates/mu-plugins/smtp.php",
-      "bytes": 747,
-      "sha256": "14007ecf01cd66c28c2799bd56dc675bd36699ec63cdcae51952a05d744ca079"
+      "bytes": 764,
+      "sha256": "630ce652d5ae36775d27332a2f723e77336bd7b839b6ac05bbfd7e1285263133"
     },
     {
       "path": "harness/templates/mu-plugins/starter-smtp.php",
-      "bytes": 1713,
-      "sha256": "b53adcc79ed016f4ce41e109bab4f4f1e0aaebf694ea02a5a354fe0d704e0cfa"
+      "bytes": 1756,
+      "sha256": "18614f6619dd9890e8b1a57e1908ddd64f40a5f061a4db75e31865c595f42cb9"
     },
     {
       "path": "package-lock.json",
-      "bytes": 185356,
-      "sha256": "6ae383a517a75e600c20d2c8a941abb6452c6c1517860fee735b45ce28a3ce7d"
+      "bytes": 190540,
+      "sha256": "414ba4520924b4580b4acaa314473653207ff439c852a34cf45285a1de5171b6"
     },
     {
       "path": "package.json",
-      "bytes": 2130,
-      "sha256": "175bf6fb2a2f938700ef6318b4165f23bf8f3afe1568f4bbdb0e8d8adbd11450"
+      "bytes": 2186,
+      "sha256": "76ef4743c73683940b0f4653f033dfabd3a8d5d3dbd4359d7ac4972d451268b5"
     },
     {
       "path": "scripts/README.md",
-      "bytes": 2988,
-      "sha256": "808f4dd6e190763aa07cfd2fa9f07413d9f55e3cca119f10c180cfa2e25a88e4"
+      "bytes": 3019,
+      "sha256": "8ed979169e88ecdd0cc0eb9c33b5d065e9ffae32d583e6bc8375165c2bdd78d1"
     },
     {
       "path": "scripts/build-block-starter.mjs",
-      "bytes": 1113,
-      "sha256": "6cdef6a2a4fb31572185c77bfda8d022a9a4674c09602cced427e4f6bc63520b"
+      "bytes": 1125,
+      "sha256": "7e088c70a3adf3de6a0ac068b7ab3ee0eb49807e2167c2f429d2bc468cfe3d60"
     },
     {
       "path": "scripts/build-distribution.mjs",
-      "bytes": 2527,
-      "sha256": "43553663f0d6312f2f4e3489bf7d7ae451a516d97971856057a1ab8c60e5848d"
+      "bytes": 2747,
+      "sha256": "32d6d323313fc48c1b9d2d7f965949084c2148cc44dd042a5266850d6386a6c7"
     },
     {
       "path": "scripts/build.mjs",
-      "bytes": 672,
-      "sha256": "d41c9fce9408387930bd4aee5db1128533107845064919c624f96904a5cc01e4"
+      "bytes": 678,
+      "sha256": "573da23276567207a0c2f3162603626ff1cbf4453da0f448fdbf9887e3cae65e"
     },
     {
       "path": "scripts/fixtures/about-modules.php",
-      "bytes": 9515,
-      "sha256": "44a729d95fe174df8bcddacc9187c654df7a67d423bdba7e23a5072e39f5f644"
+      "bytes": 9611,
+      "sha256": "066e09584304fd9c0c146fc8e0e15ab7b2fcd543e8190ee7b82c42c67865db1f"
     },
     {
       "path": "scripts/fixtures/acf-pro-block/block.json",
-      "bytes": 205,
-      "sha256": "4968c60dcb0a473da0f6050055cd2a69568b90c74f286e31c5d91374418eb765"
+      "bytes": 213,
+      "sha256": "79b432fb4595a74e6976b0c3123753dbe7c1c26535507b7d01bea341cdc385d6"
     },
     {
       "path": "scripts/fixtures/acf-pro-block/render.php",
-      "bytes": 108,
-      "sha256": "176520ed599fa01ae3957e0e3e8f8dcd2f9fbedb61062e2b56a752ec23222062"
+      "bytes": 110,
+      "sha256": "1c8c5bcd7e864f73be7a825f548e6f11d753767f9cae28e68e858f01b50f6270"
     },
     {
       "path": "scripts/fixtures/acf-pro-capabilities.php",
-      "bytes": 17023,
-      "sha256": "dda80df75d5b26418d6e497f98a91de2472089f7b5bd182fdbc9dfbca4f654c1"
+      "bytes": 17245,
+      "sha256": "7d4e4bd924424d538235d9457cd38cb5d356def6db4eaabc79aa6c4b3fb94650"
     },
     {
       "path": "scripts/fixtures/article-author.php",
-      "bytes": 8276,
-      "sha256": "05eea9b7bb92e451e5f8b2597a388c7c004aff2480d44613b8fb7ca0b489fc2e"
+      "bytes": 8376,
+      "sha256": "1863af5a1ff2071b28b020107f313504c5f3594c5c8a630af0819b510a0b7a01"
     },
     {
       "path": "scripts/fixtures/capture-mail.php",
-      "bytes": 537,
-      "sha256": "3a63123feed0ae73c156f3055a33fc402bb3474eb1146afbaf9c20b66f80c42e"
+      "bytes": 545,
+      "sha256": "1388ec2b26c5886d0954fb6364fcb7f5fc4a4bdf22de874d64ce77b587885d30"
     },
     {
       "path": "scripts/fixtures/category-content.php",
-      "bytes": 6692,
-      "sha256": "8aa4dcbd1cfc47557db7cd6cb8c5b9e66e52cd3d2e6668aed915e3a4061d43c5"
+      "bytes": 6764,
+      "sha256": "7ac2889cf00a4b700e696cc2e8e279b74fd4cffc27271d054b920e0e7ab08c34"
     },
     {
       "path": "scripts/fixtures/category-media.php",
-      "bytes": 5232,
-      "sha256": "65683529ca10eb52bbbfa41e406f235d0969f9132866fdb2811a3c1365825b12"
+      "bytes": 5300,
+      "sha256": "a2406b8c67828acf5f408517589ab7a9205a8fa15461f329210947779db22179"
     },
     {
       "path": "scripts/fixtures/category-product-list.php",
-      "bytes": 4871,
-      "sha256": "79df1a3e0b882dc14097496bd2a890c7f5e569b7bffbb48f307abb0aa01a7d0e"
+      "bytes": 4921,
+      "sha256": "acb24ffbe1bb2a2af027daba6c6d3eb07b147adbd4ecf67aeeeef202277b39e7"
     },
     {
       "path": "scripts/fixtures/contact-layout.php",
-      "bytes": 6904,
-      "sha256": "54bc71ee7ac7f8bf0519125742caa3340834590aee45519b7dafb69a70f9facf"
+      "bytes": 6989,
+      "sha256": "811223deef654b54edd60596be463a2b109294ff23bf492fc4335933652e78e6"
     },
     {
       "path": "scripts/fixtures/content-context.php",
-      "bytes": 3804,
-      "sha256": "73517759b3372647e32503d07c55f3aeb372c520de749fdced1ea9b90c304708"
+      "bytes": 3846,
+      "sha256": "ede30cde29d5eb3c15dd4d9c096cb9a7b57e856bf0e5bf5ffa623e788ec0680c"
     },
     {
       "path": "scripts/fixtures/home-v2.php",
-      "bytes": 13339,
-      "sha256": "a8e44f759511dc9d41799921586fafa1ee9e50a3ee145f2d5755671b8e6c7699"
+      "bytes": 13478,
+      "sha256": "7e00cd0cb5d2e272d2105920a41f68d4fa85f1b23a648a6622687e0f693ecf08"
     },
     {
       "path": "scripts/fixtures/inquiry-attachments.php",
-      "bytes": 10381,
-      "sha256": "26e263435e8fe34143c72e6829e76c3a96ff0db380266a9a90abae25cfcbe2e4"
+      "bytes": 10473,
+      "sha256": "a50016295ef306307dc0f6d3672a0640ad78ee133f4fa116ee813be0bfea6196"
     },
     {
       "path": "scripts/fixtures/inquiry-attribution.php",
-      "bytes": 12842,
-      "sha256": "dc3f050bc1013ac60232581c854b9f4cbcb384b571cc2f770cf54d0e461f7fa6"
+      "bytes": 13012,
+      "sha256": "d016eb6a45e01470480a30e65352b3d2b118864fdf432eded6510f8de078e0c1"
     },
     {
       "path": "scripts/fixtures/local-content.php",
-      "bytes": 4186,
-      "sha256": "b040247a05f50ab99d041c86757e6c8951e0fc5ba0a43df0a0d3b2de3fc171dc"
+      "bytes": 4241,
+      "sha256": "3a41f3c31e08afa5df34694b8c191f1b3b11d35556a11d7ab1eda9bbc8e48036"
     },
     {
       "path": "scripts/fixtures/local-plugins.php",
-      "bytes": 4506,
-      "sha256": "8572bca4dca3ed8b876c9adb70b389d20afb02b528279822185755263828d854"
+      "bytes": 4579,
+      "sha256": "bbd24df5608e84fe72efa395d0e3f1986596eeb1f8f737075576c39b7f4ff435"
     },
     {
       "path": "scripts/fixtures/native-product-templates.php",
-      "bytes": 6708,
-      "sha256": "5c3f8233b517f24bfeb8c7869af55370ce4dfb986278096a30a18ee4f4a60347"
+      "bytes": 6795,
+      "sha256": "30a3c37a75f102826c92c06ebe78f697c7b7077eea1e833bfb1963e99013e384"
     },
     {
       "path": "scripts/fixtures/new-site/lab-only.php",
-      "bytes": 538,
-      "sha256": "44c4d3f33ac5b728ca84e64b999e02886e9269d2d4ca33a9b945acee42629b09"
+      "bytes": 547,
+      "sha256": "5b540854ba6bfba50334cc0c2a9bdc1eadb229daaa5a3ae98a8fd9b678d1a7c2"
     },
     {
       "path": "scripts/fixtures/new-site/setup.php",
-      "bytes": 6791,
-      "sha256": "76efa2f411f9d72964c5347301e089dfa14b3635808b1bfb026969f415796087"
+      "bytes": 6874,
+      "sha256": "830eba7eb402e708ac5e547caa9c2ae03e80201ad1b584989bb01a7b9ccfdfac"
     },
     {
       "path": "scripts/fixtures/product-category.php",
-      "bytes": 8369,
-      "sha256": "4b0abff78ea2aac36b56e17f0864cd017f506ea15a8a641f6e32c90982cce168"
+      "bytes": 8469,
+      "sha256": "9ab74e823d0822194ec67b30f9fdb15c3c2167d7847c3ed42add4d5ea16e5b00"
     },
     {
       "path": "scripts/fixtures/product-detail.php",
-      "bytes": 15927,
-      "sha256": "9ef4c17aadc63abf58cf756aa2812749c974cd6fa2c9bda618fb1a2adbf491d7"
+      "bytes": 16108,
+      "sha256": "0bc17ff4bc6d2177d5da9000c4cba0149a07609e2b7ef38a8ea05e8b206d4669"
     },
     {
       "path": "scripts/fixtures/starter-editing.php",
-      "bytes": 18968,
-      "sha256": "0e94e87af7306192bdefe239b6f08da6f6e706b312ac2252ed6b2ef90cdd8f9a"
+      "bytes": 19158,
+      "sha256": "02fa31ae623f6d0c5f435343c9fd780caf402f0aef06573745ecd62fbb1aa803"
     },
     {
       "path": "scripts/harness-doctor.mjs",
-      "bytes": 5219,
-      "sha256": "d773c638897fe2061ce9afd06b385b5735b2585079f1ac1c6890a04cf21500d6"
+      "bytes": 5260,
+      "sha256": "5802b51eb1813df861c6e68919b26ec533ddba1f1c05f4982d29bdacf1cf0366"
     },
     {
       "path": "scripts/hostinger/check-assets.mjs",
-      "bytes": 2630,
-      "sha256": "5b03e423cd54c51a06f6959468b97be2cebee690c717f82a20c88af96f02e4d6"
+      "bytes": 2665,
+      "sha256": "737f48768594c246b184add2f3d46d50d3f676795dc3e009694503489b81f5d5"
     },
     {
       "path": "scripts/hostinger/check-preview.mjs",
-      "bytes": 2262,
-      "sha256": "9ad35c6629d5200c999ea3f2ae1ad7640193e9fea495761aa4650040d49b485b"
+      "bytes": 2287,
+      "sha256": "8f474ad9ad34bdf60ec35cb2b493315e279b7f25391932ee73cd021a3e1f3cd9"
     },
     {
       "path": "scripts/hostinger/incremental-deploy.mjs",
-      "bytes": 7791,
-      "sha256": "dc38d457cb7eed589e29d6740c630da7cbb3eb6f6369a27f5f3efa203ddeaf61"
+      "bytes": 7922,
+      "sha256": "14aaa74e99969803c059d066713e86e699e4d883b72b2f4b0add09528044fee0"
     },
     {
       "path": "scripts/hostinger/preflight.mjs",
-      "bytes": 5323,
-      "sha256": "e8658838808378a7e1d42302cb5c42ee3ab02cf7406e94ae5eb880fd5499638c"
+      "bytes": 5379,
+      "sha256": "6cd279b16649dd6893a47c2dcb50c7ccca761a163886cb995c1e24c2b25b23c8"
     },
     {
       "path": "scripts/hostinger/remote-preflight.mjs",
-      "bytes": 4663,
-      "sha256": "8917c232719501f089e62c6bd317cae8afcb43c2c8f1066e620b8697cfa82904"
+      "bytes": 4726,
+      "sha256": "58e4fc173bdad704213ca9a2af3187271dcb5d97272f38e9927ef5714a47a51c"
     },
     {
       "path": "scripts/hostinger/remote-resolve-check.mjs",
-      "bytes": 4319,
-      "sha256": "f59a3deac1d015b4533734137dd4528c0b76af0e7f7fe035758c7d4502e1c4d5"
+      "bytes": 4375,
+      "sha256": "45ac0f3e958a86d73151f741d9549451bfc33977d70f10811bcf659ab43ebfe4"
     },
     {
       "path": "scripts/hostinger/remote-resolve.mjs",
-      "bytes": 6127,
-      "sha256": "67d5a9a947fb37e4fb87febd7a785490bbe48908eb6f40c341091a31a2de2015"
+      "bytes": 6219,
+      "sha256": "80fb0cf2f285b889664ccf90a1fa67c404d9f89397e9b7452c31955925db3ce3"
     },
     {
       "path": "scripts/hostinger/rest-session.mjs",
-      "bytes": 2575,
-      "sha256": "b5cc766b36b820f0836dcd4659d29e2a7ee58687abf7c25309a5b19a882e7fc3"
+      "bytes": 2622,
+      "sha256": "010410cb8003a626e090532f393dd7b054b0cbea15742dc55c535f5960c7d4ae"
     },
     {
       "path": "scripts/hostinger/theme-baseline.mjs",
-      "bytes": 5223,
-      "sha256": "b5439bddd1952f85311adb486a2c950b796f4d03780371a8e09f741612f20309"
+      "bytes": 5295,
+      "sha256": "9d0adec7aa1cae477466cc7052dd65c5e8b7a94c128e8afecc858b07419621f3"
     },
     {
       "path": "scripts/lab-bind.mjs",
-      "bytes": 554,
-      "sha256": "c4b05b54789b44a3b36e44c2b1ba58a471016b8c1a64f1495e8550ac96364b0a"
+      "bytes": 565,
+      "sha256": "c7c2744fce6c55c164d0590bfce2fc7cf837fcd682d41acab69d0f7ee63b39fd"
     },
     {
       "path": "scripts/lab-wp.mjs",
-      "bytes": 1525,
-      "sha256": "514a9c0137556fe91b072e52ac020ad2f7d48bef2057ea18f370629de7ac2603"
+      "bytes": 1550,
+      "sha256": "e03f76b1e104accafe9af4088c566f90fd0ea2df3a0d12b35f838a097064a090"
     },
     {
       "path": "scripts/lab.mjs",
-      "bytes": 5335,
-      "sha256": "7f7bba467d9a952abaebf1db1067e19bc50904ab5a3373f66f7b1fefa655e246"
+      "bytes": 6067,
+      "sha256": "5cbc46ef4c48d3d67eb2879bad04938096c18adec2de5a6d8e03d02723d97ab1"
     },
     {
       "path": "scripts/package-starter.mjs",
-      "bytes": 9372,
-      "sha256": "47cd572a2e13550b6c92f86db7a95300bd235ed87154da287a0b8ff13ce003bb"
+      "bytes": 9405,
+      "sha256": "9367edadd07d7695bfbd8665789d4adbb16fad2cf1d3599af5010bd2d87ffea5"
     },
     {
       "path": "scripts/reference-site.mjs",
-      "bytes": 4902,
-      "sha256": "9dfdef6a195a3d8dbb77d40005dc9f67de4d70dd2048616d34fef4829f3781fe"
+      "bytes": 4964,
+      "sha256": "4218be5ac81d366cd582bd45cdb5cde267a7ad60c8351f635aad176f611c3d46"
     },
     {
       "path": "scripts/test-about-modules.mjs",
-      "bytes": 14305,
-      "sha256": "e9d97b73ec814443bd9142827b39b22515d2df61e5ca229fd4fce7da5e4744a3"
+      "bytes": 14351,
+      "sha256": "fb605700666a2572d6fd957036bd8a180d1de0448aef7c213c27f5072e4c15a7"
     },
     {
       "path": "scripts/test-acf-pro.mjs",
-      "bytes": 3130,
-      "sha256": "13e5c955fcfd87bc1eecb4e7655609fb8de2d8d324f51829942263f8b47275fa"
+      "bytes": 3173,
+      "sha256": "bc4c32299311fac1d54f6c15bf312617f35d2743417e02347cd075ac85675d95"
     },
     {
       "path": "scripts/test-article-author.mjs",
-      "bytes": 2639,
-      "sha256": "fb75862bc90bf561f1bbef593c00516277e5d38270577da7e6a7a314ee071adc"
+      "bytes": 2674,
+      "sha256": "4016e71e0a714cde3b15ccee6ed7e6cc7240a554b9655edb133acedc435582f6"
     },
     {
       "path": "scripts/test-article-layout.mjs",
-      "bytes": 11316,
-      "sha256": "873c442ad57a343e2adf4208bbe71bd3eee1cbb4b46d518a766665837cdaff76"
+      "bytes": 11441,
+      "sha256": "796e13a2b9c904fc06d8f1392e0625b3b897a9401b2b7f1afe5e7d676d132203"
     },
     {
       "path": "scripts/test-category-content.mjs",
-      "bytes": 11839,
-      "sha256": "9a8fa7e29b9fe584f40f3473fe9b01babd8e40b0efce8b02a15616fd3e767eac"
+      "bytes": 11888,
+      "sha256": "3d480ebf12b5f817f31cedc1f7594f4f810336e977fe5d8382af0c5bde80206b"
     },
     {
       "path": "scripts/test-category-media.mjs",
-      "bytes": 10891,
-      "sha256": "09058af77583e9eb451e6f995aff5a94a54081733726f2bd4c16bddbfc6d824d"
+      "bytes": 10942,
+      "sha256": "a6534b3b39513a7396d935363a3ba336f21db521673ba50970df6281dc52fe4c"
     },
     {
       "path": "scripts/test-category-product-list.mjs",
-      "bytes": 7674,
-      "sha256": "a0ef53ff09a000fb4c5436b15237817433ac9461507b5fbb04c2e8119497bdac"
+      "bytes": 7711,
+      "sha256": "41d308f4ba174d3e6ad145e8c99baf69eaf882b7d8ceb616057f1a4e66e8da27"
     },
     {
       "path": "scripts/test-category-responsive.mjs",
-      "bytes": 4210,
-      "sha256": "c5d201eb5b39b93f064f97e60507977d6e18cf2277f6d863cbf53837d8fbeb92"
+      "bytes": 4232,
+      "sha256": "38323160090442786f073af861c7169f4dd2bfa5ef3a672a78deef8018c0ff8b"
     },
     {
       "path": "scripts/test-contact-layout.mjs",
-      "bytes": 3023,
-      "sha256": "0578972b1594f55debdf87d0dafaa8982ddeec259f345d46f1f665abdfb566f1"
+      "bytes": 3076,
+      "sha256": "399553562c39c3a9e0a0a295b7d6499b4d3949bfe45ad52d69c4f39dfa22327f"
     },
     {
       "path": "scripts/test-content-context.mjs",
-      "bytes": 6888,
-      "sha256": "31e8ed583bd6d74c0621c5444976b2f0f34bd57c2cfdcb272953ba8f78002096"
+      "bytes": 6980,
+      "sha256": "20de01d33672ed3b2639ebf0b410eb0d547b5833e58cbbe26feaecfd37380770"
     },
     {
       "path": "scripts/test-footer.mjs",
-      "bytes": 9493,
-      "sha256": "4089264624fd892ead2042d139afc2c429bbeb5025b4e61ef4b5b123a8965de0"
+      "bytes": 9544,
+      "sha256": "a56a7849b3605d5a0cf852d003c554624f91ba1bc28ba2f66fbc4bb2e96cdcea"
     },
     {
       "path": "scripts/test-home-v2.mjs",
-      "bytes": 7136,
-      "sha256": "aa252f8d50c5819630005881772c68fedf93a76bd654382002a1763655906b4a"
+      "bytes": 7256,
+      "sha256": "51045043c16e3390a432f918ce5310ee1425a76b82b5add1d41775ba0f13941e"
     },
     {
       "path": "scripts/test-inquiry-attachments.mjs",
-      "bytes": 18073,
-      "sha256": "e2caec32cbbe52e92c37d6c35c8c62f2df5912267395fe2c1124091869a9aa88"
+      "bytes": 18187,
+      "sha256": "5f2ae5c41d5584dd46a2aaac32ad9a9970668854168a0f3841517c080cf2f897"
     },
     {
       "path": "scripts/test-inquiry-attribution.mjs",
-      "bytes": 18221,
-      "sha256": "96a2fa93a192a8c22b5d0988b5d6664076d7a0be3a62324a37ece272a288e46b"
+      "bytes": 18397,
+      "sha256": "a46faee69a0cb57df6a689e454998df3d10c99c175b7f387d92eb8ed107c6106"
     },
     {
       "path": "scripts/test-navigation.mjs",
-      "bytes": 14389,
-      "sha256": "3f9dc21cb094c3d62ddf9b0dd155f2d59a41003b99dd809f689d5ba0b5a33ee3"
+      "bytes": 14555,
+      "sha256": "c8327ac66c93c3c15673592d84145cc49648abd204d5a4fe2c0283d72cd0263e"
     },
     {
       "path": "scripts/test-new-site.mjs",
-      "bytes": 5043,
-      "sha256": "f9bf2842c397e1bc0637ed217821f46114933d1f9f15f7d107d908d382ad8b9b"
+      "bytes": 5106,
+      "sha256": "9b16821678702416bb198834d2d79243b792e360a8f28ccd390ffba295d05a79"
     },
     {
       "path": "scripts/test-product-catalogue.mjs",
-      "bytes": 5441,
-      "sha256": "3c066f35b181232ee656c8a5a7ba3bdcdd9ca63c04339e29834719f9208a867b"
+      "bytes": 5471,
+      "sha256": "27cfa2b8650ea9a5a25330c92e37559210a08ef77c88f1ace3f50aae448b6511"
     },
     {
       "path": "scripts/test-product-category.mjs",
-      "bytes": 18662,
-      "sha256": "40bbf5fd134bb3039a5d34633e46987fac6c74d9b69d838b66936cc1c28c56f9"
+      "bytes": 18785,
+      "sha256": "139695c22757bde2252aae9101841a4f246ec662ba6e7498e7e208f69fbddab6"
     },
     {
       "path": "scripts/test-product-detail.mjs",
-      "bytes": 42669,
-      "sha256": "1fd890fb17c49b910cd3c65e451827d796cf7170d75d31dc9dfc393ab49d13b4"
+      "bytes": 42958,
+      "sha256": "42e6cd0c013a087a86d732019bdf55952eb54d60c4b2e5049a37acf946810aea"
     },
     {
       "path": "scripts/test-product-gallery.mjs",
-      "bytes": 7452,
-      "sha256": "0052a309a112f84a8f80dc2744945e16bb90bd5730230f4d37ce5ae27524c735"
+      "bytes": 7518,
+      "sha256": "64b43fe846875aefa95dc41a04110474443cbdf31e299dca8e77be4191e29971"
     },
     {
       "path": "scripts/test-product-sticky.mjs",
-      "bytes": 5347,
-      "sha256": "c593e4e1c2b22355d9e5e797c6d7561bfa6a9e97481eedf684f3aae020dfe16f"
+      "bytes": 5393,
+      "sha256": "5e2721d24b994ec75c670370c455a27bdbe77321fc4c8affc7b6a1aa6fb0bae8"
     },
     {
       "path": "scripts/test-reference-site.mjs",
-      "bytes": 8761,
-      "sha256": "08356bb8784148af215caeba8d41a3eaddde8c393bcd9e58f826beb1e62f0600"
+      "bytes": 8876,
+      "sha256": "7bafa947215a3353a9391f29700ae1a6637c4e7191e11d5a172ac89de97ea7e9"
     },
     {
       "path": "scripts/test-starter-editing.mjs",
-      "bytes": 26770,
-      "sha256": "01e131d8341b3fefdfa29e1d1fdead08efe388d966cf4f96d3ff2aca0f2b735f"
+      "bytes": 27126,
+      "sha256": "6a37922eb1757c370efd18255244691eae41c40a397488e75adae31e13775ec4"
     },
     {
       "path": "scripts/verify-release.mjs",
-      "bytes": 4542,
-      "sha256": "f23f9009d48cb46796c55557c7acb08dd37d189607fadf67feebb46b3a085bd1"
+      "bytes": 4614,
+      "sha256": "d6bce29fd0085b6985f25267f7e23e607f34d1721693f2b09408af375fcec0c0"
     },
     {
       "path": "scripts/wordpress-ready.mjs",
-      "bytes": 1309,
-      "sha256": "414da86e160463d63450419816d914b49314d806fc7995eb2a81aa8e60f732ae"
+      "bytes": 1328,
+      "sha256": "0f1921d6500d453ac36dbca53ab259372e74b165b67f88bb3403214b6ac2e010"
     },
     {
       "path": "src/blocks.ts",
-      "bytes": 8838,
-      "sha256": "5901cf230c30276d872085f5173c27af1b515076bc984350ee52b83ece83243e"
+      "bytes": 8920,
+      "sha256": "45d6fb161650987c35b8fde5c991d4c60a967c89041e47c0dbb624e54289026f"
     },
     {
       "path": "src/build-site.ts",
-      "bytes": 8116,
-      "sha256": "1b8c1d24573f44f03f3a210d855ea8474aadc816c4d121d1ec43050d30762a78"
+      "bytes": 8224,
+      "sha256": "da7f0a4ecd6e4e417fa4ab7c4608b8b16b95e5f22dba797b47dafe2b91457054"
     },
     {
       "path": "src/cli.ts",
-      "bytes": 6129,
-      "sha256": "16312ad3f70418f0ccf80e48c08adfb9d70ca049639bcbc3595115968cc06c11"
+      "bytes": 6184,
+      "sha256": "6ec6d578c393500b1120bb784e0ec3c2b4a0c76b7d61ed46dfde2334a4bd6049"
     },
     {
       "path": "src/client.ts",
-      "bytes": 6083,
-      "sha256": "56b39399e0f7c03ef4a586761c8ffb6ddd37e567c7ca93ca19351a0f84ca7d26"
+      "bytes": 6206,
+      "sha256": "28e13c0ae0bc487657e40a25496d87c32855760e8269ea18200b196e094b7888"
     },
     {
       "path": "src/content-model.ts",
-      "bytes": 8495,
-      "sha256": "bac46042ef442a8336a5313e4420b59b1a6d46c9e3e599672b23e7c7435b7158"
+      "bytes": 8619,
+      "sha256": "aeb5b01bad91e1554183516d82b8f90684fd0bbe4aa764c64daf5ed1b86edc35"
     },
     {
       "path": "src/content.ts",
-      "bytes": 14194,
-      "sha256": "58fa8ca72c7b3e447ac8743fcf497422ca22108ecae23c291d99eb175f087405"
+      "bytes": 14383,
+      "sha256": "8ac53a5a69b795c59e3be06833a005db2437f860ea3d9a89e930143386188ea3"
     },
     {
       "path": "src/edit-page.ts",
-      "bytes": 2977,
-      "sha256": "5fceeab874fa749a8201c5f638f657edbcf909637a93fee75fe806cc520419ee"
+      "bytes": 3019,
+      "sha256": "35604ed42b962c1143c8393a7c665c1c3f9c83b72e0b387ee5056f2a8b1e0f4e"
     },
     {
       "path": "src/import-content.ts",
-      "bytes": 5860,
-      "sha256": "19b87395e6c9fe0be84e26ff83b7aec7dbe2c827c2908faa8c9e5fd3c1849ac5"
+      "bytes": 5941,
+      "sha256": "b6062e0534c58fb1bb4b467a3dbfa7a1853b5b550e4ead59ac4a2889f00707ac"
     },
     {
       "path": "src/journal.ts",
-      "bytes": 4555,
-      "sha256": "3bbe13eaf9b5dafdab830529c0bb410d7ddf063df100848cb4de8626518ec6bc"
+      "bytes": 4646,
+      "sha256": "b8384ac36426d056c23e7e3455e3a29de1ab3976cbd3460bf32cab2711c9f595"
     },
     {
       "path": "src/media.ts",
-      "bytes": 3736,
-      "sha256": "14b77d5d10b87db286cb9154cec128cf0df8586abfadcd6f56288a95711f673a"
+      "bytes": 3780,
+      "sha256": "db2f20108a70fa3c5345b41678140793fc8e8725cc3ff3969c67e01c0bf3dfbd"
     },
     {
       "path": "src/navigation.ts",
-      "bytes": 7672,
-      "sha256": "4043945ed3d0670a41811635e08d824ce44d5646cd069fbe8c05f8a30f71b428"
+      "bytes": 7766,
+      "sha256": "1ae1721f0c9c2d4863ce7857868bd801c1b03db8507563a6e755a56dcc507409"
     },
     {
       "path": "src/orchestration.ts",
-      "bytes": 8278,
-      "sha256": "4f40465dfad29b7961c7ebf6c68999b4738e0beb3ff7e470bf67be7ddbc251a4"
+      "bytes": 8413,
+      "sha256": "14bd915a79981eda035f20e9787e30363f4128de835519d4589acb82449429c9"
     },
     {
       "path": "src/pages.ts",
-      "bytes": 6435,
-      "sha256": "487d01b7db5343de80ce7bcfb0df58a637e8811296e77806511fe384e53d862d"
+      "bytes": 6539,
+      "sha256": "335025efe8bc5be21d73fe650abe7d785c805e0294c1540beb70e93349e8042e"
     },
     {
       "path": "src/release.ts",
-      "bytes": 3218,
-      "sha256": "722543e8e0ae3ea74c12c1642045a546f3b4f2ebb277cc9add78837e30a0783f"
+      "bytes": 3263,
+      "sha256": "4147e1d5474adae1210e1c430a50999b359e7f7672e091b2495d0e8facf7c2ca"
     },
     {
       "path": "src/site.ts",
-      "bytes": 1955,
-      "sha256": "be646d009acef342c0997ee7baff272270bfcbec8a6627c10ca9c5d466df75d9"
+      "bytes": 1977,
+      "sha256": "616d4d85b5444ab578f8ecfcb8b516549862107e8885315010e791d3a36ee70f"
     },
     {
       "path": "src/templates.ts",
-      "bytes": 10664,
-      "sha256": "30989da4523d83a3936723fc4789a7aa489663a08928b7ea81a404c5fd17a6c4"
+      "bytes": 10791,
+      "sha256": "89ff337e5daf646f18390fa426e30f8c6ebc623963f7e70e128abfe903ddf7f9"
     },
     {
       "path": "tests/harness/cli-output.test.mjs",
-      "bytes": 9866,
-      "sha256": "fe433f0bb3eb2b7568a75f6ee22ae93f7e5377f80d5017f4f3a4f11546c04a3e"
+      "bytes": 10051,
+      "sha256": "2b92942ede7b7d62f91706bd60357e59fae4630737a834f2db5c2ffccc39e714"
     },
     {
       "path": "tests/harness/config.test.mjs",
-      "bytes": 5378,
-      "sha256": "171c255cfb06fd4ca7603267e6753a51ff741c92c9ec5686a648047da3ba87b7"
+      "bytes": 5465,
+      "sha256": "e216f3004032d67c7ff363aedd5e5765019444ca8612a46000850dd82b0fe996"
     },
     {
       "path": "tests/harness/content-maintenance-guard.test.mjs",
-      "bytes": 11148,
-      "sha256": "9f26d84e1ef698db7101c85175c8014d5f426b119b4c6e66039aa100e62e5bb2"
+      "bytes": 11333,
+      "sha256": "c9fef891a7f86c28d8cce4ee2d83fe0d708aab8059c5e991da1fbffd3e4b0b92"
     },
     {
       "path": "tests/harness/credentials.test.mjs",
-      "bytes": 2727,
-      "sha256": "0f7b641e182402a68786f4e90fa074ab2a65ddf0070778381c6e51c7020baf6e"
+      "bytes": 2798,
+      "sha256": "88ddae0a42db225d580e751379529841627c06438bdf67899d97a9887270fcbe"
     },
     {
       "path": "tests/harness/deploy-recovery.test.mjs",
-      "bytes": 14006,
-      "sha256": "023a8d3ce9fe2de906a2c80175a505f37a83192e27af88d6bbc2750647339a71"
+      "bytes": 14241,
+      "sha256": "eb2ebb58df8d55246b5e2ce692171bf8f45098fc7728ca6f4735bfd46be8af7f"
     },
     {
       "path": "tests/harness/first-publish-preflight.test.mjs",
-      "bytes": 9178,
-      "sha256": "38a26a60b3a4e3d33f851844302d53be6d911f4b71f3175df3785af1fecf21d7"
+      "bytes": 9344,
+      "sha256": "853de2a911dad218075202c5317684245a30f777cb67993d2f01778b6d0c56cf"
     },
     {
       "path": "tests/harness/form-attachment-readback.test.mjs",
-      "bytes": 8208,
-      "sha256": "93d6221dafd8e821bb07b4c82aa028104d8f76134ac8c1b60dc8a87721c00986"
+      "bytes": 8305,
+      "sha256": "04db3e8313f53c17243935164bd2eed28c90638fa3150e2a06daac2745283360"
     },
     {
       "path": "tests/harness/form-verify.test.mjs",
-      "bytes": 24971,
-      "sha256": "334c4c48327eb39536269756c0db986bb0da2b79476c378c78a471789664edf4"
+      "bytes": 25316,
+      "sha256": "82ad2cf6ad9af3696d757c5a53f572c14f28e3f29415fad7435c49e55b8a6453"
     },
     {
       "path": "tests/harness/indexing.test.mjs",
-      "bytes": 17327,
-      "sha256": "7fca654513de1a248ecb1b7b3d36ab0f6a4897704bbefec9db53088d3798df23"
+      "bytes": 17587,
+      "sha256": "0304874b2dead59b7fd6df62019f8f3d1f26416ca4158822f715351154a77c95"
     },
     {
       "path": "tests/harness/init.test.mjs",
-      "bytes": 14087,
-      "sha256": "0abf66fbc93fc80c27d133db3355aba5331d2958b5ea0913c133149a29eae518"
+      "bytes": 14788,
+      "sha256": "f8777e54a78d5e1538dfad02c424bc683e988d89587035de82c8d1d56cced0bb"
     },
     {
       "path": "tests/harness/inquiry-attribution-contract.test.mjs",
-      "bytes": 3045,
-      "sha256": "041cb1cb4ba64c5a69f95a08307736cedf0353093b43b362ebd130ed6a5af910"
+      "bytes": 3082,
+      "sha256": "b798c29ec0ca5aa53f2a1013230b7b5fc1b8eb19a634ba95d0e4632c683b795d"
     },
     {
       "path": "tests/harness/inquiry-attribution.test.mjs",
-      "bytes": 17078,
-      "sha256": "26bad84a5cd5d0c7b5423b640d6e0446a03891e43c179f438f763351d3e32263"
+      "bytes": 17389,
+      "sha256": "8ed9eeb76345d650ad4dde8aca5c240b8cda09aa3ced4a8adf2dacd388240d9e"
     },
     {
       "path": "tests/harness/litespeed.test.mjs",
-      "bytes": 8278,
-      "sha256": "3cbb74851889915798d81a5f0caac7d8fe309402d9b487600c0277a8bed44ed3"
+      "bytes": 8420,
+      "sha256": "6b14a7094bcf7c38980935c27ff7a9703df890520bf758289430ef0ca5e76e10"
     },
     {
       "path": "tests/harness/local-plugins.test.mjs",
-      "bytes": 10363,
-      "sha256": "acb85be754e31d7f15f78cf6959f821df129e741513a427cfcec4a8dbd957a47"
+      "bytes": 10736,
+      "sha256": "f61983a709b82e51f501abd9ab897ce004222994e19a8da8b8a8ea92285773f9"
     },
     {
       "path": "tests/harness/local-runtime.test.mjs",
-      "bytes": 12007,
-      "sha256": "5da76c6048cdc4832793cf1a38bcf298e1e796d98adc51cd759d523b756f74c2"
+      "bytes": 12194,
+      "sha256": "74935646053e60798a07571fbe74466e79372a858905160e15c73d45780e7ce1"
     },
     {
       "path": "tests/harness/ops.test.mjs",
-      "bytes": 52155,
-      "sha256": "26218013c0c8ea3a1ccca14edd361ae8c57ae6a4eee2c5c049bcf3c1424a5f27"
+      "bytes": 53084,
+      "sha256": "26ece5454c19fa27e56406fa1220ea6a7b2cfb0c7423944c84441dd1eab6ebcc"
     },
     {
       "path": "tests/harness/package-starter.test.mjs",
-      "bytes": 4749,
-      "sha256": "ea3a809bd9069e321692b17ccfaa929484f8e8aa1176181ecc33dcda50374c14"
+      "bytes": 4832,
+      "sha256": "cb81ee52105fb0efd599e975f3322f5236ed93f0ada74402ccd2774ed16e50bc"
     },
     {
       "path": "tests/harness/project-workspace.test.mjs",
-      "bytes": 20019,
-      "sha256": "303e18fb40272ad43506d4b01af70c028d99c8bc9c6f4bc7ba7dbcf382ee3331"
+      "bytes": 20321,
+      "sha256": "eec0326017e4697fe0cc0ff8c7d0032e61ce695258e1f2fad072fe435bc1d388"
     },
     {
       "path": "tests/harness/quality.test.mjs",
-      "bytes": 27553,
-      "sha256": "1b9d4fd225e88601b0c5e0831f5c1ba2f09e94896b60b94bcd77ebf2ab838475"
+      "bytes": 28042,
+      "sha256": "f3405ce89af3d3217ce4509b5716614bff9e8a1392bf8d5912ed6c9492ad5674"
     },
     {
       "path": "tests/harness/seed-diagnostics.test.mjs",
-      "bytes": 8172,
-      "sha256": "53ebeae9b6a3c33573bc3eb5a95fba0e592b4b162c47d4a7e372c90dc2e62cea"
+      "bytes": 8323,
+      "sha256": "0464ceb79f4ffaeab580d1e6a8983ba8fcc67e8c171ba03b906403bffd500270"
     },
     {
       "path": "tests/harness/seo.test.mjs",
-      "bytes": 5432,
-      "sha256": "181f9729683b81f7d241a881d65e349b26bf69ea08a9568131ba51ea865b44c8"
+      "bytes": 5530,
+      "sha256": "4a4b8873195c8ce8d962fb27442c860fdaa20ebe1cf3e230f2de12df43deaac6"
     },
     {
       "path": "tests/harness/site-status.test.mjs",
-      "bytes": 9408,
-      "sha256": "009befd0c64048d0140a4a92b93be2526d826b3ad860d8d2b8ad736fe3610c74"
+      "bytes": 9591,
+      "sha256": "6dff0ae12e49f03332ee72f81ac54e2b781266a751375ffba49f9a6ec83f98b1"
     },
     {
       "path": "tests/harness/skill-installation.test.mjs",
-      "bytes": 9623,
-      "sha256": "efaac5db7ad54d88fe9b44155b6c63bd09d4f02e902ccce1bec74c97c2652ae9"
+      "bytes": 9812,
+      "sha256": "c60e2a856940d2bfe44b42f9794262c4fd23396ac333bc57509e0b5c1185d094"
     },
     {
       "path": "tests/harness/update-recovery.test.mjs",
-      "bytes": 45796,
-      "sha256": "33da66c4553f8b271b0bd4dd6d63c266c5474af3aad049d62eb5447d5b3cde07"
+      "bytes": 46483,
+      "sha256": "98f3413bcefca2b95890f308f183560b2a1f49d16f28369c4821c4c32b737126"
     },
     {
       "path": "tests/harness/verify-form-cli-cleanup.test.mjs",
-      "bytes": 7009,
-      "sha256": "54136418262001699f47a21380d26455085d39112bffc10ca20d4498ed8dde37"
+      "bytes": 7103,
+      "sha256": "97dfb43d440a90870b4dcbee10306eb7b56f6bdd7bab82ce709e0e26c645fc4c"
     },
     {
       "path": "tests/hostinger-assets.test.mjs",
-      "bytes": 1289,
-      "sha256": "43e6500b58eaff6fd5d9a318a1f027dcab9e3fd41408c9c7ae9f70b1562aebe5"
+      "bytes": 1304,
+      "sha256": "7051610146523b0153fb94dbaf6b91e22688015263ff3d06db7d3dbac5d4ae5a"
     },
     {
       "path": "tests/hostinger-preflight.test.mjs",
-      "bytes": 1874,
-      "sha256": "147fb5b852db302ceab0f6a26ea81163a3b740c69899ecd6a1924d1bd22e6516"
+      "bytes": 1893,
+      "sha256": "e134086d350545c65d329967498d3ecf3816e4dbdb8f7859bfe330666fa155d1"
     },
     {
       "path": "tests/hostinger-preview.test.mjs",
-      "bytes": 1399,
-      "sha256": "80ccc7fb9d44dabe1b5e5dcf6ba1a0721520a9cebbc10405cb9bf4dce38568cc"
+      "bytes": 1417,
+      "sha256": "89eab3540cf6f4377aa5e268bedc768c36616b870a222a5f736e2614a08c0a3c"
     },
     {
       "path": "tests/hostinger-remote-preflight.test.mjs",
-      "bytes": 992,
-      "sha256": "a09c07596d36551ecd15696b537ddb21ef61b19a0a438b5f49ff8cc33361c6e5"
+      "bytes": 1006,
+      "sha256": "b4f77aa139c5480e0fe076b48d28fe39d23a020d603fab90a9f6f5543a3bff9d"
     },
     {
       "path": "tests/incremental-preflight.test.mjs",
-      "bytes": 6614,
-      "sha256": "5ea1bc768cd83f1c8bf88ba57702104f8df89a6a2435da0699448b23b97095b1"
+      "bytes": 6705,
+      "sha256": "5522e81de8677e713197e003f16f4a5ce6f251a9b73e17500dfae1beed1b4d63"
     },
     {
       "path": "tests/release-package.test.mjs",
-      "bytes": 1537,
-      "sha256": "89403d2c3e2e05f83acbea38c020558f54aaec29e7dfecbb960acaeb09530d05"
+      "bytes": 1551,
+      "sha256": "8df03be5a5955d20bf27ed2b96cb2e4c141de52d701e1d09afcd7f64ba7a1374"
     },
     {
       "path": "tests/release-verification.test.mjs",
-      "bytes": 2543,
-      "sha256": "bdf3b5ced7e4956aec4bff683e695c88a0d4e0eafc2d3624e679ba7961c11446"
+      "bytes": 2594,
+      "sha256": "15fdad1da53e23c6832ba50c63c361dff14c8ae72aa28df72e964caaa5e09cbb"
     },
     {
       "path": "tests/starter-author-import.test.mjs",
-      "bytes": 10153,
-      "sha256": "d6378446a71bfd38cff53e83483719f367a88f0a73cf0b27d6483cd4e077311a"
+      "bytes": 10286,
+      "sha256": "2634c954598da69d9d01e8388b443da7052d9426b7d277148b78c7a2d54f59ae"
     },
     {
       "path": "tests/starter-category-lifecycle.test.mjs",
-      "bytes": 7196,
-      "sha256": "162e28e638eff70b5f2116a596512656462741c480f686eea8f2baaedca581da"
+      "bytes": 7313,
+      "sha256": "cb1a06d00e4addcf42fdd733d3e1614230376db90557016a6a858d458d8824e5"
     },
     {
       "path": "tests/starter-gallery-images.test.mjs",
-      "bytes": 4324,
-      "sha256": "efb21e506193c6224e92d7bb4f4def086849850adffadb9a6476227292447046"
+      "bytes": 4387,
+      "sha256": "5b9af668aa7ae6a5fe57c0ca6913e5552be49815ab7027690330b97f3925624e"
     },
     {
       "path": "tests/starter-product-reading.test.mjs",
-      "bytes": 3196,
-      "sha256": "034867902f03c0050a82fa65148ecea8d36dfc51970d10f9bcca065e2461df35"
+      "bytes": 3248,
+      "sha256": "c510443e32454160ca4f77cb385cd88918e9eeb2e5ec5058deb0b6fcaa433d8a"
     },
     {
       "path": "tests/starter-rfq-settings.test.mjs",
-      "bytes": 4755,
-      "sha256": "53fab78c623229c1f45c126b02362bba36e47f341835671ebb9895b06df1cf32"
+      "bytes": 4845,
+      "sha256": "23c7f320b6bce66d71000fb410346e72e75bc0bb4db7e83495bf9e23da2ae677"
     },
     {
       "path": "tests/template-overrides.test.mjs",
-      "bytes": 628,
-      "sha256": "a51b742e7edfe6c875fb118a3327e930110f2a36866f51b98df58fe2ebb0ae15"
+      "bytes": 635,
+      "sha256": "36f79950dcfc1621b4e122dc7ac68780ccddfc2255b7d8cf3d5e159cdf0a3c8f"
     },
     {
       "path": "tests/template-resolve.test.mjs",
-      "bytes": 1865,
-      "sha256": "9c3f05220c2c645d1f128caafa3590cf2ef045b6049c8f26918983862eb4723e"
+      "bytes": 1883,
+      "sha256": "f192bdafff0839c565d561b30549c5c5b69ceaed1e8616f6781f185d6f90b6b2"
     },
     {
       "path": "tests/theme-diff.test.mjs",
-      "bytes": 1294,
-      "sha256": "8721bc896c6b7b460f8e6dc2197dc09cbcfa97efbb24653dc393fc9026255be9"
+      "bytes": 1311,
+      "sha256": "60063f58a8356b4e9bc61a59165ba87cac1644bfe2a5a5c89c065b3a572fd77b"
     },
     {
       "path": "tests/wordpress-ready.test.mjs",
-      "bytes": 2272,
-      "sha256": "414bee34b95ce7a1077d2b851092a189ca69e55a2445a0d03f54fc8ca2f85dca"
+      "bytes": 2301,
+      "sha256": "bbb281212f3e6943605489b4308ccabd0ba28dec348ddae5846cb470021c3414"
     },
     {
       "path": "tsconfig.json",
-      "bytes": 353,
-      "sha256": "990a9aad7e87a6c1201150bdf6d02968e99f7a54c2bd9144f7af8922bff428ca"
+      "bytes": 372,
+      "sha256": "b49ce8ac8a03a94c1fcb43e823ecf852b455f692fa717d8b5763519ee2a2f363"
     }
   ]
 }

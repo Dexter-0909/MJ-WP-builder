@@ -9,6 +9,12 @@ import {loadProject} from '../../harness/lib/config.mjs';
 import {writeProjectAgents} from '../../harness/lib/project-agents.mjs';
 import {localRuntimeVersions} from '../../harness/lib/local-content.mjs';
 
+test('fresh previews request latest stable and existing previews keep their core unless explicitly selected', () => {
+  assert.deepEqual(localRuntimeVersions(), {wp:'latest', php:'8.3'});
+  assert.deepEqual(localRuntimeVersions({}, '6.9.12'), {wp:'6.9.12', php:'8.3'});
+  assert.deepEqual(localRuntimeVersions({wp:'7.1.5'}, '6.9.12'), {wp:'7.1.5', php:'8.3'});
+});
+
 function assertRuntimeRequirements(source, runtime) {
   for (const [header, actual] of [['Requires at least', runtime.wp], ['Requires PHP', runtime.php]]) {
     const required = source.match(new RegExp(header + ':\\s*([\\d.]+)'))?.[1];
@@ -25,12 +31,12 @@ function assertRuntimeRequirements(source, runtime) {
   }
 }
 
-test('generated custom theme and business plugin can use the default local runtime', async () => {
+test('generated custom theme and business plugin can use WordPress 7.1.5 and default PHP', async () => {
   const parent = await mkdtemp(join(tmpdir(), 'harness-init-runtime-'));
   try {
     const root = initProject({name: 'custom-runtime', projectsRoot: parent, git: false});
     const project = loadProject(root);
-    const runtime = localRuntimeVersions();
+    const runtime = localRuntimeVersions({wp:'7.1.5'});
     for (const file of ['theme/style.css', join(project.paths.plugin, project.pluginMain)]) {
       assertRuntimeRequirements(readFileSync(join(root, file), 'utf8'), runtime);
     }
@@ -53,7 +59,8 @@ test('init scaffolds a generic classic theme and valid config', async () => {
     assert.equal(project.pluginMain, 'demo-site-model.php');
     assert.deepEqual(project.requiredPlugins, ['advanced-custom-fields-pro', 'seo-by-rank-math', 'fluentform', 'fluent-smtp', 'classic-editor', 'google-site-kit', 'gtranslate', 'tidio-live-chat', 'litespeed-cache']);
     assert.deepEqual(project.pluginVersions, JSON.parse(readFileSync('config/wordpress-plugins.json', 'utf8')).classicStarter.wordpressOrgVersions);
-    assert.equal(existsSync(join(root, 'vendor/acf-pro.zip')), true);
+    assert.equal(existsSync(join(root, 'vendor/acf-pro.zip')), false);
+    assert.equal(project.acfPro, undefined);
     assert.equal(existsSync(join(root, 'theme/functions.php')), true);
     assert.equal(existsSync(join(root, 'plugin/demo-site-model.php')), true);
     assert.equal(existsSync(join(root, 'plugin/site-model.php')), false);
@@ -122,7 +129,8 @@ test('init --from-starter copies the B2B starter into a safe live project', asyn
     assert.equal(existsSync(join(root, 'config/editor-block-patterns.json')), true);
     assert.deepEqual(project.requiredPlugins, ['advanced-custom-fields-pro', 'seo-by-rank-math', 'fluentform', 'fluent-smtp', 'classic-editor', 'google-site-kit', 'gtranslate', 'tidio-live-chat', 'litespeed-cache']);
     assert.deepEqual(project.pluginVersions, JSON.parse(readFileSync('config/wordpress-plugins.json', 'utf8')).classicStarter.wordpressOrgVersions);
-    assert.equal(existsSync(join(root, 'vendor/acf-pro.zip')), true);
+    assert.equal(existsSync(join(root, 'vendor/acf-pro.zip')), false);
+    assert.equal(project.acfPro, undefined);
     assert.match(readFileSync(join(root,'AGENTS.md'),'utf8'),/empty → one valid item → partial rows → delete last item/);
     assert.match(readFileSync(join(root,'AGENTS.md'),'utf8'),/allow unrelated templates to own different schemas/);
   } finally {

@@ -8,7 +8,7 @@
 
 | 插件 | 职责 | 必须完成的配置/检查 |
 | --- | --- | --- |
-| ACF PRO 用户指定默认包 | 结构化字段、Gallery/Repeater、后台编辑 | 新站默认安装该包，不要求用户另行输入激活码；业务字段在真实 WordPress 中保存并读回，前台正确 |
+| ACF PRO 官方 ZIP | Gallery、Repeater 等结构化字段与后台编辑 | 首次预览或部署前私有接入从 ACF 账户取得的 ZIP，验收实际字段保存、回读和前台输出 |
 | Fluent Forms Free | 询盘字段、验证、记录与通知 | 创建本项目表单；必填/成功提示/通知收件人；绑定表单 ID；校验产品上下文；实际提交、入库与邮件收件 |
 | FluentSMTP Free | 企业邮箱发件、发送日志和故障排查 | 随 Fluent Forms 预装；`email-setup` 连接 Hostinger 企业邮箱，核对日志、表单通知和真实收件 |
 | Rank Math Free | 唯一 SEO 输出负责人 | 账户连接可跳过；CPT/分类、索引、sitemap、schema 按[SEO 验收](../../MJ-WP-builder-delivery/references/seo-acceptance.md)配置；实际 HTML 唯一输出 |
@@ -19,7 +19,7 @@
 | GTranslate（官方免费安装插件） | 即时翻译及多语言服务 | 新 source/Starter 默认安装启用 `gtranslate`，首次激活前初始化页头下拉切换器（Starter 手机端在展开菜单中）：英文原文，简体中文、英文、德语、法语、日语、意大利语、西班牙语七项。本地与远端共用 `harness/lib/gtranslate.mjs`；仅选项不存在时写入并回读，已保存/主动关闭/付费配置完整保留。后台 Settings → GTranslate 可修改。默认不开付费路由、浏览器语言强跳或邮件翻译；商业使用按[多语言规范](multilingual.md)升级 Startup 并验收 |
 | 项目业务插件 | CPT、分类、字段定义、询盘规则 | 依赖先安装；模型注册、编辑与回显、询盘校验。Classic Starter 的项目插件位于客户项目 `plugin/`；客户按 Brief 改模型 |
 
-Fluent Forms、FluentSMTP 与 Rank Math 默认使用免费版。新 source 项目默认安装用户指定的 ACF PRO 包。只有用户明确要求安装 ACF 官方最新稳定版时，才用用户从 ACF 账户取得的 ZIP 执行 `acf pro use --zip <file>` 切换并部署替换；之后由用户在 WordPress 后台激活所选官方包。主题独立安装与验收，不计入插件数量。
+Fluent Forms、FluentSMTP 与 Rank Math 默认使用免费版。Classic Starter 项目通过 `acf pro use --zip <file>` 私有接入从 ACF 账户取得的官方 ZIP，按 ACF 的正常流程激活。主题独立安装与验收。
 
 Site Kit 的 Google 账户授权与资产连接是独立步骤，不复制作者或其他项目的 Google 标识。测试预览保持未连接状态；客户站连接前核对已有标签及隐私要求。Fluent Forms 询盘成功事件仍需单独设计和验证，不能因 Site Kit 已启用就宣称询盘转化追踪已完成。安装流程见 [Google 官方说明](https://sitekit.withgoogle.com/documentation/getting-started/install/)。
 
@@ -59,7 +59,7 @@ Site Kit 的 Google 账户授权与资产连接是独立步骤，不复制作者
 在 discover 阶段确认新站、PHP/WordPress、路径和权限，进入 model 前完成依赖引导；沿用现有里程碑，不另造一套状态机。
 
 1. **读取清单**：来源、版本、免费/项目插件、职责；明确可选能力的实现与环境。
-2. **安装**：ACF PRO 用项目默认包；新项目的目录插件按 `pluginVersions` 固定版本安装，项目业务插件用本地受管源码。默认包只在站点缺少 ACF PRO 时安装，不覆盖已装 PRO。若用户明确选了官方 ZIP，允许替换较旧远端版本并拒绝降级较新版本。
+2. **安装**。先核对项目配置中的官方 ACF PRO ZIP，再按项目锁安装 WordPress.org 插件。更换 ACF PRO 时检查当前版本、备份和后台字段。部署拒绝降级。
 3. **验证再激活**：记录所有必装插件的实际版本与状态；ACF PRO 对照项目固定包的版本与哈希。发现额外 active 插件先定位，不自行删未知插件。
 4. **配置**：ACF/业务模型 → 本项目询盘表单和通知 → Rank Math → 环境服务。安装成功不能直接记为配置成功。
 5. **验收**：版本/状态、字段与模型、真实表单/通知、SEO 输出；公开前另验邮件、防垃圾、恢复与性能。证据不含凭据或私有询盘。
@@ -83,7 +83,7 @@ Site Kit 的 Google 账户授权与资产连接是独立步骤，不复制作者
 
 ## 当前可执行范围
 
-Classic Starter 的生产安装由 `project.json.requiredPlugins`、`pluginVersions`、`acfPro` 与 `MJ-WP-builder.mjs setup|deploy` 执行；`config/wordpress-plugins.json` 同时保留历史 Block Starter 清单和 Classic Starter 的版本基线。Classic 基线为 Rank Math 1.0.279、Fluent Forms 6.2.14、FluentSMTP 2.4.1、Classic Editor 1.7.0、Site Kit 1.188.0、GTranslate 5.0.1、Tidio 8.0.1、LiteSpeed Cache 7.9.2。ACF 默认使用用户指定包；仅在用户明确要求官方最新稳定版时，`acf pro use` 才切换来源，部署可替换较旧版本并拒绝降级，官方包由用户在站点后台激活。额外 active 插件须先盘点，不能静默删除。
+Classic Starter 的生产安装使用 `project.json.requiredPlugins`、`pluginVersions`、`acfPro` 与 `MJ-WP-builder.mjs setup|deploy`。WordPress.org 插件版本见 `config/wordpress-plugins.json`。ACF PRO 通过 `acf pro use` 私有接入官方 ZIP，按 ACF 的正常流程激活。额外 active 插件须先盘点。
 
 自有插件完整性由项目 manifest 校验；第三方来源和版本记录不等于文件签名验证。官方目录插件可用 WP-CLI verify-checksums 核验；厂商包按厂商来源及项目保存的包哈希管理，不假设厂商包均适用 WordPress.org 校验库。
 

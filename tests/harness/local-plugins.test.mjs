@@ -8,7 +8,11 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {loadNodeRuntime} from '@php-wasm/node';
 import {PHP} from '@php-wasm/universal';
-const project=JSON.parse(readFileSync(new URL('../../examples/classic-b2b-starter/project.example.json',import.meta.url)));
+const starter=JSON.parse(readFileSync(new URL('../../examples/classic-b2b-starter/project.example.json',import.meta.url)));
+const project={...starter,acfPro:{version:'6.8.12'}};
+test('missing project ACF PRO archive has actionable guidance',()=>{
+ assert.throws(()=>localPluginContract(starter),/official ACF PRO ZIP.*acf pro use/);
+});
 test('local Starter consumes the same required plugin versions as deployment',()=>{
  const contract=localPluginContract(project);
  assert.deepEqual(contract.map(p=>p.slug),project.requiredPlugins);

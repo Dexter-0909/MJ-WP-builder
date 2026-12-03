@@ -15,7 +15,7 @@ import {configureRankMath, configureRankMathScope, rankMathScopeConfig, verifyRa
 import {indexingReminder, prepareReviewIndexing, readNativeIndexing, readReleaseChecklist, releaseSiteIndexing} from './lib/indexing.mjs';
 import {auditProject} from './lib/quality.mjs';
 import {inspectPublishedSitePlan, inspectSitePlan, syncPublishedSitePlanRoutes, syncSitePlanRoutes} from './lib/site-plan.mjs';
-import {prepareAcfProProject} from './lib/acf-pro.mjs';
+import {prepareAcfProProject, verifyAcfProProjectArchive} from './lib/acf-pro.mjs';
 import {contentCountLines, verifyDatabase, verifyPages} from './lib/verify.mjs';
 import {auditCmsModel, collectCmsAudit} from './lib/cms-audit.mjs';
 import {auditEditorPatterns} from './lib/editor-audit.mjs';
@@ -702,6 +702,7 @@ export async function main(argv = process.argv.slice(2), logger = console.log, e
         assertDeployReady(root, project, deployArgs);
         const report = await runCheck({...site, base}, json, logger, previewUrl);
         if (!report.pass) {outputResult(report, json, logger); throw new Error('local quality gates failed before Hostinger provisioning');}
+        if (project.requiredPlugins.includes('advanced-custom-fields-pro')) verifyAcfProProjectArchive(root, project);
       } else if (project.sitePlan) {
         const readiness = inspectSitePlan(root, project);
         if (!readiness.ready) throw new Error(`Site plan is incomplete:\n${readiness.gaps.join('\n')}`);
