@@ -1,0 +1,16 @@
+{
+  "tool": "image_gen built-in",
+  "useCase": "photorealistic-natural",
+  "createdAt": "2026-10-02T02:34:55.354Z",
+  "assetType": "About company photo wall, explicit local showroom illustration",
+  "scene": "A wide professional team photograph of twelve fictional adult manufacturing employees standing in two relaxed rows outside the same pale gray industrial office and workshop entrance. Mix of men and women, primarily East Asian, simple charcoal work jackets and a few office staff in light shirts. Friendly natural expressions, all faces distinct and anatomically plausible, hands natural. No company insignia, no text.",
+  "promptPrefix": "Generate ONE standalone landscape photograph, not a collage, not a mockup, no borders.",
+  "style": "restrained industrial editorial photography, realistic textures, natural soft daylight, neutral gray/white palette with restrained dark green equipment",
+  "composition": "horizontal 4:3, subjects comfortably inside frame, useful composition at thumbnail scale",
+  "constraints": "all people fictional; no branding, logos, text, watermarks, certification badges or claims; not real company proof",
+  "optimized": {
+    "format": "webp",
+    "quality": 82
+  },
+  "fullPrompt": "Use case: photorealistic-natural. Asset type: About page company photo wall, locally illustrative example for a machinery B2B Starter website. Generate ONE standalone landscape photograph, not a collage, not a mockup, no borders. Scene: A wide professional team photograph of twelve fictional adult manufacturing employees standing in two relaxed rows outside the same pale gray industrial office and workshop entrance. Mix of men and women, primarily East Asian, simple charcoal work jackets and a few office staff in light shirts. Friendly natural expressions, all faces distinct and anatomically plausible, hands natural. No company insignia, no text. Style: restrained industrial editorial photography, realistic textures, natural soft daylight, neutral gray/white palette with restrained dark green equipment. Consistent fictional company visual language across building, production, employees and offices. Composition: horizontal 4:3 photograph, subject comfortably inside frame, useful complete composition at thumbnail scale. Constraints: all people fictional; no branding, logos, text, watermarks, certification badges or claims. Believable and natural, no advertising gloss, no excessive cinematic grading."
+}

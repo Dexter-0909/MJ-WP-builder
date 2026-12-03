@@ -1,0 +1,56 @@
+{
+  "name": "mj-wp-builder",
+  "version": "2.39.23-mj.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src MJ-WP-builder.mjs harness/cli.mjs harness/init.mjs harness/lib scripts/build.mjs scripts/harness-doctor.mjs scripts/lab.mjs scripts/lab-wp.mjs scripts/lab-bind.mjs scripts/package-starter.mjs examples/classic-b2b-starter/plugin/assets/js tests scripts/verify-release.mjs scripts/reference-site.mjs",
+    "build": "node scripts/build.mjs",
+    "wp": "tsx src/cli.ts",
+    "mj-wp-builder": "node MJ-WP-builder.mjs",
+    "lab": "node scripts/lab.mjs",
+    "lab:wp": "node scripts/lab-wp.mjs",
+    "test:acf-pro:lab": "node scripts/test-acf-pro.mjs",
+    "harness": "node harness/cli.mjs",
+    "package:starter": "node scripts/package-starter.mjs",
+    "test:starter-editing:lab": "node scripts/test-starter-editing.mjs",
+    "test:product-detail:lab": "node scripts/test-product-detail.mjs",
+    "test:product-gallery:lab": "node scripts/test-product-gallery.mjs",
+    "test:inquiry-attribution:lab": "node scripts/test-inquiry-attribution.mjs",
+    "test:inquiry-attachments:lab": "node scripts/test-inquiry-attachments.mjs",
+    "test": "tsx --test --test-reporter=spec tests/*.test.mjs tests/harness/*.test.mjs",
+    "verify:release": "node scripts/verify-release.mjs",
+    "distribution": "node scripts/build-distribution.mjs"
+  },
+  "dependencies": {
+    "@php-wasm/node": "3.1.52",
+    "@php-wasm/universal": "3.1.52",
+    "@php-wasm/util": "3.1.52",
+    "csv-parse": "7.0.2",
+    "parse5": "8.0.1",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.13.3",
+    "@wp-playground/blueprints": "3.1.52",
+    "@wp-playground/cli": "3.1.52",
+    "@wp-playground/wordpress": "3.1.52",
+    "esbuild": "0.28.2",
+    "eslint": "10.10.0",
+    "playwright": "1.64.1",
+    "tsx": "4.23.13",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.70.0"
+  },
+  "overrides": {
+    "brace-expansion": "5.0.12",
+    "fast-uri": "3.1.8",
+    "qs": "6.16.0",
+    "proxy-addr": "2.0.8"
+  }
+}

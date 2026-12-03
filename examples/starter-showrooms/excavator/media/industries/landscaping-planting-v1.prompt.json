@@ -1,0 +1,7 @@
+{
+  "source": "OpenAI built-in imagegen",
+  "role": "Illustrative local showroom planting scene; not a real customer case or manufacturer product photograph",
+  "prompt": "Photorealistic 1536x1024 landscape editorial photograph of a plain forest-green compact tracked excavator, whole machine visible, beside prepared planting beds, stone path, shrubs and timber garden studio in natural daylight. No text, logo or watermark.",
+  "format": "WebP, q86; original generated PNG retained outside repository",
+  "recordedAt": "2026-10-03T04:58:02.670523+08:00"
+}

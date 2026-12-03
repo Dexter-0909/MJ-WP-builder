@@ -1,0 +1,22 @@
+{
+  "domain": "",
+  "approvedForRelease": false,
+  "pages": [
+    {
+      "role": "home",
+      "path": "/",
+      "seoTitle": "",
+      "contentReviewed": false,
+      "seoTitleReviewed": false,
+      "contentMarkers": []
+    },
+    {
+      "role": "category",
+      "path": "/REPLACE-WITH-CORE-CATEGORY/",
+      "seoTitle": "",
+      "contentReviewed": false,
+      "seoTitleReviewed": false,
+      "contentMarkers": []
+    }
+  ]
+}

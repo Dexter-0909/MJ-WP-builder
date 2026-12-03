@@ -1,0 +1,171 @@
+{
+  "title": "Excavator Demo",
+  "description": "Illustrative machinery B2B catalogue; replace demonstration content before publication.",
+  "livePages": [
+    "/",
+    "/products/",
+    "/products/m10-narrow-access-excavator/",
+    "/products/m10-standard-canopy-excavator/",
+    "/products/m20-open-canopy-excavator/",
+    "/products/m20-enclosed-cab-excavator/",
+    "/products/m30-standard-tail-excavator/",
+    "/products/m30-compact-tail-excavator/",
+    "/products/m60-compact-excavator/",
+    "/product-category/excavators/",
+    "/product-category/1-ton-mini-excavators/",
+    "/product-category/2-ton-mini-excavators/",
+    "/product-category/3-ton-mini-excavators/",
+    "/product-category/6-ton-compact-excavators/",
+    "/news/",
+    "/about/",
+    "/contact/",
+    "/nominal-tonnage-buyer-note/",
+    "/one-ton-vs-two-ton-excavators/",
+    "/mini-excavator-transport-checklist/",
+    "/excavator-attachment-compatibility/",
+    "/industries/",
+    "/industries/landscaping-excavation/",
+    "/industries/utility-trenching/"
+  ],
+  "screenshotModes": {
+    "smoke": [
+      "/",
+      "/products/",
+      "/product-category/1-ton-mini-excavators/",
+      "/products/m10-narrow-access-excavator/",
+      "/contact/",
+      "/nominal-tonnage-buyer-note/",
+      "/one-ton-vs-two-ton-excavators/",
+      "/mini-excavator-transport-checklist/",
+      "/excavator-attachment-compatibility/",
+      "/industries/",
+      "/industries/landscaping-excavation/",
+      "/industries/utility-trenching/"
+    ],
+    "templates": [
+      "/",
+      "/products/",
+      "/product-category/excavators/",
+      "/product-category/1-ton-mini-excavators/",
+      "/product-category/2-ton-mini-excavators/",
+      "/products/m20-enclosed-cab-excavator/",
+      "/nominal-tonnage-buyer-note/",
+      "/about/",
+      "/contact/",
+      "/?s=excavator",
+      "/this-page-does-not-exist/",
+      "/one-ton-vs-two-ton-excavators/",
+      "/mini-excavator-transport-checklist/",
+      "/excavator-attachment-compatibility/",
+      "/industries/",
+      "/industries/landscaping-excavation/",
+      "/industries/utility-trenching/"
+    ],
+    "full": [
+      "/",
+      "/products/",
+      "/products/m10-narrow-access-excavator/",
+      "/products/m10-standard-canopy-excavator/",
+      "/products/m20-open-canopy-excavator/",
+      "/products/m20-enclosed-cab-excavator/",
+      "/products/m30-standard-tail-excavator/",
+      "/products/m30-compact-tail-excavator/",
+      "/products/m60-compact-excavator/",
+      "/product-category/excavators/",
+      "/product-category/1-ton-mini-excavators/",
+      "/product-category/2-ton-mini-excavators/",
+      "/product-category/3-ton-mini-excavators/",
+      "/product-category/6-ton-compact-excavators/",
+      "/news/",
+      "/about/",
+      "/contact/",
+      "/nominal-tonnage-buyer-note/",
+      "/one-ton-vs-two-ton-excavators/",
+      "/mini-excavator-transport-checklist/",
+      "/excavator-attachment-compatibility/",
+      "/industries/",
+      "/industries/landscaping-excavation/",
+      "/industries/utility-trenching/"
+    ]
+  },
+  "contentMarkers": [
+    "Excavator Demo"
+  ],
+  "contentCounts": [
+    {
+      "label": "Products",
+      "postType": "starter_product",
+      "expected": 7
+    },
+    {
+      "label": "Product categories",
+      "postType": "product_collection",
+      "expected": 5,
+      "kind": "term"
+    },
+    {
+      "label": "News",
+      "postType": "post",
+      "expected": 4
+    },
+    {
+      "label": "Industry solutions",
+      "postType": "starter_industry",
+      "expected": 2
+    }
+  ],
+  "media": {
+    "sources": [
+      {
+        "name": "showroom-products",
+        "path": "content/showroom-media/products"
+      },
+      {
+        "name": "showroom-home",
+        "path": "content/showroom-media/home"
+      },
+      {
+        "name": "showroom-about",
+        "path": "content/showroom-media/about"
+      },
+      {
+        "name": "showroom-categories",
+        "path": "content/showroom-media/categories"
+      },
+      {
+        "name": "showroom-industries",
+        "path": "content/showroom-media/industries"
+      }
+    ]
+  },
+  "seo": {
+    "organization": "Excavator Demo",
+    "postTypes": [
+      {
+        "name": "post",
+        "sitemap": true,
+        "metaBox": true,
+        "richSnippet": "article"
+      },
+      {
+        "name": "page",
+        "sitemap": true,
+        "metaBox": true
+      },
+      {
+        "name": "starter_product",
+        "sitemap": true,
+        "metaBox": true,
+        "richSnippet": "product"
+      }
+    ],
+    "taxonomies": [
+      {
+        "name": "product_collection",
+        "sitemap": true,
+        "metaBox": true
+      }
+    ],
+    "noindex": []
+  }
+}

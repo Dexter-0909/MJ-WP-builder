@@ -1,0 +1,12 @@
+.backups/
+.deploy-staging/
+.wordpress-builder/
+.DS_Store
+node_modules/
+*.log
+*.env
+!*.example.env
+/project.json
+.seed-state.json
+.content-state.json
+.deploy-state.json

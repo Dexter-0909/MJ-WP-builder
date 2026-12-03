@@ -1,0 +1,371 @@
+{
+  "site_identity": {
+    "title": "Precision Components Demo",
+    "tagline": "Illustrative drawing-led sourcing showroom"
+  },
+  "terms": [
+    {
+      "taxonomy": "product_collection",
+      "name": "Precision Components",
+      "slug": "precision-components",
+      "description": "Choose a process and RFQ path for drawing-controlled parts. This is an illustrative category; confirm any production capability with a real supplier.",
+      "hero_image_key": "demo-machined-shafts",
+      "acf": {
+        "category_template": "standard",
+        "category_overline": "Component sourcing / demonstration",
+        "category_intro": "Choose a process and RFQ path for drawing-controlled parts. Compare the drawing, tolerance stack and acceptance criteria before requesting a quote.",
+        "category_specifications": "Material | Specify grade on controlled drawing\nTolerance | Identify critical dimensions and datum scheme\nSurface finish | Confirm functional surfaces and coating\nInspection | Define report and sampling expectations",
+        "category_faq": "Can this part be quoted from a photo? | A controlled drawing and quantity are needed for a meaningful technical quotation.\nWhich tolerances matter? | Flag functional interfaces, datums and measurement requirements on the drawing.",
+        "category_long_description": "<p>Choose a process and RFQ path for drawing-controlled parts. This local demo does not state real factory capability.</p><h2>Prepare a useful RFQ</h2><p>Bring the latest drawing revision, intended material, tolerances, volumes and inspection expectations. Product-family pages should only be published when the supplier has real products and distinct selection information.</p><h2>What to check before ordering</h2><h3>Share the drawing</h3><p>Include revision, material and critical dimensions.</p><h3>Define acceptance</h3><p>Mark tolerances, inspection method and certificates required.</p><h3>Explain volume</h3><p>State prototype and production quantities separately.</p>",
+        "category_cta_title": "Discuss precision components",
+        "category_cta_text": "Send a controlled drawing, volume range and quality requirements for a supplier-specific review.",
+        "category_cta_button": "Send requirements"
+      }
+    },
+    {
+      "taxonomy": "product_collection",
+      "name": "Custom Turned Shafts",
+      "slug": "turned-shafts",
+      "parent": "precision-components",
+      "description": "Compare material, geometry and inspection requirements for turned parts. This is an illustrative category; confirm any production capability with a real supplier.",
+      "hero_image_key": "demo-machined-shafts",
+      "acf": {
+        "category_template": "standard",
+        "category_overline": "Component sourcing / demonstration",
+        "category_intro": "Compare material, geometry and inspection requirements for turned parts. Compare the drawing, tolerance stack and acceptance criteria before requesting a quote.",
+        "category_specifications": "Material | Specify grade on controlled drawing\nTolerance | Identify critical dimensions and datum scheme\nSurface finish | Confirm functional surfaces and coating\nInspection | Define report and sampling expectations",
+        "category_faq": "Can this part be quoted from a photo? | A controlled drawing and quantity are needed for a meaningful technical quotation.\nWhich tolerances matter? | Flag functional interfaces, datums and measurement requirements on the drawing.",
+        "category_long_description": "<p>Compare material, geometry and inspection requirements for turned parts. This local demo does not state real factory capability.</p><h2>Prepare a useful RFQ</h2><p>Bring the latest drawing revision, intended material, tolerances, volumes and inspection expectations. Product-family pages should only be published when the supplier has real products and distinct selection information.</p><h2>What to check before ordering</h2><h3>Share the drawing</h3><p>Include revision, material and critical dimensions.</p><h3>Define acceptance</h3><p>Mark tolerances, inspection method and certificates required.</p><h3>Explain volume</h3><p>State prototype and production quantities separately.</p>",
+        "category_cta_title": "Discuss custom turned shafts",
+        "category_cta_text": "Send a controlled drawing, volume range and quality requirements for a supplier-specific review.",
+        "category_cta_button": "Send requirements"
+      }
+    },
+    {
+      "taxonomy": "product_collection",
+      "name": "CNC-Milled Housings",
+      "slug": "milled-housings",
+      "parent": "precision-components",
+      "description": "Check machining access, mating faces and measurement plans. This is an illustrative category; confirm any production capability with a real supplier.",
+      "hero_image_key": "demo-machined-housings",
+      "acf": {
+        "category_template": "standard",
+        "category_overline": "Component sourcing / demonstration",
+        "category_intro": "Check machining access, mating faces and measurement plans. Compare the drawing, tolerance stack and acceptance criteria before requesting a quote.",
+        "category_specifications": "Material | Specify grade on controlled drawing\nTolerance | Identify critical dimensions and datum scheme\nSurface finish | Confirm functional surfaces and coating\nInspection | Define report and sampling expectations",
+        "category_faq": "Can this part be quoted from a photo? | A controlled drawing and quantity are needed for a meaningful technical quotation.\nWhich tolerances matter? | Flag functional interfaces, datums and measurement requirements on the drawing.",
+        "category_long_description": "<p>Check machining access, mating faces and measurement plans. This local demo does not state real factory capability.</p><h2>Prepare a useful RFQ</h2><p>Bring the latest drawing revision, intended material, tolerances, volumes and inspection expectations. Product-family pages should only be published when the supplier has real products and distinct selection information.</p><h2>What to check before ordering</h2><h3>Share the drawing</h3><p>Include revision, material and critical dimensions.</p><h3>Define acceptance</h3><p>Mark tolerances, inspection method and certificates required.</p><h3>Explain volume</h3><p>State prototype and production quantities separately.</p>",
+        "category_cta_title": "Discuss cnc-milled housings",
+        "category_cta_text": "Send a controlled drawing, volume range and quality requirements for a supplier-specific review.",
+        "category_cta_button": "Send requirements"
+      }
+    },
+    {
+      "taxonomy": "product_collection",
+      "name": "Drawing-Controlled Assembly Kits",
+      "slug": "assembly-kits",
+      "parent": "precision-components",
+      "description": "Review BOM, mating parts and inspection before assembly. This is an illustrative category; confirm any production capability with a real supplier.",
+      "hero_image_key": "demo-machined-housings",
+      "acf": {
+        "category_template": "standard",
+        "category_overline": "Component sourcing / demonstration",
+        "category_intro": "Review BOM, mating parts and inspection before assembly. Compare the drawing, tolerance stack and acceptance criteria before requesting a quote.",
+        "category_specifications": "Material | Specify grade on controlled drawing\nTolerance | Identify critical dimensions and datum scheme\nSurface finish | Confirm functional surfaces and coating\nInspection | Define report and sampling expectations",
+        "category_faq": "Can this part be quoted from a photo? | A controlled drawing and quantity are needed for a meaningful technical quotation.\nWhich tolerances matter? | Flag functional interfaces, datums and measurement requirements on the drawing.",
+        "category_long_description": "<p>Review BOM, mating parts and inspection before assembly. This local demo does not state real factory capability.</p><h2>Prepare a useful RFQ</h2><p>Bring the latest drawing revision, intended material, tolerances, volumes and inspection expectations. Product-family pages should only be published when the supplier has real products and distinct selection information.</p><h2>What to check before ordering</h2><h3>Share the drawing</h3><p>Include revision, material and critical dimensions.</p><h3>Define acceptance</h3><p>Mark tolerances, inspection method and certificates required.</p><h3>Explain volume</h3><p>State prototype and production quantities separately.</p>",
+        "category_cta_title": "Discuss drawing-controlled assembly kits",
+        "category_cta_text": "Send a controlled drawing, volume range and quality requirements for a supplier-specific review.",
+        "category_cta_button": "Send requirements"
+      }
+    }
+  ],
+  "products": [
+    {
+      "title": "Demo S01 — Custom Turned Shaft",
+      "slug": "demo-s01-custom-shaft",
+      "excerpt": "Illustrative turned-shaft enquiry showing how to collect drawing, material and inspection requirements.",
+      "content": "<p>Illustrative turned-shaft enquiry showing how to collect drawing, material and inspection requirements.</p><h2>What to verify</h2><p>Confirm concentricity and surface finish at functional interfaces.</p><p>This is an illustrative demo part, not a real catalogue item. Replace images and specifications with verified supplier data before customer publication.</p>",
+      "terms": [
+        "turned-shafts"
+      ],
+      "image_key": "demo-machined-shafts",
+      "image_alt": "AI illustration of generic machined metal components",
+      "gallery_keys": [
+        "demo-machined-shafts",
+        "demo-machined-housings"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "RFQ basis",
+            "value": "Controlled drawing"
+          },
+          {
+            "label": "Material",
+            "value": "Customer specified"
+          },
+          {
+            "label": "Data status",
+            "value": "Demo; verify with supplier"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Drawing revision",
+            "value": "Confirm latest controlled version"
+          },
+          {
+            "label": "Tolerance",
+            "value": "Mark critical dimensions and datums"
+          },
+          {
+            "label": "Finish",
+            "value": "Define functional surfaces and coating"
+          },
+          {
+            "label": "Inspection",
+            "value": "Agree report and sampling scope"
+          }
+        ],
+        "product_faq": [
+          {
+            "label": "Are these final dimensions?",
+            "value": "No. This demo contains no approved manufacturing drawing."
+          },
+          {
+            "label": "What should accompany the RFQ?",
+            "value": "Drawing revision, material, quantity, target market and inspection requirements."
+          }
+        ],
+        "product_cta_label": "Request a drawing review",
+        "product_details_title": "Engineering and buyer checks"
+      }
+    },
+    {
+      "title": "Demo H02 — Machined Housing",
+      "slug": "demo-h02-machined-housing",
+      "excerpt": "Illustrative housing enquiry focused on mating faces, bore location and finishing.",
+      "content": "<p>Illustrative housing enquiry focused on mating faces, bore location and finishing.</p><h2>What to verify</h2><p>Identify datums, bore position and surfaces that need inspection.</p><p>This is an illustrative demo part, not a real catalogue item. Replace images and specifications with verified supplier data before customer publication.</p>",
+      "terms": [
+        "milled-housings"
+      ],
+      "image_key": "demo-machined-housings",
+      "image_alt": "AI illustration of generic machined metal components",
+      "gallery_keys": [
+        "demo-machined-housings",
+        "demo-machined-shafts"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "RFQ basis",
+            "value": "Controlled drawing"
+          },
+          {
+            "label": "Material",
+            "value": "Customer specified"
+          },
+          {
+            "label": "Data status",
+            "value": "Demo; verify with supplier"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Drawing revision",
+            "value": "Confirm latest controlled version"
+          },
+          {
+            "label": "Tolerance",
+            "value": "Mark critical dimensions and datums"
+          },
+          {
+            "label": "Finish",
+            "value": "Define functional surfaces and coating"
+          },
+          {
+            "label": "Inspection",
+            "value": "Agree report and sampling scope"
+          }
+        ],
+        "product_faq": [
+          {
+            "label": "Are these final dimensions?",
+            "value": "No. This demo contains no approved manufacturing drawing."
+          },
+          {
+            "label": "What should accompany the RFQ?",
+            "value": "Drawing revision, material, quantity, target market and inspection requirements."
+          }
+        ],
+        "product_cta_label": "Request a drawing review",
+        "product_details_title": "Engineering and buyer checks"
+      }
+    },
+    {
+      "title": "Demo A03 — Assembly Kit",
+      "slug": "demo-a03-assembly-kit",
+      "excerpt": "Illustrative multi-part kit enquiry focused on BOM control and fit-up.",
+      "content": "<p>Illustrative multi-part kit enquiry focused on BOM control and fit-up.</p><h2>What to verify</h2><p>Provide the BOM, fit-up sequence and acceptance criteria.</p><p>This is an illustrative demo part, not a real catalogue item. Replace images and specifications with verified supplier data before customer publication.</p>",
+      "terms": [
+        "assembly-kits"
+      ],
+      "image_key": "demo-machined-housings",
+      "image_alt": "AI illustration of generic machined metal components",
+      "gallery_keys": [
+        "demo-machined-housings",
+        "demo-machined-shafts"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "RFQ basis",
+            "value": "Controlled drawing"
+          },
+          {
+            "label": "Material",
+            "value": "Customer specified"
+          },
+          {
+            "label": "Data status",
+            "value": "Demo; verify with supplier"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Drawing revision",
+            "value": "Confirm latest controlled version"
+          },
+          {
+            "label": "Tolerance",
+            "value": "Mark critical dimensions and datums"
+          },
+          {
+            "label": "Finish",
+            "value": "Define functional surfaces and coating"
+          },
+          {
+            "label": "Inspection",
+            "value": "Agree report and sampling scope"
+          }
+        ],
+        "product_faq": [
+          {
+            "label": "Are these final dimensions?",
+            "value": "No. This demo contains no approved manufacturing drawing."
+          },
+          {
+            "label": "What should accompany the RFQ?",
+            "value": "Drawing revision, material, quantity, target market and inspection requirements."
+          }
+        ],
+        "product_cta_label": "Request a drawing review",
+        "product_details_title": "Engineering and buyer checks"
+      }
+    }
+  ],
+  "industries": [],
+  "guides": [],
+  "news": [
+    {
+      "title": "How to Prepare a Machined-Part RFQ",
+      "slug": "machined-part-rfq-checklist",
+      "excerpt": "A buyer checklist for drawings, material, volume and inspection.",
+      "content": "<p>Start with the current controlled drawing and mark functional features, required material, prototype quantity and production volume.</p><h2>Before sending</h2><p>Include tolerances, finish, delivery destination and the evidence you need from the supplier.</p>",
+      "categories": [
+        "Buying guides"
+      ],
+      "image_key": "demo-machined-shafts",
+      "image_alt": "Illustrative product photograph for this article"
+    },
+    {
+      "title": "Critical Dimensions in Supplier Quotes",
+      "slug": "critical-dimensions-supplier-quotes",
+      "excerpt": "How to identify interfaces that need explicit measurement.",
+      "content": "<p>Highlight mating faces, bores, datums and surfaces where the function depends on a controlled dimension.</p><h2>Ask for a measurement plan</h2><p>Agree inspection method and sampling before comparing prices.</p>",
+      "categories": [
+        "Buying guides"
+      ],
+      "image_key": "demo-machined-housings",
+      "image_alt": "Illustrative product photograph for this article"
+    }
+  ],
+  "pages": {
+    "home": {
+      "title": "Precision parts.\nMade for your application.",
+      "slug": "home",
+      "excerpt": "A demonstration of a product and manufacturing journey for custom components.",
+      "content": "<p>This local showroom illustrates a drawing-led component sourcing journey. Replace all demo content before customer publication.</p>",
+      "image_key": "demo-machined-shafts",
+      "image_alt": "AI illustration of generic CNC-machined components",
+      "acf": {
+        "home_template": "corporate",
+        "home_overline": "Products & manufacturing",
+        "home_description": "Explore component families, compare specifications and prepare a drawing-based inquiry.",
+        "applications_title": "Explore the product range",
+        "featured_products_title": "Example component enquiries",
+        "industries_title": "Engineering applications",
+        "guides_title": "Buyer preparation guides",
+        "home_cta_title": "Let’s discuss your requirements",
+        "home_cta_text": "Share your product requirements, quantity and destination. Start a conversation with our team.",
+        "home_cta_button": "Send an inquiry",
+        "show_featured_products": false,
+        "show_industries": false,
+        "show_guides": false,
+        "home_company_title": "A closer look at the company",
+        "home_company_body": "<p>Introduce your company, the products you manufacture and the buyers you work with.</p><p>Use this space for a concise account of your production capabilities, quality control and export support. Replace this demonstration copy with verified company information.</p>",
+        "home_company_link": {
+          "url": "/about/",
+          "title": "About our company",
+          "target": ""
+        }
+      },
+      "company_image_key": "demo-machined-housings"
+    },
+    "about": {
+      "title": "About our company",
+      "slug": "about",
+      "content": "<p>This local demo shows how a manufacturing business can explain process scope, quality controls and RFQ handling. It is not evidence of a particular supplier’s factory, machines or certifications.</p><h2>What a real profile needs</h2><p>Add verified factory photographs, process capabilities, inspection records and contact details before publishing a customer site.</p>",
+      "image_key": "demo-machined-housings",
+      "image_alt": "Illustrative showroom photograph"
+    },
+    "contact": {
+      "title": "Contact & Request for Quotation",
+      "slug": "contact",
+      "content": "",
+      "acf": {
+        "contact_intro": "Send a controlled drawing and requirements so the supplier can assess the part and quote accurately.",
+        "contact_checklist": "Current drawing and revision\nMaterial and finish\nPrototype and production quantities\nCritical dimensions and inspection reports",
+        "form_title": "Request a drawing review",
+        "form_note": "This local form demonstrates the RFQ flow; no real supplier is represented."
+      }
+    },
+    "news": {
+      "title": "Blog",
+      "slug": "news",
+      "excerpt": "Demonstration articles for component buyers.",
+      "content": ""
+    }
+  },
+  "global_options": {
+    "factory_intro": "Demo only: describe actual machining, finishing, assembly and inspection capabilities here after source review.",
+    "factory_capabilities": "Drawing review | Verify revision, functional interfaces and manufacturability.\nMachining scope | Describe verified equipment and material ranges.\nInspection planning | State real methods and available documentation.",
+    "factory_process": "RFQ review | Confirm drawing and commercial scope.\nTechnical clarification | Resolve material, tolerance and finish questions.\nProposal | Quote the verified scope.",
+    "factory_quality_tests": "Demonstration only: replace with real inspection methods and records.",
+    "factory_certifications": "",
+    "response_promise": "",
+    "about_cta_title": "Discuss your component brief",
+    "about_cta_text": "Share a drawing, volume range and acceptance criteria.",
+    "about_cta_button": "Send an RFQ",
+    "product_archive_description": "Browse illustrative product families. A real supplier site must replace demo parts with verified offerings.",
+    "industry_archive_description": "See an illustrative engineering application.",
+    "guide_archive_description": "Prepare drawings and acceptance criteria before comparing suppliers.",
+    "news_archive_description": "Component sourcing ideas.",
+    "not_found_description": "Return to the catalogue or send a drawing-based enquiry."
+  },
+  "page_templates": {
+    "about": "page-templates/about.php",
+    "contact": "page-templates/contact.php"
+  }
+}

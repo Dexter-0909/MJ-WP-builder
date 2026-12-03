@@ -1,0 +1,53 @@
+#!/usr/bin/env node
+/** Validate actual native WordPress receipts and the original Contact route. */
+import assert from 'node:assert/strict';
+import {readFileSync, writeFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+const directory = process.env.CONTACT_LAYOUT_RECEIPTS;
+assert.ok(directory, 'Supply the directory containing native and visual QA receipts');
+const native = JSON.parse(readFileSync(resolve(directory, 'native-checks.json'), 'utf8'));
+assert.equal(native.success, true);
+assert.equal(native.data.pass, true);
+assert.ok(native.data.checks.length >= 14);
+for (const check of native.data.checks) assert.equal(check.pass, true, check.name);
+const states = JSON.parse(readFileSync(resolve(directory, 'visual-checks.json'), 'utf8'));
+const desktop = states.find(state => state.state === 'desktop-long');
+assert.equal(desktop.formWidth, 360);
+assert.equal(desktop.position, 'sticky');
+assert.ok(Math.abs(desktop.gap - 16) < 1);
+const short = states.find(state => state.state === 'short');
+assert.equal(short.tall, true);
+assert.equal(short.position, 'static');
+assert.equal(short.overflowY, 'visible');
+for (const name of ['mobile', 'narrow']) {
+    const state = states.find(item => item.state === name);
+    assert.equal(state.overflow, false, name);
+    assert.equal(state.position, 'static', name);
+}
+const mobile = states.find(state => state.state === 'mobile');
+assert.equal(mobile.formRow, '1');
+assert.equal(mobile.readingRow, '2');
+const empty = JSON.parse(readFileSync(resolve(directory, 'empty-native-save.json'), 'utf8'));
+assert.equal(empty.reading, 0);
+assert.equal(empty.faq, 0);
+assert.equal(empty.forms, 1);
+assert.equal(empty.formOnly, true);
+const cleanup = JSON.parse(readFileSync(resolve(directory, 'cleanup.json'), 'utf8'));
+assert.equal(cleanup.success, true);
+assert.equal(cleanup.data.trashed, native.data.id);
+const site = process.env.CONTACT_LAYOUT_SITE;
+assert.ok(site && ['127.0.0.1', 'localhost'].includes(new URL(site).hostname), 'Owned local site required');
+const url = new URL('contact/', site).href;
+const response = await fetch(url);
+assert.equal(response.status, 200);
+const html = await response.text();
+assert.equal((html.match(/<form[^>]+class="[^"]*fluent_form_3/g) || []).length, 1);
+assert.equal((html.match(/class="contact-copy prose"/g) || []).length, 1);
+assert.equal((html.match(/class="contact-faq"/g) || []).length, 1);
+assert.ok(html.includes('What should I include in my inquiry?'));
+assert.ok(!html.includes('critical error'));
+const cssUrl = html.match(/href=['"]([^'"]*\/assets\/css\/contact\.css[^'"]*)['"]/);
+assert.ok(cssUrl, 'Contact stylesheet must load on the original route');
+assert.equal((await fetch(cssUrl[1].replaceAll('&amp;', '&'))).status, 200);
+writeFileSync(resolve(directory, 'output.json'), JSON.stringify({native: native.data.checks, states, empty, cleanup, route: {url, pass: true}}, null, 2));
+console.log(`PASS ${native.data.checks.length} real PHP checks, ${states.length} visual states and original Contact route/assets`);

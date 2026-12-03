@@ -1,0 +1,9 @@
+/* Keep Core's table, column preferences and responsive details control. */
+@media screen and (min-width: 783px) {
+  .taxonomy-product_collection .wp-list-table .column-name { width: 28%; }
+  .taxonomy-product_collection .wp-list-table .column-description { width: 12%; }
+  .taxonomy-product_collection .wp-list-table .column-slug { width: 14%; }
+  .taxonomy-product_collection .wp-list-table .column-posts { width: 8%; }
+  .taxonomy-product_collection .wp-list-table .column-starter_path { width: 19%; }
+  .taxonomy-product_collection .wp-list-table .column-starter_content { width: 19%; }
+}

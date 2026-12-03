@@ -1,0 +1,709 @@
+{
+  "version": 2,
+  "router": "MJ-WP-builder",
+  "skills": [
+    {
+      "name": "MJ-WP-builder",
+      "role": "router",
+      "references": [
+        "references/command-map.md",
+        "references/project-contract.md",
+        "references/mode-safety.md",
+        "references/starter-vs-existing.md",
+        "references/starter-v2-workflow.md",
+        "references/handoff-rules.md",
+        "references/workflow-routing.md"
+      ]
+    },
+    {
+      "name": "MJ-WP-builder-setup",
+      "owns": [
+        "environment",
+        "shared Harness installation and package updates",
+        "hostinger",
+        "ssh",
+        "project creation",
+        "external adoption on explicit request",
+        "builder-core plugin on explicit request",
+        "business mailbox onboarding",
+        "complete SMTP and inquiry recipient route setup",
+        "existing Hostinger site identification and custom-domain binding/DNS configuration"
+      ],
+      "next": [
+        "MJ-WP-builder-content",
+        "MJ-WP-builder-design",
+        "MJ-WP-builder-delivery"
+      ]
+    },
+    {
+      "name": "MJ-WP-builder-content",
+      "references": [
+        "references/model-extension.md",
+        "references/acf.md",
+        "references/forms.md",
+        "references/content-maintenance.md"
+      ],
+      "owns": [
+        "pages",
+        "posts",
+        "navigation",
+        "existing ACF values",
+        "standalone CPT/taxonomy/field definitions",
+        "forms",
+        "inquiry attribution contract and notification contents",
+        "cms-audit"
+      ],
+      "next": [
+        "MJ-WP-builder-delivery",
+        "MJ-WP-builder-design"
+      ]
+    },
+    {
+      "name": "MJ-WP-builder-design",
+      "owns": [
+        "design-system",
+        "reference-site and selected mockup implementation",
+        "theme",
+        "page-template with ACF editing UX",
+        "component",
+        "accessibility",
+        "combined template/model/content maintenance"
+      ],
+      "references": [
+        "references/page-template-acf.md",
+        "modules/wordpress-product-detail/SKILL.md",
+        "modules/wordpress-product-category/SKILL.md",
+        "modules/wordpress-industry-solution/SKILL.md",
+        "modules/wordpress-article/SKILL.md"
+      ],
+      "next": [
+        "MJ-WP-builder-content",
+        "MJ-WP-builder-delivery"
+      ]
+    },
+    {
+      "name": "MJ-WP-builder-delivery",
+      "owns": [
+        "local-checks",
+        "deployment",
+        "inquiry email delivery acceptance",
+        "form preparation and exact operation readback; Codex owns page actions",
+        "release-verification",
+        "post-deployment browser and official PageSpeed acceptance",
+        "seo-acceptance",
+        "backup",
+        "rollback",
+        "scoped code updates and file recovery",
+        "custom-domain HTTPS, affected-site and data-preservation acceptance"
+      ],
+      "next": [
+        "MJ-WP-builder-setup",
+        "MJ-WP-builder"
+      ],
+      "references": [
+        "references/indexing-release.md",
+        "references/release-verification.md"
+      ]
+    }
+  ],
+  "safety": {
+    "externalBlockedCommands": [
+      "provision",
+      "deploy",
+      "update",
+      "media",
+      "content",
+      "setup",
+      "configure-seo",
+      "rollback",
+      "plan",
+      "acf",
+      "editor-audit"
+    ],
+    "productionWriteRequiresBackupOrRollbackPlan": true,
+    "starterOptional": true,
+    "builderCoreIsolatedFromExistingEditorPages": true
+  },
+  "scenarios": [
+    {
+      "id": "shared-harness-update",
+      "request": "使用新收到的完整 ZIP 更新电脑上已安装的 WordPress Harness",
+      "owner": "MJ-WP-builder-setup",
+      "references": [
+        "MJ-WP-builder-setup/references/environment.md"
+      ],
+      "commands": [],
+      "acceptance": [
+        "按实际产品版本、分发修订和来源识别旧/新安装；相同包复用，保护明确固定版本和来源冲突",
+        "先准备、保留旧版，再在稳定路径更新并通过原有 doctor/setup 回读五个完整 Skill；失败恢复原安装",
+        "当前项目入口可继续解析，客户源码/数据库/资料不变；不误用网站 update、init 或 deploy"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "connect-existing-hostinger-domain",
+      "request": "提供临时网址或只描述品牌/网站类型，让Codex找到并确认已有Hostinger原站，用Computer Use绑定到在任意平台注册的指定完整域名",
+      "owner": "MJ-WP-builder-setup",
+      "references": [
+        "MJ-WP-builder-setup/references/hostinger-account.md",
+        "MJ-WP-builder-delivery/references/release-verification.md"
+      ],
+      "commands": [],
+      "acceptance": [
+        "准确网址或同目标既有确认直接复用；只知类型时列品牌/站名及实际网址候选，等用户选定，再接续原站；不以unique关联状态猜用户意图，不重新初始化、开站或部署",
+        "补齐缺失的完整域名，查明实际DNS平台并逐条保存重开；先核对正确账号/权限，确需注册才引导；本人操作前说明平台、原因、当前一步及接续动作，复用有效会话",
+        "Delivery核对原站身份、HTTPS、跳转、受影响页面/CMS与业务保护，区分接入成功和个别客户端旧解析；不自动扩展性能、索引或发信"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "new-starter",
+      "request": "创建独立的新客户 Starter 项目",
+      "owner": "MJ-WP-builder-setup",
+      "references": [
+        "MJ-WP-builder-setup/references/starter-project.md",
+        "MJ-WP-builder-setup/references/project-agents.md"
+      ],
+      "commands": [
+        "init",
+        "plan inspect"
+      ],
+      "acceptance": [
+        "项目独立、无示例事实、插件合同就绪",
+        "默认归因模块/脚本/合同/项目说明完整，经 Router 交 Content 核对全表单清单、Setup 邮件与 Delivery 八字段/后台/收件验收"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "adopt-existing",
+      "request": "仅当用户明确提出此专项需求：接管已有线上站并识别页面归属",
+      "owner": "MJ-WP-builder-setup",
+      "references": [
+        "MJ-WP-builder-setup/references/external-adoption.md"
+      ],
+      "commands": [
+        "adopt",
+        "project inspect"
+      ],
+      "acceptance": [
+        "external 模式、不覆盖历史主题或编辑器"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "multilingual-setup",
+      "request": "多语言选型、语言与账户/依赖配置：默认预装GTranslate免费七语切换器；需要独立索引URL时推荐Startup，可选WPML+ACFML及优先淘宝渠道购买",
+      "owner": "MJ-WP-builder-setup",
+      "references": [
+        "MJ-WP-builder-setup/references/multilingual.md",
+        "MJ-WP-builder-setup/references/plugins.md"
+      ],
+      "commands": [
+        "project inspect"
+      ],
+      "acceptance": [
+        "新站默认预装官方GTranslate免费七语言切换器，保留客户已保存设置；付费/可索引多语言按所选单一方案核对语言URL、组件与账号服务，不把安装包推定为官方授权；WPML优先淘宝购买",
+        "GTranslate Startup付费索引URL与slug词翻译区别、云端修订及WPML本地内容/ACF编辑边界明确",
+        "经Router分派模板/字段、内容/表单与Delivery语言路由/SEO/业务验收；方案文档不当作自动安装或实站已通过"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "tidio-setup",
+      "request": "默认预装 Tidio，主动引导客户注册或登录并连接自己的即时聊天项目，接续配置与验收",
+      "owner": "MJ-WP-builder-setup",
+      "references": [
+        "MJ-WP-builder-setup/references/plugins.md",
+        "MJ-WP-builder-delivery/references/release-verification.md"
+      ],
+      "commands": [],
+      "acceptance": [
+        "复用固定版本插件安装合同；注册/验证/授权由本人确认后 Codex 接续配置，保留原账号与设置",
+        "经 Router 交 Delivery 检查全站及手机显示、正确 Project 和网站/Inbox 双向消息；账号待连接不阻断临时域名体验",
+        "不另造安装器、账户 SDK 或逐页脚本，不替换询盘/Hostinger 邮件，不购买服务；预装不等于业务已通过"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "template-plus-fields",
+      "request": "按参考网站或选定的目标页面设计图制作页面，扩展模块并同步其完整ACF编辑区",
+      "owner": "MJ-WP-builder-design",
+      "references": [
+        "MJ-WP-builder-design/references/page-template-acf.md",
+        "MJ-WP-builder-content/references/model-extension.md"
+      ],
+      "commands": [
+        "template assign",
+        "update"
+      ],
+      "acceptance": [
+        "原始 URL、模板、字段后台保存/清空与响应式验收",
+        "每套模板绑定完整内容编辑区；原生整组切换、保存重开与返回后数据保留；独立模板不继承无关字段",
+        "按客户设计记录模块复用/新增/重组及字段迁移；新增模块贯通字段定义、完整编辑区、renderer和项目验收，示例布局/字段清单不限制客户设计"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "standalone-model",
+      "request": "新增独立 CPT、taxonomy 或字段定义",
+      "owner": "MJ-WP-builder-content",
+      "references": [
+        "MJ-WP-builder-content/references/model-extension.md"
+      ],
+      "commands": [
+        "update",
+        "configure-seo"
+      ],
+      "acceptance": [
+        "注册类型、REST、后台、相关单页/归档"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "existing-acf-values",
+      "request": "仅修改已有 ACF Gallery/Repeater/正文值",
+      "owner": "MJ-WP-builder-content",
+      "references": [
+        "MJ-WP-builder-content/references/acf.md"
+      ],
+      "commands": [
+        "audit-fields"
+      ],
+      "acceptance": [
+        "保存回读、排序、主动清空、前台原始 URL"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "code-update",
+      "request": "发布已有受管站的代码修正",
+      "owner": "MJ-WP-builder-delivery",
+      "references": [
+        "MJ-WP-builder-delivery/references/deployment.md",
+        "MJ-WP-builder-delivery/references/backup-rollback.md"
+      ],
+      "commands": [
+        "update",
+        "verify"
+      ],
+      "acceptance": [
+        "选定代码、目标指纹、资源与路由、恢复证据"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "inquiry-attribution",
+      "request": "新询盘站默认构建或研究/配置全站首次/最近来源、landing URL、referrer、隐藏字段及通知正文",
+      "owner": "MJ-WP-builder-content",
+      "references": [
+        "MJ-WP-builder-content/references/forms.md",
+        "MJ-WP-builder-setup/references/email-setup.md",
+        "MJ-WP-builder-delivery/references/release-verification.md"
+      ],
+      "commands": [
+        "check",
+        "verify-form prepare",
+        "verify-form readback"
+      ],
+      "acceptance": [
+        "区分已实现与方案、保留原始参数和 first/last/submission 语义、逐表单精确入库与真实收件"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "inquiry-attachments",
+      "request": "询盘文件上传、大小类型限制、私有存储和邮件附件",
+      "owner": "MJ-WP-builder-content",
+      "references": [
+        "MJ-WP-builder-content/references/forms.md",
+        "MJ-WP-builder-setup/references/email-setup.md",
+        "MJ-WP-builder-delivery/references/release-verification.md"
+      ],
+      "commands": [
+        "check",
+        "verify-form prepare",
+        "verify-form readback"
+      ],
+      "acceptance": [
+        "原生表单保存回显、限额/MIME/会话/下载权限、私有持久化、精确入库、匹配通知附件字节与外部收件边界"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "missing-mail-route",
+      "request": "验收询盘时发现发件或收件配置缺失",
+      "owner": "MJ-WP-builder-delivery",
+      "references": [
+        "MJ-WP-builder-setup/references/email-setup.md",
+        "MJ-WP-builder-delivery/references/release-verification.md"
+      ],
+      "commands": [
+        "email-setup",
+        "verify-form prepare",
+        "verify-form readback"
+      ],
+      "acceptance": [
+        "经 Router 交 Setup 补路线、返回 Delivery 精确入库与真实收件"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "block-template",
+      "request": "仅当用户明确提出此专项需求：修改当前 Block/FSE 路由选中的模板片段",
+      "owner": "MJ-WP-builder-design",
+      "references": [
+        "MJ-WP-builder-design/references/theme-code.md"
+      ],
+      "commands": [
+        "project inspect",
+        "block-template plan",
+        "block-template apply"
+      ],
+      "acceptance": [
+        "明确 route owner、唯一 patch 与恢复/原始路由"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "legacy-editor",
+      "request": "仅当用户明确提出此专项需求：修改历史 Elementor/Divi 可见布局",
+      "owner": "MJ-WP-builder-content",
+      "references": [
+        "MJ-WP-builder-content/references/pages-posts.md",
+        "MJ-WP-builder-setup/references/builder-core.md"
+      ],
+      "commands": [
+        "project inspect"
+      ],
+      "acceptance": [
+        "交原编辑器或经授权新增 Builder 页面替代；不写第三方私有布局数据"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "product-detail-page",
+      "request": "构建或重新设计产品详情页及其图集/规格/询盘编辑合同",
+      "owner": "MJ-WP-builder-design",
+      "references": [
+        "MJ-WP-builder-design/modules/wordpress-product-detail/SKILL.md",
+        "MJ-WP-builder-design/references/page-template-acf.md",
+        "MJ-WP-builder-design/references/component-contracts.md"
+      ],
+      "commands": [
+        "project inspect",
+        "check"
+      ],
+      "acceptance": [
+        "客户自己的布局/字段映射与真实后台保存重开",
+        "空→一条→部分空→清空，实际模块与导航一致",
+        "原始URL的桌面/手机/业务链证据；实施与用户视觉认可分别记录"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "product-category-page",
+      "request": "构建或重新设计产品类目内容页、完整模板编辑区、分类关联与列表/分页/选型指南",
+      "owner": "MJ-WP-builder-design",
+      "references": [
+        "MJ-WP-builder-design/modules/wordpress-product-category/SKILL.md",
+        "MJ-WP-builder-design/references/page-template-acf.md",
+        "MJ-WP-builder-design/references/component-contracts.md"
+      ],
+      "commands": [
+        "project inspect",
+        "check"
+      ],
+      "acceptance": [
+        "客户自己的布局/字段映射与真实后台保存重开",
+        "空→一条→部分空→清空，实际模块与导航一致",
+        "原始URL的桌面/手机/业务链证据；实施与用户视觉认可分别记录"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "industry-solution-page",
+      "request": "构建或重新设计行业解决方案页及场景/方案/证据/关联产品",
+      "owner": "MJ-WP-builder-design",
+      "references": [
+        "MJ-WP-builder-design/modules/wordpress-industry-solution/SKILL.md",
+        "MJ-WP-builder-design/references/page-template-acf.md",
+        "MJ-WP-builder-design/references/component-contracts.md"
+      ],
+      "commands": [
+        "project inspect",
+        "check"
+      ],
+      "acceptance": [
+        "客户自己的布局/字段映射与真实后台保存重开",
+        "空→一条→部分空→清空，实际模块与导航一致",
+        "原始URL的桌面/手机/业务链证据；实施与用户视觉认可分别记录"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "article-page",
+      "request": "构建或重新设计single post文章阅读模板及原生正文",
+      "owner": "MJ-WP-builder-design",
+      "references": [
+        "MJ-WP-builder-design/modules/wordpress-article/SKILL.md",
+        "MJ-WP-builder-design/references/page-template-acf.md",
+        "MJ-WP-builder-design/references/component-contracts.md"
+      ],
+      "commands": [
+        "project inspect",
+        "check"
+      ],
+      "acceptance": [
+        "客户自己的布局/字段映射与真实后台保存重开",
+        "空→一条→部分空→清空，实际模块与导航一致",
+        "原始URL的桌面/手机/业务链证据；实施与用户视觉认可分别记录"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "local-preview",
+      "request": "只在本地预览新站或已上线站的改版",
+      "owner": "MJ-WP-builder-design",
+      "references": [
+        "MJ-WP-builder/references/workflow-routing.md",
+        "MJ-WP-builder-setup/references/starter-project.md"
+      ],
+      "commands": [
+        "check"
+      ],
+      "avoidCommands": [
+        "provision",
+        "deploy",
+        "update"
+      ],
+      "acceptance": [
+        "实际本地 WordPress 与源码/内容一致，CMS 回显；本地完成不推定已发布"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "first-publish",
+      "request": "已完成本地网站，现在首次部署到指定目标",
+      "owner": "MJ-WP-builder-delivery",
+      "references": [
+        "MJ-WP-builder/references/workflow-routing.md",
+        "MJ-WP-builder-delivery/references/deployment.md",
+        "MJ-WP-builder-delivery/references/release-verification.md"
+      ],
+      "commands": [
+        "provision",
+        "deploy",
+        "verify"
+      ],
+      "avoidCommands": [],
+      "acceptance": [
+        "目标和首次发布授权明确；本地验收后发布，记录实际公网/CMS/业务结果",
+        "部署后主动用Computer Use完成真实页面及官方PSI手机/桌面代表模板检查，诊断修复后按影响复测；预期审核索引限制不列故障"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "live-content-records",
+      "request": "不改样式，新增或修改产品、类目页、行业页面及文章",
+      "owner": "MJ-WP-builder-content",
+      "references": [
+        "MJ-WP-builder/references/workflow-routing.md",
+        "MJ-WP-builder-content/references/content-maintenance.md",
+        "MJ-WP-builder-content/references/acf.md"
+      ],
+      "commands": [
+        "post push",
+        "template assign",
+        "verify"
+      ],
+      "avoidCommands": [
+        "provision",
+        "deploy",
+        "update",
+        "content"
+      ],
+      "acceptance": [
+        "复用已安装类型/模板；目的站字段、媒体、作者、分类关联和原始 URL/草稿预览正确"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "live-content-batch",
+      "request": "从用户资料批量上传很多产品内容，保留现有设计",
+      "owner": "MJ-WP-builder-content",
+      "references": [
+        "MJ-WP-builder/references/workflow-routing.md",
+        "MJ-WP-builder-content/references/content-maintenance.md",
+        "MJ-WP-builder-content/references/content-model.md"
+      ],
+      "commands": [
+        "project inspect"
+      ],
+      "avoidCommands": [
+        "provision",
+        "deploy",
+        "update",
+        "content"
+      ],
+      "acceptance": [
+        "代表记录先完成；有界批次，稳定键/目的 ID/回执可续跑；不宣称已覆盖嵌套值或批量覆盖"
+      ],
+      "returnTo": "MJ-WP-builder",
+      "restCommands": [
+        "content-type",
+        "read-content",
+        "content-plan",
+        "content-apply",
+        "import-plan",
+        "import-apply"
+      ]
+    },
+    {
+      "id": "live-navigation",
+      "request": "只新增产品菜单子项或调整 Header 链接，不改交互",
+      "owner": "MJ-WP-builder-content",
+      "references": [
+        "MJ-WP-builder/references/workflow-routing.md",
+        "MJ-WP-builder-content/references/content-maintenance.md",
+        "MJ-WP-builder-content/references/navigation.md"
+      ],
+      "commands": [
+        "project inspect",
+        "nav add|remove",
+        "nav block plan",
+        "nav block apply"
+      ],
+      "avoidCommands": [
+        "provision",
+        "deploy",
+        "update",
+        "content"
+      ],
+      "acceptance": [
+        "确认 Classic/Block 菜单 owner 与支持边界；局部修改、父子/顺序/链接回显、保留兄弟项"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "live-redesign",
+      "request": "已上线首页/产品/类目改版，先本地测试后更新",
+      "owner": "MJ-WP-builder-design",
+      "references": [
+        "MJ-WP-builder/references/workflow-routing.md",
+        "MJ-WP-builder-design/references/page-template-acf.md",
+        "MJ-WP-builder-delivery/references/deployment.md"
+      ],
+      "commands": [
+        "project inspect",
+        "update",
+        "verify"
+      ],
+      "avoidCommands": [
+        "provision",
+        "deploy",
+        "content"
+      ],
+      "acceptance": [
+        "核对已有源/线上差异；本地实现 → scoped update → 必要定向内容修改；保留询盘和设置"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "live-model-extension",
+      "request": "已上线站增加任意新内容类型及模板/完整字段/代表内容",
+      "owner": "MJ-WP-builder-design",
+      "references": [
+        "MJ-WP-builder/references/workflow-routing.md",
+        "MJ-WP-builder-content/references/model-extension.md"
+      ],
+      "commands": [
+        "project inspect",
+        "update",
+        "configure-seo",
+        "template assign",
+        "verify"
+      ],
+      "avoidCommands": [
+        "provision",
+        "deploy",
+        "content"
+      ],
+      "acceptance": [
+        "通用用户故事不增加 Starter 默认类型；代码验收已有路由，记录发布后再验收新详情路由"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "resume-operation",
+      "request": "操作超时或中断后继续完成，不能确定是否写入",
+      "owner": "MJ-WP-builder-delivery",
+      "references": [
+        "MJ-WP-builder/references/workflow-routing.md",
+        "MJ-WP-builder-delivery/references/incident-recovery.md"
+      ],
+      "commands": [
+        "status",
+        "project inspect",
+        "update recover"
+      ],
+      "avoidCommands": [],
+      "acceptance": [
+        "先核对实际目标和回执；未知写入不重放；回到负责 owner 及原验收步骤"
+      ],
+      "returnTo": "MJ-WP-builder"
+    },
+    {
+      "id": "formal-indexing-release",
+      "request": "正式完整发布，避免忘记开放搜索收录",
+      "owner": "MJ-WP-builder-delivery",
+      "references": [
+        "MJ-WP-builder-delivery/references/indexing-release.md",
+        "MJ-WP-builder-delivery/references/release-verification.md"
+      ],
+      "commands": [
+        "configure-seo --release",
+        "status"
+      ],
+      "acceptance": [
+        "实际审核首页和选定核心分类的内容/SEO标题，其他产品/文章不作为此门槛",
+        "已有正式发布授权内直接开放原生索引并验证核心原始响应和实际sitemap；未确认不报完成",
+        "保留后续原生选择与Rank Math单页/感谢页noindex"
+      ],
+      "returnTo": "MJ-WP-builder"
+    }
+  ],
+  "pageModules": [
+    {
+      "name": "wordpress-product-detail",
+      "pageType": "product-detail",
+      "owner": "MJ-WP-builder-design",
+      "entrypoint": "MJ-WP-builder-design/modules/wordpress-product-detail/SKILL.md",
+      "scenario": "product-detail-page",
+      "maturity": "validated-local-example; client acceptance required"
+    },
+    {
+      "name": "wordpress-product-category",
+      "pageType": "product-category",
+      "owner": "MJ-WP-builder-design",
+      "entrypoint": "MJ-WP-builder-design/modules/wordpress-product-category/SKILL.md",
+      "scenario": "product-category-page",
+      "maturity": "implementation-contract; new visual acceptance pending"
+    },
+    {
+      "name": "wordpress-industry-solution",
+      "pageType": "industry-solution",
+      "owner": "MJ-WP-builder-design",
+      "entrypoint": "MJ-WP-builder-design/modules/wordpress-industry-solution/SKILL.md",
+      "scenario": "industry-solution-page",
+      "maturity": "implementation-contract; new visual acceptance pending"
+    },
+    {
+      "name": "wordpress-article",
+      "pageType": "article",
+      "owner": "MJ-WP-builder-design",
+      "entrypoint": "MJ-WP-builder-design/modules/wordpress-article/SKILL.md",
+      "scenario": "article-page",
+      "maturity": "implementation-contract; new visual acceptance pending"
+    }
+  ]
+}

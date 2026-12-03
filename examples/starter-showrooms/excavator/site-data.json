@@ -1,0 +1,1040 @@
+{
+  "site_identity": {
+    "title": "Excavator Demo",
+    "tagline": "Illustrative equipment sourcing showroom",
+    "logo_key": "excavator-logo"
+  },
+  "terms": [
+    {
+      "taxonomy": "product_collection",
+      "name": "Excavators",
+      "slug": "excavators",
+      "description": "Browse compact excavators by weight class, then compare worksite access, digging tasks and transport constraints.",
+      "acf": {
+        "category_overline": "Excavator selection / demonstration",
+        "category_intro": "Browse compact excavators by weight class, then compare worksite access, digging tasks and transport constraints.",
+        "category_specifications": "Operating weight | Verify for the selected configuration\nOverall width and height | Compare with the measured access route\nDigging depth and reach | Match the site drawing\nAuxiliary hydraulics | Confirm attachment flow and coupling",
+        "category_faq": "Is tonnage enough to select a model? | No. Compare configured dimensions, digging envelope, lifting data and attachments.",
+        "category_long_description": "<p>Browse compact excavators by weight class, then compare worksite access, digging tasks and transport constraints.</p><h2>Compare the job, then the machine</h2><p>Shortlist the class that fits the actual job. Record the narrowest access point, required digging envelope, ground conditions and transport limits before comparing offers. Nominal tonnage is only a starting point; final claims belong to a verified manufacturer datasheet.</p><h2>What to check before ordering</h2><h3>Define the task</h3><p>Record trench depth, reach and lifting needs.</p><h3>Measure access</h3><p>Note gates, height restrictions and turning space.</p><h3>Plan transport</h3><p>Check configured weight and local rules.</p><h3>Compare model sheets</h3><p>Request verified dimensions and performance.</p>",
+        "category_cta_title": "Compare excavators",
+        "category_cta_text": "Send access dimensions, job requirements, attachments and destination. Ask for a verified model sheet and configuration-specific quotation.",
+        "category_cta_button": "Send requirements"
+      },
+      "hero_image_key": "demo-mini-excavator"
+    },
+    {
+      "taxonomy": "product_collection",
+      "name": "1-Ton Mini Excavators",
+      "slug": "1-ton-mini-excavators",
+      "description": "Compare narrow-access and standard 1-ton class configurations for restricted sites and light excavation.",
+      "acf": {
+        "category_overline": "Excavator selection / demonstration",
+        "category_intro": "Compare narrow-access and standard 1-ton class configurations for restricted sites and light excavation.",
+        "category_specifications": "Operating weight | Verify for the selected configuration\nOverall width and height | Compare with the measured access route\nDigging depth and reach | Match the site drawing\nAuxiliary hydraulics | Confirm attachment flow and coupling",
+        "category_faq": "Will a 1-ton model fit a standard gate? | Measure the gate and obtain the exact configured width.\nCan any trailer carry it? | Check actual weight, trailer rating and local towing limits.\nWhen should I consider 2 tons? | When working envelope or attachment duty matters more than the smallest footprint.",
+        "category_long_description": "<p>Compare narrow-access and standard 1-ton class configurations for restricted sites and light excavation.</p><h2>Compare the job, then the machine</h2><p>Restricted access, ground footprint and light digging. Record the narrowest access point, required digging envelope, ground conditions and transport limits before comparing offers. Nominal tonnage is only a starting point; final claims belong to a verified manufacturer datasheet.</p><h2>What to check before ordering</h2><h3>Measure the narrowest gate</h3><p>Compare actual machine width in travel and working positions.</p><h3>Check transport</h3><p>Include cab, bucket and options in operating weight.</p><h3>Match the trench</h3><p>Confirm depth, reach and spoil handling.</p><h3>Review attachments</h3><p>Check hydraulic flow and attachment mass.</p>",
+        "category_cta_title": "Compare 1-ton mini excavators",
+        "category_cta_text": "Send access dimensions, job requirements, attachments and destination. Ask for a verified model sheet and configuration-specific quotation.",
+        "category_cta_button": "Send requirements"
+      },
+      "parent": "excavators",
+      "hero_image_key": "demo-mini-excavator"
+    },
+    {
+      "taxonomy": "product_collection",
+      "name": "2-Ton Mini Excavators",
+      "slug": "2-ton-mini-excavators",
+      "description": "Compare canopy and cab 2-ton class configurations for utility, landscape and renovation projects needing a wider work envelope.",
+      "acf": {
+        "category_overline": "Excavator selection / demonstration",
+        "category_intro": "Compare canopy and cab 2-ton class configurations for utility, landscape and renovation projects needing a wider work envelope.",
+        "category_specifications": "Operating weight | Verify for the selected configuration\nOverall width and height | Compare with the measured access route\nDigging depth and reach | Match the site drawing\nAuxiliary hydraulics | Confirm attachment flow and coupling",
+        "category_faq": "Is a 2-ton machine always more capable? | Compare the exact model digging and hydraulic data.\nWhich version suits an urban site? | Check access width, height and turning room for each configuration.\nCan it run a breaker? | Confirm flow, pressure, coupler and attachment mass.",
+        "category_long_description": "<p>Compare canopy and cab 2-ton class configurations for utility, landscape and renovation projects needing a wider work envelope.</p><h2>Compare the job, then the machine</h2><p>Balance access with digging and attachment capability. Record the narrowest access point, required digging envelope, ground conditions and transport limits before comparing offers. Nominal tonnage is only a starting point; final claims belong to a verified manufacturer datasheet.</p><h2>What to check before ordering</h2><h3>Map the job envelope</h3><p>Record required depth, reach, bucket width and lift position.</p><h3>Choose operator setup</h3><p>Cab and canopy differ in height and configured weight.</p><h3>Check hydraulics</h3><p>Match breakers and augers to verified auxiliary flow.</p><h3>Plan delivery</h3><p>Include the machine, buckets and tools in the transport package.</p>",
+        "category_cta_title": "Compare 2-ton mini excavators",
+        "category_cta_text": "Send access dimensions, job requirements, attachments and destination. Ask for a verified model sheet and configuration-specific quotation.",
+        "category_cta_button": "Send requirements"
+      },
+      "parent": "excavators",
+      "hero_image_key": "demo-cab-excavator"
+    },
+    {
+      "taxonomy": "product_collection",
+      "name": "3-Ton Mini Excavators",
+      "slug": "3-ton-mini-excavators",
+      "description": "Compare standard-tail and compact-tail 3-ton class layouts for repeat utility and construction work.",
+      "acf": {
+        "category_overline": "Excavator selection / demonstration",
+        "category_intro": "Compare standard-tail and compact-tail 3-ton class layouts for repeat utility and construction work.",
+        "category_specifications": "Operating weight | Verify for the selected configuration\nOverall width and height | Compare with the measured access route\nDigging depth and reach | Match the site drawing\nAuxiliary hydraulics | Confirm attachment flow and coupling",
+        "category_faq": "Why choose compact tail? | It can reduce rear clearance needs; verify the actual swing envelope.\nCan it lift a stated load? | Use the model lift chart and working setup.",
+        "category_long_description": "<p>Compare standard-tail and compact-tail 3-ton class layouts for repeat utility and construction work.</p><h2>Compare the job, then the machine</h2><p>Swing clearance, lift chart and repeated work. Record the narrowest access point, required digging envelope, ground conditions and transport limits before comparing offers. Nominal tonnage is only a starting point; final claims belong to a verified manufacturer datasheet.</p><h2>What to check before ordering</h2><h3>Measure swing space</h3><p>Check walls, traffic and pedestrian separation.</p><h3>Use a lift chart</h3><p>Compare the exact model at the planned radius and height.</p><h3>Review tools</h3><p>Confirm hydraulic interface and duty cycle.</p>",
+        "category_cta_title": "Compare 3-ton mini excavators",
+        "category_cta_text": "Send access dimensions, job requirements, attachments and destination. Ask for a verified model sheet and configuration-specific quotation.",
+        "category_cta_button": "Send requirements"
+      },
+      "parent": "excavators",
+      "hero_image_key": "demo-3ton-excavator"
+    },
+    {
+      "taxonomy": "product_collection",
+      "name": "6-Ton Compact Excavators",
+      "slug": "6-ton-compact-excavators",
+      "description": "Assess 6-ton class machines for larger utility and construction tasks with planned site access and delivery.",
+      "acf": {
+        "category_overline": "Excavator selection / demonstration",
+        "category_intro": "Assess 6-ton class machines for larger utility and construction tasks with planned site access and delivery.",
+        "category_specifications": "Operating weight | Verify for the selected configuration\nOverall width and height | Compare with the measured access route\nDigging depth and reach | Match the site drawing\nAuxiliary hydraulics | Confirm attachment flow and coupling",
+        "category_faq": "Will a 6-ton model fit a small site? | Compare dimensions and delivery access with measured conditions.\nWhat data matters for lifting? | The exact lift chart, radius, height and configuration.",
+        "category_long_description": "<p>Assess 6-ton class machines for larger utility and construction tasks with planned site access and delivery.</p><h2>Compare the job, then the machine</h2><p>Larger digging work, lifting and transport logistics. Record the narrowest access point, required digging envelope, ground conditions and transport limits before comparing offers. Nominal tonnage is only a starting point; final claims belong to a verified manufacturer datasheet.</p><h2>What to check before ordering</h2><h3>Define production work</h3><p>Document excavation and material handling cycles.</p><h3>Check lifting</h3><p>Request the exact model lift chart.</p><h3>Assess site support</h3><p>Confirm ground conditions and access route.</p><h3>Plan delivery</h3><p>Check carrier, loading and unloading constraints.</p>",
+        "category_cta_title": "Compare 6-ton compact excavators",
+        "category_cta_text": "Send access dimensions, job requirements, attachments and destination. Ask for a verified model sheet and configuration-specific quotation.",
+        "category_cta_button": "Send requirements"
+      },
+      "parent": "excavators",
+      "hero_image_key": "demo-6ton-excavator"
+    }
+  ],
+  "products": [
+    {
+      "title": "Demo M10 — Narrow Access",
+      "slug": "m10-narrow-access-excavator",
+      "excerpt": "A 1-ton class demo configuration for sites where gate clearance defines the shortlist.",
+      "content": "<p>A 1-ton class demo configuration for sites where gate clearance defines the shortlist.</p><h2>Configuration to verify</h2><p>Confirm track width in travel and working positions, canopy height and stability requirements.</p><p>This example model is illustrative. Replace its name, specifications and imagery with verified supplier data before customer publication.</p>",
+      "terms": [
+        "1-ton-mini-excavators"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Class",
+            "value": "1-ton class"
+          },
+          {
+            "label": "Configuration",
+            "value": "Narrow Access"
+          },
+          {
+            "label": "Data status",
+            "value": "Demo; verify model sheet"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Operating weight",
+            "value": "Confirm configured model sheet"
+          },
+          {
+            "label": "Overall width",
+            "value": "Measure against site access"
+          },
+          {
+            "label": "Digging envelope",
+            "value": "Confirm depth and reach"
+          },
+          {
+            "label": "Auxiliary hydraulics",
+            "value": "Confirm attachment match"
+          }
+        ],
+        "product_cta_label": "Request verified specifications",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Are these final specifications?",
+            "value": "No. Request a verified model sheet and configuration-specific quote."
+          },
+          {
+            "label": "What should I send for an RFQ?",
+            "value": "Describe the job, access, attachments, quantity and destination."
+          }
+        ],
+        "product_details_title": "Configuration and buyer checks"
+      },
+      "image_key": "demo-mini-excavator",
+      "image_alt": "Illustrative unbranded compact mini excavator",
+      "gallery_keys": [
+        "demo-mini-excavator",
+        "demo-track-detail"
+      ]
+    },
+    {
+      "title": "Demo M10 — Standard Canopy",
+      "slug": "m10-standard-canopy-excavator",
+      "excerpt": "A 1-ton class demo canopy configuration for open landscaping and light trenching.",
+      "content": "<p>A 1-ton class demo canopy configuration for open landscaping and light trenching.</p><h2>Configuration to verify</h2><p>Compare working reach, bucket options and transport package with the narrow-access version.</p><p>This example model is illustrative. Replace its name, specifications and imagery with verified supplier data before customer publication.</p>",
+      "terms": [
+        "1-ton-mini-excavators"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Class",
+            "value": "1-ton class"
+          },
+          {
+            "label": "Configuration",
+            "value": "Standard Canopy"
+          },
+          {
+            "label": "Data status",
+            "value": "Demo; verify model sheet"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Operating weight",
+            "value": "Confirm configured model sheet"
+          },
+          {
+            "label": "Overall width",
+            "value": "Measure against site access"
+          },
+          {
+            "label": "Digging envelope",
+            "value": "Confirm depth and reach"
+          },
+          {
+            "label": "Auxiliary hydraulics",
+            "value": "Confirm attachment match"
+          }
+        ],
+        "product_cta_label": "Request verified specifications",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Are these final specifications?",
+            "value": "No. Request a verified model sheet and configuration-specific quote."
+          },
+          {
+            "label": "What should I send for an RFQ?",
+            "value": "Describe the job, access, attachments, quantity and destination."
+          }
+        ],
+        "product_details_title": "Configuration and buyer checks"
+      },
+      "image_key": "demo-mini-excavator",
+      "image_alt": "Illustrative unbranded compact mini excavator",
+      "gallery_keys": [
+        "demo-mini-excavator",
+        "demo-track-detail"
+      ]
+    },
+    {
+      "title": "Demo M20 — Open Canopy",
+      "slug": "m20-open-canopy-excavator",
+      "excerpt": "A 2-ton class demo configuration balancing access with a larger working envelope.",
+      "content": "<p>A 2-ton class demo configuration balancing access with a larger working envelope.</p><h2>Configuration to verify</h2><p>Check entry dimensions, digging envelope and auxiliary hydraulic requirements.</p><p>This example model is illustrative. Replace its name, specifications and imagery with verified supplier data before customer publication.</p>",
+      "terms": [
+        "2-ton-mini-excavators"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Class",
+            "value": "2-ton class"
+          },
+          {
+            "label": "Configuration",
+            "value": "Open Canopy"
+          },
+          {
+            "label": "Data status",
+            "value": "Demo; verify model sheet"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Operating weight",
+            "value": "Confirm configured model sheet"
+          },
+          {
+            "label": "Overall width",
+            "value": "Measure against site access"
+          },
+          {
+            "label": "Digging envelope",
+            "value": "Confirm depth and reach"
+          },
+          {
+            "label": "Auxiliary hydraulics",
+            "value": "Confirm attachment match"
+          }
+        ],
+        "product_cta_label": "Request verified specifications",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Are these final specifications?",
+            "value": "No. Request a verified model sheet and configuration-specific quote."
+          },
+          {
+            "label": "What should I send for an RFQ?",
+            "value": "Describe the job, access, attachments, quantity and destination."
+          }
+        ],
+        "product_details_title": "Configuration and buyer checks"
+      },
+      "image_key": "demo-mini-excavator",
+      "image_alt": "Illustrative unbranded compact mini excavator",
+      "gallery_keys": [
+        "demo-mini-excavator",
+        "demo-track-detail"
+      ]
+    },
+    {
+      "title": "Demo M20 — Enclosed Cab",
+      "slug": "m20-enclosed-cab-excavator",
+      "excerpt": "A 2-ton class demo cab configuration for longer shifts and exposed sites.",
+      "content": "<p>A 2-ton class demo cab configuration for longer shifts and exposed sites.</p><h2>Configuration to verify</h2><p>Compare cab height, configured weight and transport limits with the canopy version.</p><p>This example model is illustrative. Replace its name, specifications and imagery with verified supplier data before customer publication.</p>",
+      "terms": [
+        "2-ton-mini-excavators"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Class",
+            "value": "2-ton class"
+          },
+          {
+            "label": "Configuration",
+            "value": "Enclosed Cab"
+          },
+          {
+            "label": "Data status",
+            "value": "Demo; verify model sheet"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Operating weight",
+            "value": "Confirm configured model sheet"
+          },
+          {
+            "label": "Overall width",
+            "value": "Measure against site access"
+          },
+          {
+            "label": "Digging envelope",
+            "value": "Confirm depth and reach"
+          },
+          {
+            "label": "Auxiliary hydraulics",
+            "value": "Confirm attachment match"
+          }
+        ],
+        "product_cta_label": "Request verified specifications",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Are these final specifications?",
+            "value": "No. Request a verified model sheet and configuration-specific quote."
+          },
+          {
+            "label": "What should I send for an RFQ?",
+            "value": "Describe the job, access, attachments, quantity and destination."
+          }
+        ],
+        "product_details_title": "Configuration and buyer checks"
+      },
+      "image_key": "demo-cab-excavator",
+      "image_alt": "Illustrative unbranded compact excavator with enclosed cab",
+      "gallery_keys": [
+        "demo-cab-excavator",
+        "demo-track-detail"
+      ]
+    },
+    {
+      "title": "Demo M30 — Standard Tail",
+      "slug": "m30-standard-tail-excavator",
+      "excerpt": "A 3-ton class demo configuration for repeat trenching with rotation space.",
+      "content": "<p>A 3-ton class demo configuration for repeat trenching with rotation space.</p><h2>Configuration to verify</h2><p>Check swing clearance, lift chart and attachment circuit.</p><p>This example model is illustrative. Replace its name, specifications and imagery with verified supplier data before customer publication.</p>",
+      "terms": [
+        "3-ton-mini-excavators"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Class",
+            "value": "3-ton class"
+          },
+          {
+            "label": "Configuration",
+            "value": "Standard Tail"
+          },
+          {
+            "label": "Data status",
+            "value": "Demo; verify model sheet"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Operating weight",
+            "value": "Confirm configured model sheet"
+          },
+          {
+            "label": "Overall width",
+            "value": "Measure against site access"
+          },
+          {
+            "label": "Digging envelope",
+            "value": "Confirm depth and reach"
+          },
+          {
+            "label": "Auxiliary hydraulics",
+            "value": "Confirm attachment match"
+          }
+        ],
+        "product_cta_label": "Request verified specifications",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Are these final specifications?",
+            "value": "No. Request a verified model sheet and configuration-specific quote."
+          },
+          {
+            "label": "What should I send for an RFQ?",
+            "value": "Describe the job, access, attachments, quantity and destination."
+          }
+        ],
+        "product_details_title": "Configuration and buyer checks"
+      },
+      "image_key": "demo-3ton-excavator",
+      "image_alt": "Illustrative unbranded orange 3-ton class compact excavator",
+      "gallery_keys": [
+        "demo-3ton-excavator",
+        "demo-track-detail"
+      ]
+    },
+    {
+      "title": "Demo M30 — Compact Tail",
+      "slug": "m30-compact-tail-excavator",
+      "excerpt": "A 3-ton class demo compact-tail option for constrained rotation zones.",
+      "content": "<p>A 3-ton class demo compact-tail option for constrained rotation zones.</p><h2>Configuration to verify</h2><p>Measure the tail envelope and verify the lift chart for the selected configuration.</p><p>This example model is illustrative. Replace its name, specifications and imagery with verified supplier data before customer publication.</p>",
+      "terms": [
+        "3-ton-mini-excavators"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Class",
+            "value": "3-ton class"
+          },
+          {
+            "label": "Configuration",
+            "value": "Compact Tail"
+          },
+          {
+            "label": "Data status",
+            "value": "Demo; verify model sheet"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Operating weight",
+            "value": "Confirm configured model sheet"
+          },
+          {
+            "label": "Overall width",
+            "value": "Measure against site access"
+          },
+          {
+            "label": "Digging envelope",
+            "value": "Confirm depth and reach"
+          },
+          {
+            "label": "Auxiliary hydraulics",
+            "value": "Confirm attachment match"
+          }
+        ],
+        "product_cta_label": "Request verified specifications",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Are these final specifications?",
+            "value": "No. Request a verified model sheet and configuration-specific quote."
+          },
+          {
+            "label": "What should I send for an RFQ?",
+            "value": "Describe the job, access, attachments, quantity and destination."
+          }
+        ],
+        "product_details_title": "Configuration and buyer checks"
+      },
+      "image_key": "demo-3ton-excavator",
+      "image_alt": "Illustrative unbranded orange 3-ton class compact excavator",
+      "gallery_keys": [
+        "demo-3ton-excavator",
+        "demo-track-detail"
+      ]
+    },
+    {
+      "title": "Demo M60 — Compact Excavator",
+      "slug": "m60-compact-excavator",
+      "excerpt": "A 6-ton class demo option for larger construction tasks with planned delivery access.",
+      "content": "<p>A 6-ton class demo option for larger construction tasks with planned delivery access.</p><h2>Configuration to verify</h2><p>Request the exact lift chart, ground pressure, transport dimensions and tool data.</p><p>This example model is illustrative. Replace its name, specifications and imagery with verified supplier data before customer publication.</p>",
+      "terms": [
+        "6-ton-compact-excavators"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Class",
+            "value": "6-ton class"
+          },
+          {
+            "label": "Configuration",
+            "value": "Compact Excavator"
+          },
+          {
+            "label": "Data status",
+            "value": "Demo; verify model sheet"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Operating weight",
+            "value": "Confirm configured model sheet"
+          },
+          {
+            "label": "Overall width",
+            "value": "Measure against site access"
+          },
+          {
+            "label": "Digging envelope",
+            "value": "Confirm depth and reach"
+          },
+          {
+            "label": "Auxiliary hydraulics",
+            "value": "Confirm attachment match"
+          }
+        ],
+        "product_cta_label": "Request verified specifications",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Are these final specifications?",
+            "value": "No. Request a verified model sheet and configuration-specific quote."
+          },
+          {
+            "label": "What should I send for an RFQ?",
+            "value": "Describe the job, access, attachments, quantity and destination."
+          }
+        ],
+        "product_details_title": "Configuration and buyer checks"
+      },
+      "image_key": "demo-6ton-excavator",
+      "image_alt": "Illustrative unbranded blue 6-ton class compact excavator",
+      "gallery_keys": [
+        "demo-6ton-excavator",
+        "demo-track-detail"
+      ]
+    }
+  ],
+  "industries": [
+    {
+      "slug": "landscaping-excavation",
+      "title": "Landscaping and Grounds Work",
+      "status": "publish",
+      "excerpt": "Plan compact excavation around garden access, drainage tasks and the surfaces you need to protect.",
+      "image_key": "demo-2ton-application",
+      "image_alt": "Illustrative compact excavator preparing a landscaped garden",
+      "product_slugs": [
+        "m10-narrow-access-excavator",
+        "m20-enclosed-cab-excavator"
+      ],
+      "acf": {
+        "challenge": "",
+        "industry_body": "",
+        "outcome": "",
+        "industry_cta_title": "Tell us about your project",
+        "industry_cta_text": "Share your site access, planned tasks and delivery destination.",
+        "industry_cta_button": "Discuss your project",
+        "industry_constraints_title": "Start with the site constraints",
+        "industry_applications_title": "A solution shaped around your work",
+        "industry_products_title": "Compare equipment for this application",
+        "industry_products_intro": "Use these example configurations as a starting point. Confirm suitability for your site.",
+        "industry_planning_title": "Prepare your application brief",
+        "industry_planning_intro": "Bring together the site measurements and work requirements needed for a useful configuration review.",
+        "industry_note": "Illustrative Starter application example.",
+        "industry_show_inquiry": 1,
+        "industry_faq_title": "Questions before you choose",
+        "industry_steps": [
+          {
+            "label": "Measure access",
+            "value": "Record gate width, height restrictions and turning space between delivery and the work area."
+          },
+          {
+            "label": "Describe the work",
+            "value": "Share tasks, soil conditions, trench dimensions and the areas that must remain undisturbed."
+          },
+          {
+            "label": "Confirm delivery",
+            "value": "Provide the destination, unloading arrangements and your preferred timing."
+          }
+        ],
+        "industry_planning_rows": [
+          {
+            "label": "Site access",
+            "value": "Gate width, height and turning space"
+          },
+          {
+            "label": "Work area",
+            "value": "Photos and a marked site plan"
+          },
+          {
+            "label": "Attachments",
+            "value": "Tasks, trench sizes and material"
+          },
+          {
+            "label": "Delivery",
+            "value": "Destination and unloading arrangements"
+          }
+        ],
+        "industry_constraints": [
+          {
+            "label": "Access & clearance",
+            "value": "Measure gates, height restrictions and turning space before comparing configurations."
+          },
+          {
+            "label": "Existing surfaces",
+            "value": "Identify planting, lawns and paths to retain, then plan a suitable access route."
+          },
+          {
+            "label": "Tasks & attachments",
+            "value": "Describe each job and request compatible buckets or powered attachments for the exact model."
+          }
+        ],
+        "industry_modules": [
+          {
+            "title": "Drainage & irrigation",
+            "media_type": "image",
+            "image_key": "demo-2ton-application",
+            "image_position": "left",
+            "body": "<p>Plan garden drainage and irrigation around the trench route, available access and surfaces that must remain undisturbed.</p><ol><li><strong>Confirm the trench route</strong>Share the proposed width, depth and route.</li><li><strong>Match bucket width to the task</strong>Request dimensions for the supplied bucket.</li><li><strong>Check underground services</strong>Identify site services before planning excavation.</li></ol>"
+          },
+          {
+            "title": "Planting & site preparation",
+            "media_type": "image",
+            "image_key": "landscaping-planting-v1",
+            "image_position": "right",
+            "body": "<p>Use a measured site plan to review planting areas, soil handling and the route between the entrance and the work zone.</p><ol><li><strong>Measure entrance and turning space</strong>Compare clearances with the exact configuration.</li><li><strong>Plan soil handling</strong>Describe the material and where it needs to move.</li><li><strong>Protect retained planting</strong>Identify roots, existing structures and finished surfaces.</li></ol>"
+          }
+        ],
+        "industry_faq": [
+          {
+            "label": "Will a compact excavator fit my garden?",
+            "value": "Measure the smallest entrance, overhead clearance and turning space. Ask for overall dimensions in the supplied configuration; nominal tonnage alone cannot confirm access."
+          },
+          {
+            "label": "Which attachments should I consider?",
+            "value": "Describe drainage, planting and grading tasks separately. Request model-specific bucket, coupling and hydraulic requirements before choosing an attachment."
+          },
+          {
+            "label": "What should I send with my inquiry?",
+            "value": "Include access measurements, a marked site plan, photographs, the tasks to complete and the delivery destination. You can add drawings or images to the inquiry."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "utility-trenching",
+      "title": "Utility Trenching and Drainage",
+      "status": "publish",
+      "excerpt": "Compare machine configurations against trench geometry, working space, attachment needs and delivery access.",
+      "image_key": "demo-jobsite",
+      "image_alt": "Illustrative compact excavator at a construction site",
+      "product_slugs": [
+        "m20-open-canopy-excavator",
+        "m30-compact-tail-excavator"
+      ],
+      "acf": {
+        "challenge": "",
+        "industry_body": "",
+        "outcome": "",
+        "industry_cta_title": "Tell us about your project",
+        "industry_cta_text": "Share your site access, planned tasks and delivery destination.",
+        "industry_cta_button": "Discuss your project",
+        "industry_constraints_title": "Start with the site constraints",
+        "industry_applications_title": "A solution shaped around your work",
+        "industry_products_title": "Compare equipment for this application",
+        "industry_products_intro": "Use these example configurations as a starting point. Confirm suitability for your site.",
+        "industry_planning_title": "Prepare your application brief",
+        "industry_planning_intro": "Bring together the site measurements and work requirements needed for a useful configuration review.",
+        "industry_note": "Illustrative Starter application example.",
+        "industry_show_inquiry": 1,
+        "industry_faq_title": "Questions before you choose",
+        "industry_steps": [
+          {
+            "label": "Measure access",
+            "value": "Record gate width, height restrictions and turning space between delivery and the work area."
+          },
+          {
+            "label": "Describe the work",
+            "value": "Share tasks, soil conditions, trench dimensions and the areas that must remain undisturbed."
+          },
+          {
+            "label": "Confirm delivery",
+            "value": "Provide the destination, unloading arrangements and your preferred timing."
+          }
+        ],
+        "industry_planning_rows": [
+          {
+            "label": "Site access",
+            "value": "Gate width, height and turning space"
+          },
+          {
+            "label": "Work area",
+            "value": "Photos and a marked site plan"
+          },
+          {
+            "label": "Attachments",
+            "value": "Tasks, trench sizes and material"
+          },
+          {
+            "label": "Delivery",
+            "value": "Destination and unloading arrangements"
+          }
+        ],
+        "industry_constraints": [
+          {
+            "label": "Route & services",
+            "value": "Map the planned trench and locate existing underground services before considering equipment."
+          },
+          {
+            "label": "Working space",
+            "value": "Describe roadside access, nearby structures and the room available for turning and soil handling."
+          },
+          {
+            "label": "Trench & attachments",
+            "value": "Provide trench width, depth, ground conditions and the attachment work required."
+          }
+        ],
+        "industry_modules": [
+          {
+            "title": "Utility trench planning",
+            "media_type": "image",
+            "image_key": "demo-jobsite",
+            "image_position": "left",
+            "body": "<p>A utility equipment brief begins with the route and work dimensions. Match the proposed configuration to the site plan and applicable operating requirements.</p><ol><li><strong>Map the route</strong>Mark services, access points and restrictions.</li><li><strong>Define the trench</strong>Provide dimensions and ground conditions.</li><li><strong>Plan material handling</strong>Show where removed material can be placed.</li></ol>"
+          },
+          {
+            "title": "Drainage & reinstatement",
+            "media_type": "image",
+            "image_key": "demo-2ton-application",
+            "image_position": "right",
+            "body": "<p>Plan drainage work together with site access, attachment changes and the surfaces to reinstate after excavation.</p><ol><li><strong>Review each attachment</strong>Confirm coupling and model-specific requirements.</li><li><strong>Protect access routes</strong>Record finished surfaces and restricted areas.</li><li><strong>Confirm delivery</strong>Agree loading dimensions and unloading arrangements.</li></ol>"
+          }
+        ],
+        "industry_faq": [
+          {
+            "label": "Is nominal weight enough to choose a machine?",
+            "value": "No. Compare access dimensions, reach and the proposed attachments against the measured work requirements for the supplied configuration."
+          },
+          {
+            "label": "Can a standard bucket cover every trench?",
+            "value": "Provide the required trench dimensions and material. Ask for a task-specific attachment proposal rather than assuming one bucket fits every job."
+          },
+          {
+            "label": "What information helps a configuration review?",
+            "value": "Send a route drawing, access measurements, ground conditions, trench dimensions, service restrictions and the delivery destination."
+          }
+        ]
+      }
+    }
+  ],
+  "guides": [],
+  "news": [
+    {
+      "title": "Buyer Note: Nominal Tonnage Is a Starting Point",
+      "slug": "nominal-tonnage-buyer-note",
+      "excerpt": "Why access and digging work require model-level data.",
+      "content": "<p>Nominal tonnage narrows a range. It does not replace configured operating weight, dimensions or lift charts. Ask each supplier for the same model-level fields and note the options included.</p>",
+      "categories": [
+        "Buying guides"
+      ],
+      "image_key": "demo-jobsite",
+      "image_alt": "Illustrative product photograph for this article",
+      "author": "starter_example"
+    },
+    {
+      "title": "1-Ton vs 2-Ton Mini Excavators",
+      "slug": "one-ton-vs-two-ton-excavators",
+      "excerpt": "A checklist for the choice between restricted access and a wider work envelope.",
+      "content": "<h2>Measure site access</h2><p>Compare the narrowest route with the actual machine width and height.</p><h2>Define the job</h2><p>Record digging depth, reach, trench width and spoil handling.</p><h2>Check the complete package</h2><p>Use configured weight, trailer capacity and local towing rules. Verify attachment hydraulics.</p>",
+      "categories": [
+        "Buying guides"
+      ],
+      "image_key": "demo-mini-excavator",
+      "image_alt": "Illustrative product photograph for this article",
+      "author": "starter_example"
+    },
+    {
+      "title": "Mini Excavator Transport Checklist",
+      "slug": "mini-excavator-transport-checklist",
+      "excerpt": "What to verify before selecting a machine, trailer and delivery route.",
+      "content": "<h2>Obtain configured weight</h2><p>Include cab, buckets and attachments.</p><h2>Verify transport</h2><p>Check trailer payload, securing points, loading method and local rules.</p><h2>Survey arrival</h2><p>Record width, overhead clearance, unloading area and ground conditions.</p>",
+      "categories": [
+        "Buying guides"
+      ],
+      "image_key": "demo-cab-excavator",
+      "image_alt": "Illustrative product photograph for this article",
+      "author": "starter_example"
+    },
+    {
+      "title": "Excavator Attachment Compatibility",
+      "slug": "excavator-attachment-compatibility",
+      "excerpt": "Questions for breakers, augers, buckets and hydraulic tools.",
+      "content": "<h2>Define the task</h2><p>State material, duty cycle and intended tool.</p><h2>Confirm the interface</h2><p>Ask for coupler dimensions, hydraulic flow and pressure for the named model.</p><h2>Check the complete setup</h2><p>Review attachment mass, machine stability and transport with the supplier.</p>",
+      "categories": [
+        "Buying guides"
+      ],
+      "image_key": "demo-track-detail",
+      "image_alt": "Illustrative product photograph for this article",
+      "author": "starter_example"
+    }
+  ],
+  "pages": {
+    "home": {
+      "title": "Compact Excavator Manufacturer",
+      "slug": "home",
+      "content": "<p>Explore excavators by nominal weight class, then compare access, digging work and transport requirements.</p><p>This is a demonstration catalogue. Model names and configurations are illustrative; obtain verified supplier data before publishing a customer site.</p>",
+      "excerpt": "Compare 1-ton, 2-ton, 3-ton and 6-ton excavator ranges.",
+      "acf": {
+        "home_overline": "Factory & manufacturing",
+        "home_description": "Explore our compact excavator range. Discuss your configuration, manufacturing and export requirements with our team.",
+        "applications_title": "Explore the product range",
+        "featured_products_title": "Compare example configurations",
+        "home_cta_title": "Let’s discuss your requirements",
+        "home_cta_text": "Share your product requirements, quantity and destination. Start a conversation with our team.",
+        "home_cta_button": "Send an inquiry",
+        "home_template": "corporate",
+        "show_featured_products": false,
+        "show_industries": false,
+        "show_guides": false,
+        "home_company_title": "A closer look at our company",
+        "home_company_body": "<p>Introduce your company, the products you manufacture and the buyers you work with.</p>\n<p>Use this space for a concise account of your production capabilities, quality control and export support. Replace this demonstration copy with verified company information.</p>\n",
+        "home_company_link": {
+          "title": "About our company",
+          "url": "/about/",
+          "target": ""
+        },
+        "home_clients": [
+          {
+            "name": "Client A — placeholder",
+            "url": "",
+            "image_key": "home-client-placeholder-a"
+          },
+          {
+            "name": "Client B — placeholder",
+            "url": "",
+            "image_key": "home-client-placeholder-b"
+          },
+          {
+            "name": "Client C — placeholder",
+            "url": "",
+            "image_key": "home-client-placeholder-c"
+          },
+          {
+            "name": "Client D — placeholder",
+            "url": "",
+            "image_key": "home-client-placeholder-d"
+          },
+          {
+            "name": "Client E — placeholder",
+            "url": "",
+            "image_key": "home-client-placeholder-e"
+          },
+          {
+            "name": "Client F — placeholder",
+            "url": "",
+            "image_key": "home-client-placeholder-f"
+          }
+        ],
+        "home_delivery_title": "Manufacturing & export delivery",
+        "home_delivery_body": "<p>From configuration review to shipment preparation, give buyers a clear view of how an order moves through your factory.</p>\n<ul>\n<li>Confirm the machine, attachments and documentation.</li>\n<li>Agree inspection, packing and delivery requirements.</li>\n<li>Share progress and shipment information.</li>\n</ul>\n<p>This is example copy. Replace it with your actual manufacturing and export process.</p>\n",
+        "home_delivery_link": "",
+        "home_quality_title": "Quality checks & useful documents",
+        "home_quality_body": "<p>Help buyers understand which checks and documents are available before they place an order.</p>\n<ul>\n<li>Describe your actual inspection and testing procedures.</li>\n<li>Provide model specifications and operating information.</li>\n<li>List applicable certificates only when verified.</li>\n</ul>\n<p>The document below is a layout sample, not a certificate.</p>\n",
+        "home_quality_link": "",
+        "home_documents": [
+          {
+            "title": "Sample document (PDF)",
+            "file_key": "home-sample-document"
+          }
+        ],
+        "home_applications_title": "Find equipment for your application",
+        "home_application_items": [
+          {
+            "title": "Landscaping & site preparation",
+            "text": "Explore compact equipment for garden work, grading and site preparation.",
+            "link": "",
+            "image_key": "demo-2ton-application"
+          },
+          {
+            "title": "Construction & utility work",
+            "text": "Plan access, digging and attachment requirements for everyday site work.",
+            "link": "",
+            "image_key": "demo-jobsite"
+          },
+          {
+            "title": "Equipment distribution",
+            "text": "Compare example configurations and prepare the specification questions for your supplier.",
+            "link": "",
+            "image_key": "demo-2ton-configuration"
+          }
+        ],
+        "home_process_title": "How we work together",
+        "home_process_items": [
+          {
+            "title": "Share your requirements",
+            "text": "Tell us the working area, machine class, attachments, quantity and destination."
+          },
+          {
+            "title": "Confirm the configuration",
+            "text": "Review the proposed machine, documents and commercial terms with your supplier."
+          },
+          {
+            "title": "Review before shipment",
+            "text": "Agree inspection, packing and shipment arrangements before dispatch."
+          },
+          {
+            "title": "Plan ongoing support",
+            "text": "Confirm manuals, spare parts and the support you need after delivery."
+          }
+        ],
+        "home_articles_title": "Buying guides & insights",
+        "home_faq_title": "FAQs",
+        "home_faq_items": [
+          {
+            "question": "How do I choose an excavator size?",
+            "answer": "Start with access width, digging work, working conditions and transport limits. Compare verified specifications before selecting a machine."
+          },
+          {
+            "question": "Can I request a different configuration?",
+            "answer": "Describe the cab, attachments and operating requirements you need. Ask the supplier to confirm availability and compatibility."
+          },
+          {
+            "question": "Which documents should I request?",
+            "answer": "Ask for the model specification sheet, operating information and any certificates applicable to your destination. Verify documents before placing an order."
+          },
+          {
+            "question": "What should I include in an inquiry?",
+            "answer": "Include your quantity, destination, target delivery date and working requirements so the supplier can prepare a useful response."
+          }
+        ],
+        "home_show_inquiry": true,
+        "home_show_facts": true,
+        "home_show_certifications": true,
+        "home_proof_title": "Manufacturing expertise. Built for your market.",
+        "home_proof_intro": "From configuration and quality checks to export delivery, we support your next equipment project."
+      },
+      "image_key": "home-factory-banner-v2",
+      "image_alt": "Illustrative compact excavator assembly hall with a green tracked machine",
+      "company_image_key": "demo-2ton-factory",
+      "acf_media_keys": {
+        "home_delivery_image": "demo-2ton-factory",
+        "home_quality_image": "demo-2ton-configuration",
+        "home_proof_image": "home-evidence-map-v1"
+      },
+      "article_slugs": [
+        "one-ton-vs-two-ton-excavators",
+        "mini-excavator-transport-checklist",
+        "excavator-attachment-compatibility"
+      ]
+    },
+    "about": {
+      "title": "About our company",
+      "slug": "about",
+      "content": "<h2>A demonstration catalogue</h2><p>This site shows how a machinery supplier can organise products, category pages, buying guides and RFQ paths. The identity and models are illustrative, not evidence of a real manufacturer.</p><h2>Before publication</h2><p>Replace demo models with verified specifications, original media, business identity, service terms and evidence for every factory or certification claim.</p>",
+      "image_key": "demo-jobsite",
+      "image_alt": "Illustrative showroom photograph",
+      "gallery_keys": [
+        "company-building-v1",
+        "assembly-workshop-v1",
+        "team-portrait-v1",
+        "quality-inspection-v1",
+        "parts-warehouse-v1",
+        "engineering-office-v1"
+      ]
+    },
+    "contact": {
+      "title": "Contact Us",
+      "slug": "contact",
+      "content": "",
+      "acf": {
+        "contact_intro": "Need help? We've got answers to common questions about our company, products, services and more.",
+        "contact_path_quote_title": "Request a model quote",
+        "contact_path_quote_description": "Share class, quantity, destination and timing.",
+        "contact_path_quote_action": "Start RFQ",
+        "contact_path_project_title": "Discuss a jobsite",
+        "contact_path_project_description": "Send access, trench and attachment requirements.",
+        "contact_path_project_action": "Share job details",
+        "contact_path_visit_title": "Verify a supplier",
+        "contact_path_visit_description": "Request business and manufacturing evidence.",
+        "contact_path_visit_action": "Ask for evidence",
+        "contact_checklist": "Job type and excavation dimensions\nNarrowest access and overhead clearance\nCab preference and attachments\nQuantity, destination and timing",
+        "form_title": "Request a configuration quote",
+        "form_note": "Ask for a verified model sheet; demo data is not a specification.",
+        "contact_process": "Review | Check the job and access.\nClarify | Confirm model and transport details.\nProposal | Request a datasheet and quote.",
+        "contact_body": "<h2>What helps us respond faster</h2>\n<ul>\n \t<li>Job type and excavation dimensions</li>\n \t<li>Narrowest access and overhead clearance</li>\n \t<li>Cab preference and attachments</li>\n \t<li>Quantity, destination and timing</li>\n</ul>\n<h2>After your inquiry</h2>\n<ol>\n \t<li><strong>Review</strong> — Check the job and access.</li>\n \t<li><strong>Clarify</strong> — Confirm model and transport details.</li>\n \t<li><strong>Proposal</strong> — Request a datasheet and quote.</li>\n</ol>",
+        "contact_faq_items": [
+          {
+            "answer": "Share the product or equipment type, intended use, quantity, destination and preferred timing. Add site measurements or drawings when they help explain your requirements.",
+            "question": "What should I include in my inquiry?"
+          },
+          {
+            "answer": "Check the product detail page for available information. Use the inquiry form to request the current datasheet for the exact model and configuration you are considering.",
+            "question": "Where can I find product specifications?"
+          },
+          {
+            "answer": "Yes. Describe the attachment or configuration you need, and include the operating conditions. Compatibility should be confirmed for the selected model.",
+            "question": "Can I ask about attachments and configurations?"
+          },
+          {
+            "answer": "Include your delivery destination, preferred schedule and unloading conditions. For equipment transport, share access width and any trailer or site restrictions.",
+            "question": "What information is useful for delivery planning?"
+          },
+          {
+            "answer": "Tell us what you would like to review, your preferred dates and the size of your visiting team. Arrangements should be confirmed before you travel.",
+            "question": "How do I prepare for a factory visit?"
+          },
+          {
+            "answer": "Use the same form for questions about the company, products or services. The contact details shown in the footer provide another way to get in touch.",
+            "question": "How can I make a general inquiry?"
+          }
+        ]
+      }
+    },
+    "news": {
+      "title": "Blog",
+      "slug": "news",
+      "excerpt": "Notes for compact excavator procurement.",
+      "content": ""
+    }
+  },
+  "global_options": {
+    "factory_capabilities": "",
+    "response_promise": "",
+    "about_cta_title": "Ask for verified information",
+    "about_cta_text": "Request a datasheet, company details and quote.",
+    "about_cta_button": "Send enquiry",
+    "product_archive_description": "Explore excavators by weight class, jobsite fit and configuration. Example models are illustrative.",
+    "industry_archive_description": "Use application context to narrow access, digging and attachment needs.",
+    "guide_archive_description": "Selection guides for excavator buyers and project teams.",
+    "news_archive_description": "Short procurement notes for machinery buyers.",
+    "not_found_description": "Browse the excavator ranges or return to the catalogue.",
+    "factory_intro": "",
+    "factory_certifications": "",
+    "factory_process": "",
+    "factory_quality_tests": "",
+    "factory_markets": ""
+  },
+  "page_templates": {
+    "about": "page-templates/about.php",
+    "contact": "page-templates/contact.php"
+  },
+  "authors": {
+    "starter_example": true
+  }
+}

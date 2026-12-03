@@ -1,0 +1,35 @@
+{
+  "mode": "built-in image_gen",
+  "images": [
+    {
+      "key": "hero",
+      "prompt": "Use case: product-mockup. Asset type: square hero image for an elegant B2B mini-excavator category website. Create a premium photorealistic catalog composition of TWO generic compact mini excavators, both deep forest green with black rubber tracks: one enclosed glass cab and one open canopy. Entire machines, booms, buckets and tracks visible, coherent physically plausible hydraulics, at a three-quarter front view. Machines arranged gracefully at slightly different depths, not overlapping silhouettes. Warm light gray seamless concrete studio with soft daylight from upper left, delicate grounded shadows, refined natural textures, crisp engineering detail. Balanced square composition, machines occupy 80 percent of frame with breathing room around all edges. Minimal visual noise, subtle desaturated green palette, clean professional industrial advertising quality. No writing, no logos, no watermark, no collage panels, no technical labels, no people. These are illustrative concept machines, do not imitate or claim a real brand/model."
+    },
+    {
+      "key": "configuration",
+      "prompt": "Use case: product-mockup. Asset type: landscape 4:3 editorial image for 'Choose your cab, then match your attachments' in a sophisticated B2B excavator category website. A single generic deep forest green compact mini excavator with enclosed glass cab, black tracks, full machine visible in a bright warm gray industrial studio. Display three physically realistic separate optional attachment examples neatly in the foreground: a narrow digging bucket, a wider grading bucket and a compact hydraulic earth auger resting safely on a stand. Elegant product family arrangement, clear visual separation between parts, machine in left-middle and attachments to the right/foreground. Premium photorealistic industrial catalog photography, accurate plausible hydraulic connections, crisp metal textures, diffused daylight, grounded soft shadows, refined muted greens and charcoal. No text, no branding, no logos, no watermark, no dimension marks, no infographics, no UI. Entire machine and attachments inside safe margins. The image illustrates configuration choices rather than certified compatible products."
+    },
+    {
+      "key": "application",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape 4:3 editorial photograph-style illustration for 'Built around the job you need to finish' on a B2B compact excavator category page. A generic deep forest green compact excavator with enclosed glass cab and black rubber tracks on a tidy small residential landscaping and utility preparation site. Full machine and boom visible, bucket working beside a shallow clearly visible trench for garden drainage; pale soil, neatly graded ground, understated modern house and leafy trees softly in the background. A trained adult operator seated safely inside the cab; nobody outside within the operating area. Believable compact scale and mechanically plausible hydraulics. Beautiful soft morning daylight, premium architectural editorial photography, gentle natural shadows, crisp machine details, calm clean muted greens and warm earth, clean balanced composition with generous breathing room. No logos, text, watermark or marketing overlay. No exaggerated digging depth, no dramatic unsafe scene, no false model/spec claims."
+    },
+    {
+      "key": "factory",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape 4:3 editorial illustration for a premium B2B compact-excavator category factory/order-preparation section. A clean modern industrial assembly hall with a modest orderly row of deep forest green compact mini excavators, some canopy versions and some enclosed-cab versions, black rubber tracks, accurately plausible boom hydraulics and intact machine silhouettes. Foreground machine three-quarter view with whole body and bucket visible; two workers in ordinary safety helmets inspecting a parked machine at a safe distance, subtle background parts racks and soft overhead daylight. Premium professional industrial photography look, refined muted green, charcoal and warm gray palette consistent with elegant green excavator catalog photography. Natural perspective, realistic metal structures, calm tidy scene, bright diffuse light, strong depth and generous breathing room. This is a generic illustrative factory concept, not a real company or evidence of a production claim. No logos, no text, no signs, no watermark, no certificates, no branded equipment, no exaggerated immense scale."
+    }
+  ],
+  "revisions": [
+    {
+      "key": "hero-wide",
+      "file": "media/categories/demo-2ton-hero-wide.webp",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: WordPress product-category hero image. Recompose the two-excavator concept illustration into a true horizontal 3:2 image, target1536x1024. Keep forest-green canopy and enclosed-cab machines complete, side by side and slightly staggered in a warm-grey premium photography studio. Actual studio backdrop fills the canvas; no blank side panels, borders, logos, text or watermark. Central80% composition and generous safe margins. Illustrative local demo, not certified machinery."
+    },
+    {
+      "key": "utility-product",
+      "file": "media/products/demo-utility-excavator.webp",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Square product catalog card. Preserve the generic green enclosed-cab mini-excavator family, black tracks and warm-grey studio; replace narrow digging bucket with a wider smooth-edge grading bucket. Entire machine, boom, tracks and bucket inside square with safe margins; polished realistic detail. No people, branding, text or watermark. Hypothetical illustrative utility configuration, not verified model or compatibility."
+    }
+  ]
+}

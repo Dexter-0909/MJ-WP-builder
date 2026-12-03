@@ -1,0 +1,25 @@
+{
+  "scope": "local-only category listing illustration; not Starter/customer seed",
+  "category_slug": "2-ton-mini-excavators",
+  "products": [
+    {
+      "title": "Demo M20 — Utility Setup",
+      "slug": "m20-utility-setup-excavator",
+      "excerpt": "An illustrative enclosed-cab setup for grading and general site preparation.",
+      "description": "<h2>Plan the configuration around the task</h2><p>Use this example to compare a grading-oriented setup with the canopy and enclosed-cab versions. Match access, attachments and transport requirements to the work you need to finish.</p><h2>Verify before ordering</h2><p>Request configuration-specific dimensions, hydraulic requirements and attachment documentation. This is an illustrative example, not a verified manufacturer model or compatibility claim.</p>",
+      "template": "page-templates/product-simple.php",
+      "image_file": "media/products/demo-utility-excavator.webp",
+      "image_alt": "Illustrative green enclosed-cab mini excavator with a grading bucket",
+      "quick_specs": [
+        {
+          "quick_label": "Class",
+          "quick_value": "2-ton class"
+        },
+        {
+          "quick_label": "Configuration",
+          "quick_value": "Utility setup"
+        }
+      ]
+    }
+  ]
+}

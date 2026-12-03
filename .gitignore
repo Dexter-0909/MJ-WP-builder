@@ -1,0 +1,24 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+.lab/
+output/
+.wordpress-builder/
+.agents/skills/MJ-WP-builder/scripts/wp.mjs
+coverage/
+*.tsbuildinfo
+.playwright-cli/
+
+# Generated starter packages
+dist/
+
+# Repository development sessions and isolated worktrees (not customer sites)
+.worktrees/
+.sessions/
+
+# New development notes and raw evidence; tracked history is retained.
+/process_docs/
+/docs/acceptance/
+/evidence/

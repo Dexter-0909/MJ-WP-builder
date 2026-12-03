@@ -1,0 +1,160 @@
+{
+  "scope": "local-only illustrative example; not part of zero-media Starter package",
+  "taxonomy": "product_collection",
+  "slug": "2-ton-mini-excavators",
+  "hero_image_key": "hero",
+  "card_image_key": "catalogue_card",
+  "assets": {
+    "catalogue_card": {
+      "file": "media/categories/demo-2ton-hero.webp",
+      "title": "2-ton category — square catalogue cover",
+      "alt": "Green canopy and enclosed-cab compact excavators in a studio setting",
+      "caption": "",
+      "description": "AI-generated concept illustration for the local Excavator Demo catalogue example; not a verified supplier photo."
+    },
+    "hero": {
+      "file": "media/categories/demo-2ton-hero-wide.webp",
+      "title": "2-ton category — canopy and cab",
+      "alt": "Green canopy and enclosed-cab compact excavators in a studio setting",
+      "caption": "",
+      "description": "AI-generated concept illustration for the local Excavator Demo category example. Not a verified supplier photo, specification, factory or compatibility claim."
+    },
+    "configuration": {
+      "file": "media/categories/demo-2ton-configuration.webp",
+      "title": "Compact excavator configuration choices",
+      "alt": "Green compact excavator beside digging buckets and an earth auger",
+      "caption": "",
+      "description": "AI-generated concept illustration for the local Excavator Demo category example. Not a verified supplier photo, specification, factory or compatibility claim."
+    },
+    "application": {
+      "file": "media/categories/demo-2ton-application.webp",
+      "title": "Compact excavator landscaping application",
+      "alt": "Green compact excavator preparing a garden drainage trench",
+      "caption": "",
+      "description": "AI-generated concept illustration for the local Excavator Demo category example. Not a verified supplier photo, specification, factory or compatibility claim."
+    },
+    "factory": {
+      "file": "media/categories/demo-2ton-factory.webp",
+      "title": "Excavator order preparation illustration",
+      "alt": "Green compact excavators arranged in a clean assembly hall",
+      "caption": "",
+      "description": "AI-generated concept illustration for the local Excavator Demo category example. Not a verified supplier photo, specification, factory or compatibility claim."
+    }
+  },
+  "fields": {
+    "category_intro": "Compare canopy and enclosed-cab mini excavators for landscaping, utility work and site preparation. Find the configuration that fits your access, attachments and daily tasks.",
+    "category_guide_title": "How to choose your 2-ton mini excavator",
+    "category_long_description": "<p>A useful shortlist begins with the work you need to complete. Bring together your site measurements, attachment requirements and delivery plans, then compare the exact configuration of each model.</p>\n<h3>Define the work envelope</h3><p>Describe the tasks you expect the excavator to handle: trenching, drainage, planting, site preparation or attachment work. Record the depth, reach and material-handling requirements for those tasks. Ask for the model documentation that addresses each requirement.</p>\n<h3>Measure access and working space</h3><p>Check the narrowest entrance, overhead restrictions and available turning space. Include the path from unloading point to working area. Compare those measurements with the machine drawings for the canopy or cab configuration you intend to buy.</p>\n<h3>Choose the operator setup</h3><p>Review canopy and enclosed-cab models in the product range above. Consider the working environment, operator access and transport dimensions. Confirm which controls, comfort features and options are included in the quotation.</p>\n<h3>Specify the attachments</h3><p>List each attachment, its intended task and the information supplied by its manufacturer. Ask the supplier to confirm the required hydraulic circuit, couplings, mounting interface and any configuration changes. Agree the complete equipment package before placing an order.</p>\n<h3>Plan inspection, documents and delivery</h3><p>Agree how the ordered configuration will be checked before shipment. Request the documents needed for your project, together with packing dimensions, transport weight and a delivery schedule. Ask for photographs of the actual machine and attachments prepared for your order.</p>\n<h3>Send a focused enquiry</h3><p>Use the form alongside this guide to share your application, quantity and destination. Include the model or operator setup you prefer, the attachments you need and the measurements that matter on your site. That gives the supplier a clear basis for a configuration-specific quotation.</p>",
+    "category_cta_title": "Find your configuration",
+    "category_cta_text": "Tell us about your application, quantity and destination. Include any site measurements or attachments you need.",
+    "category_cta_button": "Discuss your project",
+    "category_spec_items": [
+      {
+        "label": "Product class",
+        "value": "2-ton class"
+      },
+      {
+        "label": "Operator setup",
+        "value": "Canopy or enclosed cab"
+      }
+    ],
+    "category_faq_items": [
+      {
+        "question": "How do I choose between a canopy and an enclosed cab?",
+        "answer": "Start with the working environment, operator access and the dimensions available on your site. Compare the exact configuration, included features and transport requirements of the models you shortlist."
+      },
+      {
+        "question": "What should I check before adding an attachment?",
+        "answer": "Confirm the mounting interface, hydraulic requirements, coupling arrangement and intended task with the supplier. Request a quotation for the complete machine and attachment configuration."
+      },
+      {
+        "question": "What information helps you prepare a quotation?",
+        "answer": "Send your application, preferred model or operator setup, order quantity, required attachments and delivery destination. Include access measurements and any project requirements that affect the configuration."
+      },
+      {
+        "question": "Which specifications should I request?",
+        "answer": "Ask for the current configuration-specific model sheet, machine drawings, operating and transport dimensions, and the information required for your intended attachments and tasks."
+      },
+      {
+        "question": "What should be agreed before shipment?",
+        "answer": "Confirm the ordered configuration, inspection requirements, documents, packing details and delivery schedule. Request photographs of the actual equipment prepared for your order."
+      }
+    ],
+    "category_attribute_tables": [
+      {
+        "title": "Configuration checklist",
+        "rows": [
+          {
+            "label": "Operator setup",
+            "value": "Canopy or enclosed cab",
+            "unit": ""
+          },
+          {
+            "label": "Attachments",
+            "value": "Confirm mounting and hydraulic requirements",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "title": "Delivery preparation",
+        "rows": [
+          {
+            "label": "Documents",
+            "value": "Request the configuration-specific model sheet",
+            "unit": ""
+          },
+          {
+            "label": "Inspection",
+            "value": "Agree the check and records before shipment",
+            "unit": ""
+          },
+          {
+            "label": "Packing",
+            "value": "Confirm transport dimensions and weight",
+            "unit": ""
+          }
+        ]
+      }
+    ],
+    "category_show_products": 1
+  },
+  "content_sections": [
+    {
+      "title": "Choose the cab. Match the attachments.",
+      "content_source": "custom",
+      "image_key": "configuration",
+      "image_position": "left",
+      "body": "<p>Choose between canopy and enclosed-cab models, then review the bucket and attachment options for your work. The right package starts with a clear list of the tasks you need to complete.</p><ul><li>Compare operator access and working dimensions.</li><li>Confirm the attachment interface and hydraulic requirements.</li><li>Agree the machine, attachments and included options together.</li></ul>",
+      "link": {
+        "title": "Explore the enclosed-cab model",
+        "url": "/products/m20-enclosed-cab-excavator/",
+        "target": ""
+      }
+    },
+    {
+      "title": "Plan around your working space.",
+      "content_source": "custom",
+      "image_key": "application",
+      "image_position": "right",
+      "body": "<p>Garden drainage, utility trenches and small-site preparation each bring different constraints. Measure the access route and describe the work envelope before comparing machines.</p><p>Share the required reach and depth, ground conditions and transport plan. These details turn a broad product search into a useful shortlist.</p>",
+      "link": {
+        "title": "Discuss your site requirements",
+        "url": "#product-inquiry",
+        "target": ""
+      }
+    },
+    {
+      "title": "From specification to a prepared order.",
+      "content_source": "custom",
+      "image_key": "factory",
+      "image_position": "left",
+      "body": "<p>A clear order brings the configuration, inspection and delivery details together. Agree the operator setup, attachment package and included options before production or order preparation begins.</p><ul><li>Confirm the specification and scope of supply.</li><li>Agree inspection records and required documents.</li><li>Review packing and shipment photographs before dispatch.</li></ul>",
+      "link": {
+        "title": "Send your project brief",
+        "url": "#product-inquiry",
+        "target": ""
+      }
+    }
+  ]
+}

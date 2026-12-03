@@ -1,0 +1,105 @@
+{
+  "title": "Your Company",
+  "description": "Add a verified business description before release.",
+  "slug": "your-company",
+  "sourceProfile": "starter",
+  "type": "wordpress-b2b",
+  "domain": "",
+  "theme": "b2b-starter-theme",
+  "plugin": "starter-model",
+  "livePages": [
+    "/"
+  ],
+  "contentMarkers": [],
+  "contentCounts": [],
+  "requiredPlugins": [
+    "advanced-custom-fields-pro",
+    "seo-by-rank-math",
+    "fluentform",
+    "fluent-smtp",
+    "classic-editor",
+    "google-site-kit",
+    "gtranslate",
+    "tidio-live-chat",
+    "litespeed-cache"
+  ],
+  "pluginVersions": {
+    "seo-by-rank-math": "1.0.279",
+    "fluentform": "6.2.14",
+    "fluent-smtp": "2.4.1",
+    "classic-editor": "1.7.0",
+    "google-site-kit": "1.188.0",
+    "gtranslate": "5.0.1",
+    "tidio-live-chat": "8.0.1",
+    "litespeed-cache": "7.9.2"
+  },
+  "disabledPlugins": [
+    "advanced-custom-fields"
+  ],
+  "acfPro": {
+    "archive": "vendor/acf-pro.zip",
+    "version": "6.8.9",
+    "sha256": "6dc25d3fe1b12b546bb64dd1ee8587f8da6293157dc7551634701fdc222c2725"
+  },
+  "media": {
+    "sources": []
+  },
+  "seed": {
+    "enabled": false,
+    "script": "scripts/seed.php",
+    "data": "content/site-data.json"
+  },
+  "seo": {
+    "initialIndexing": "noindex",
+    "postTypes": [
+      {
+        "name": "post",
+        "sitemap": true,
+        "metaBox": true,
+        "richSnippet": "article"
+      },
+      {
+        "name": "page",
+        "sitemap": true,
+        "metaBox": true
+      },
+      {
+        "name": "starter_product",
+        "sitemap": true,
+        "metaBox": true,
+        "richSnippet": "off"
+      },
+      {
+        "name": "starter_category",
+        "sitemap": true,
+        "metaBox": true
+      }
+    ],
+    "taxonomies": [
+      {
+        "name": "product_collection",
+        "sitemap": false,
+        "metaBox": false
+      }
+    ],
+    "noindex": []
+  },
+  "paths": {
+    "theme": "theme",
+    "plugin": "plugin",
+    "content": "content"
+  },
+  "timezone": "Asia/Shanghai",
+  "pluginMain": "starter-model.php",
+  "environment": "production",
+  "recoveryPolicy": "files-only",
+  "inquiryAttribution": {
+    "required": true,
+    "module": "includes/inquiry-attribution.php",
+    "script": "assets/js/inquiry-attribution.js",
+    "entryRoute": "/"
+  },
+  "inquiryAttachments": {
+    "required": true
+  }
+}

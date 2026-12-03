@@ -1,0 +1,16 @@
+{
+  "tool": "image_gen built-in",
+  "useCase": "photorealistic-natural",
+  "createdAt": "2026-10-02T02:34:55.783Z",
+  "assetType": "About company photo wall, explicit local showroom illustration",
+  "scene": "A wide editorial photograph inside a modest bright mechanical engineering office at a compact excavator company. Four fictional adults in professional casual clothing reviewing an engineering drawing and an unbranded compact excavator component on a meeting table. Glass window looking toward the workshop, understated gray and warm white surfaces, no visible brand or readable text.",
+  "promptPrefix": "Generate ONE standalone landscape photograph, not a collage, not a mockup, no borders.",
+  "style": "restrained industrial editorial photography, realistic textures, natural soft daylight, neutral gray/white palette with restrained dark green equipment",
+  "composition": "horizontal 4:3, subjects comfortably inside frame, useful composition at thumbnail scale",
+  "constraints": "all people fictional; no branding, logos, text, watermarks, certification badges or claims; not real company proof",
+  "optimized": {
+    "format": "webp",
+    "quality": 82
+  },
+  "fullPrompt": "Use case: photorealistic-natural. Asset type: About page company photo wall, locally illustrative example for a machinery B2B Starter website. Generate ONE standalone landscape photograph, not a collage, not a mockup, no borders. Scene: A wide editorial photograph inside a modest bright mechanical engineering office at a compact excavator company. Four fictional adults in professional casual clothing reviewing an engineering drawing and an unbranded compact excavator component on a meeting table. Glass window looking toward the workshop, understated gray and warm white surfaces, no visible brand or readable text. Style: restrained industrial editorial photography, realistic textures, natural soft daylight, neutral gray/white palette with restrained dark green equipment. Consistent fictional company visual language across building, production, employees and offices. Composition: horizontal 4:3 photograph, subject comfortably inside frame, useful complete composition at thumbnail scale. Constraints: all people fictional; no branding, logos, text, watermarks, certification badges or claims. Believable and natural, no advertising gloss, no excessive cinematic grading."
+}

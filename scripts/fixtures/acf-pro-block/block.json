@@ -1,0 +1,8 @@
+{
+  "apiVersion": 3,
+  "name": "acf/lab-capability",
+  "title": "ACF Lab Capability",
+  "category": "widgets",
+  "acf": {"mode": "preview", "renderTemplate": "render.php"},
+  "supports": {"html": false}
+}

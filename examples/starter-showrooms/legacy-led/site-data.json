@@ -1,0 +1,624 @@
+{
+  "terms": [
+    {
+      "taxonomy": "product_collection",
+      "name": "Industrial Lighting",
+      "slug": "industrial",
+      "description": "High bay and linear luminaires for factories, warehouses and workshops with mounting heights from 6 to 15 metres.",
+      "acf": {
+        "category_overline": "Industrial & warehouse range",
+        "category_intro": "High bay and linear luminaires engineered from real racking, production and cold-store layouts.",
+        "category_key_facts": "Mounting height | 6–15 m\nEfficacy | Up to 150 lm/W\nProtection | IP65–IP69K\nControls | 0–10V / DALI",
+        "category_features": "Layout-driven design | Choose optics and output from real racking, process and maintenance layouts.\nLong-burning efficiency | High system efficacy reduces connected load in halls with long operating hours.\nServiceable construction | Drivers and boards are accessible for maintenance without removing complete fittings.\nExport documentation | DIM, IES, declarations and test files are prepared with order documents.",
+        "category_selection_guide": "Define the task | Confirm lux target, process type, racking height and working plane.\nCheck mounting height | Select optics and output for the real installation height and aisle width.\nConfirm environment | Review dust, moisture, temperature, corrosion and washdown requirements.\nChoose controls | Decide between switched, 0–10V, DALI, motion and daylight-linked control.\nValidate compliance | Confirm CE, RoHS, SAA, ETL or market-specific certification needs.\nRequest the layout | Send drawings or dimensions for a photometric and itemised proposal.",
+        "category_specifications": "Mounting height | Typically 6–15 m\nSystem efficacy | Up to 150 lm/W\nColour temperature | 4000K / 5000K options\nCRI | >80\nProtection class | IP65 and above where required\nControl options | 0–10V, DALI, motion and daylight options",
+        "category_applications": "Production halls\nWarehouses & racking aisles\nWorkshops & maintenance bays\nCold stores\nLogistics centres\nProcess facilities",
+        "category_use_cases": "High-bay racking | Narrow and wide-aisle layouts need controlled beams and low-glare visibility at height.\nContinuous production | Stable output and serviceable drivers reduce interruption around process equipment.\nCold storage | Low-temperature starting and sealed construction support demanding environments.\nLoading zones | Wide coverage and robust housings handle frequent vehicle and personnel movement.",
+        "category_standards": "CE\nRoHS\nSAA\nETL options\nDALI / 0-10V\nPhotometric IES / DIM files",
+        "category_process": "Share drawings | Send dimensions, racking layout, mounting height and target lux.\nReview options | We return suitable optics, controls, quantities and technical data.\nConfirm quotation | Receive itemised pricing, lead time and certification documentation.\nApprove samples | Product or photometric evidence can be provided for key projects.",
+        "category_checklist": "Site drawings or racking layout\nMounting height and lux target\nPreferred controls\nTarget market and certifications\nQuantity and delivery window",
+        "category_resources": "Industrial lighting datasheets | /products/\nHigh bay selection guide | /guides/choose-high-bay-wattage/\nIP ratings explained | /guides/ip-ratings-explained/",
+        "category_faq": "How do I size high bay wattage? | Start with lux target, mounting height and aisle width; efficacy then determines the required wattage.\nWhich protection rating is suitable? | IP65 covers most industrial dust and moisture; IP69K is used for high-pressure washdown areas.\nCan controls be grouped by zone? | Yes, DALI and 0-10V options can be documented per aisle, bay or process zone.\nDo you support project-based quantities? | Yes, quotations are prepared from project quantities, configurations and delivery windows.",
+        "category_long_description": "<p>Industrial lighting has to work around the real building: racking heights, aisle widths, process heat, dust, cold stores, maintenance access and operating hours. A specification that looks efficient on a datasheet can fail in practice if optics, controls and ingress protection do not match the installation.</p><h2>How we engineer the range</h2><p>We classify industrial products by mounting height, beam pattern, environmental protection and control strategy. For racking aisles, beam control and vertical illuminance are as important as floor lux. For process halls, maintenance access and driver quality become more important. For cold stores, low-temperature starting and sealed construction decide long-term reliability.</p><h3>Documentation buyers receive</h3><ul><li>Product datasheets and installation guidance</li><li>IES / DIM photometric files where applicable</li><li>Declarations and market-specific certification support</li><li>Packing, loading and configuration summaries</li></ul><h3>When to involve our team</h3><p>Send drawings early if the project includes high racking, temperature extremes, washdown zones, DALI grouping or tender-specific compliance. Early review reduces redesign and helps the quotation reflect the actual installation.</p>",
+        "category_cta_title": "Specifying industrial lighting?",
+        "category_cta_text": "Send your layout or mounting heights for a photometric layout and itemised pricing.",
+        "category_cta_button": "Request a quotation"
+      }
+    },
+    {
+      "taxonomy": "product_collection",
+      "name": "Outdoor Lighting",
+      "slug": "outdoor",
+      "description": "IP66 flood and street luminaires for facades, yards, car parks and public roads.",
+      "acf": {
+        "category_overline": "Outdoor & area range",
+        "category_intro": "Flood, street and area luminaires with controlled optics for facades, yards, car parks and access roads.",
+        "category_key_facts": "Protection | IP66\nOptics | Symmetric & asymmetric\nSurge protection | Up to 6 kV\nMounting | Pole, wall & bracket",
+        "category_features": "Controlled distribution | Direct light to surfaces without spill into windows or neighbouring sites.\nExposed-location protection | IP66 housings and surge protection support exterior installations.\nExisting infrastructure | Pole, wall and bracket interfaces can be matched to current installations.\nTender documentation | Road, area and compliance files are maintained for project submissions.",
+        "category_selection_guide": "Define the area | Confirm car park, road, façade, yard or sports-court dimensions.\nSet lighting classes | Check illuminance, uniformity and glare requirements before selecting optics.\nConfirm mounting | Review pole height, arm interface, wall condition and maintenance access.\nAssess exposure | Check water ingress, corrosion, wind load and surge protection needs.\nDocument compliance | Collect market-specific road, energy and safety requirements.",
+        "category_specifications": "Ingress protection | IP66 typical\nSurge protection | Up to 6 kV\nOptics | Asymmetric, road and wide-area options\nMounting | Pole, bracket and wall configurations\nControls | Photocell and scheduling options",
+        "category_applications": "Car parks\nFacades & yards\nAccess roads\nSports courts\nPublic walkways\nIndustrial perimeters",
+        "category_use_cases": "Car parks | Uniform coverage improves visibility, safety and camera performance.\nAccess roads | Road optics control glare while maintaining longitudinal illuminance.\nFacades | Asymmetric beams highlight architectural surfaces without light spill.\nIndustrial yards | Robust housings and high surge protection suit exposed operational areas.",
+        "category_standards": "CE\nRoHS\nIP66\nSurge protection\nME3 road documentation options",
+        "category_process": "Send a site plan | Include pole positions, mounting heights and boundaries.\nConfirm lighting class | Share lux, uniformity and glare requirements.\nReview layouts | We compare optics, mounting positions and control options.\nReceive pricing | Quotations include configuration, lead time and documentation.",
+        "category_checklist": "Site or pole layout\nMounting heights\nIlluminance target\nPole interface\nSurge and corrosion requirements",
+        "category_resources": "Outdoor product range | /products/\nExport certifications guide | /guides/export-certifications/\nContact engineering | /contact/",
+        "category_faq": "Do you quote from a site plan? | Yes, pole positions or a sketch allow us to review optics and mounting positions.\nCan products match existing poles? | Bracket and cable-entry options cover many common pole interfaces.\nWhat warranty applies outdoors? | Warranty is confirmed by product and project, with outdoor drivers and housings documented separately.",
+        "category_long_description": "<p>Outdoor lighting is judged by what happens after installation: glare, spill, uniformity, corrosion, surge events and maintenance access. The right category selection starts with the area to be lit and the environment around it.</p><h2>Designing for exterior conditions</h2><p>Car parks need visual comfort and camera-friendly uniformity. Roads need controlled longitudinal distribution. Facades need precise beams that highlight architecture without nuisance light. Industrial yards combine all of these with wind, water, dust and vibration.</p><h3>Project information to prepare</h3><ul><li>Site dimensions and boundaries</li><li>Pole heights and interfaces</li><li>Target illuminance and uniformity</li><li>Corrosion, wind and surge conditions</li></ul><p>Sharing these details early allows the quotation to include suitable optics, controls and documentation instead of a generic model list.</p>",
+        "category_cta_title": "Planning an outdoor lighting project?",
+        "category_cta_text": "Send pole positions or a site plan for a tailored recommendation.",
+        "category_cta_button": "Request a quotation"
+      }
+    },
+    {
+      "taxonomy": "product_collection",
+      "name": "Commercial Indoor",
+      "slug": "commercial-indoor",
+      "description": "Low-glare panel and recessed luminaires for offices, retail floors and showrooms.",
+      "acf": {
+        "category_overline": "Commercial indoor range",
+        "category_intro": "Low-glare panels and recessed luminaires for offices, retail floors, showrooms and meeting spaces.",
+        "category_key_facts": "Glare | Low UGR options\nDimming | 0–10V options\nInstallation | Grid & solid ceilings\nColour consistency | Controlled bins",
+        "category_features": "Visual comfort | Low-glare optics keep screens, displays and work surfaces comfortable.\nConsistent appearance | Controlled colour bins maintain uniformity across large floors.\nFlexible installation | Options suit exposed grids, solid ceilings and surface applications.\nDaylight-friendly control | Dimming can support occupancy and daylight-linked interiors.",
+        "category_selection_guide": "Define the room type | Separate office, retail, showroom and circulation requirements.\nCheck ceiling type | Confirm exposed-T grid, plasterboard or solid ceiling details.\nSet glare target | Review screen positions, merchandise and viewing angles.\nPlan controls | Decide switching, dimming, occupancy and daylight response.\nConfirm appearance | Check colour temperature, finish and colour consistency.",
+        "category_specifications": "Glare | Low-UGR optics available\nDimming | 0–10V down to 10% options\nMounting | Recessed and surface options\nColour temperature | 3000K / 4000K / 5000K options\nApplications | Offices, retail and showrooms",
+        "category_applications": "Offices\nMeeting rooms\nRetail floors\nShowrooms\nCorridors\nLobbies",
+        "category_use_cases": "Open offices | Low-glare output supports screens and long working hours.\nRetail displays | Controlled colour and distribution keep merchandise visible and consistent.\nMeeting rooms | Dimming supports presentations and multi-use layouts.\nCorridors | Efficient distributions provide comfortable circulation light.",
+        "category_standards": "CE\nRoHS\nFlicker-free drivers\n0-10V dimming options",
+        "category_process": "Send room details | Share dimensions, ceiling type and furniture or display layout.\nConfirm comfort goals | Review glare, colour temperature and dimming expectations.\nSelect options | We propose recessed or surface models and control arrangements.\nPrepare quotation | Pricing is issued with configuration and documentation.",
+        "category_checklist": "Room dimensions\nCeiling type\nScreen or display positions\nColour temperature preference\nDimming and controls",
+        "category_resources": "Commercial indoor products | /products/\nIP ratings explained | /guides/ip-ratings-explained/\nRequest support | /contact/",
+        "category_faq": "Which panel fits a 600 grid? | The 600×600 model is designed for standard exposed-T grid ceilings.\nDo panels flicker on camera? | Flicker-free drivers are available for video, display and camera-sensitive spaces.\nIs emergency lighting available? | Emergency options can be reviewed with the escape-route plan.",
+        "category_long_description": "<p>Commercial indoor lighting affects how people work, browse, meet and move. For offices, glare and flicker matter most. For retail, colour consistency and display contrast matter. For corridors, uniformity and efficient control are usually more important than maximum brightness.</p><h2>Choosing the right interior range</h2><p>Start with the visual task. Screens require controlled glare. Merchandise needs accurate colour and contrast. Circulation areas need comfortable uniformity. The ceiling type then determines whether recessed, grid or surface mounting is appropriate.</p><h3>Useful specification details</h3><ul><li>Room dimensions and ceiling system</li><li>Workplane or display height</li><li>Colour temperature and UGR target</li><li>Occupancy and daylight-control requirements</li></ul><p>With this information, the range can be narrowed quickly and the quotation can include realistic configurations.</p>",
+        "category_cta_title": "Specifying commercial interiors?",
+        "category_cta_text": "Share room dimensions, mounting type and target UGR for a recommendation.",
+        "category_cta_button": "Request a quotation"
+      }
+    },
+    {
+      "taxonomy": "product_collection",
+      "name": "Food-grade & Washdown",
+      "slug": "food-grade",
+      "description": "Sealed tri-proof luminaires for food processing, cold storage and high-pressure washdown areas.",
+      "acf": {
+        "category_overline": "Food-grade & washdown range",
+        "category_intro": "Sealed luminaires for food processing, cold storage, packaging and high-pressure washdown areas.",
+        "category_key_facts": "Protection | IP69K\nCleaning | High-pressure ready\nCold storage | Low-temperature starting\nDocumentation | Audit-ready files",
+        "category_features": "Sealed construction | IP69K housings withstand high-pressure, high-temperature cleaning.\nHygienic surfaces | Smooth designs reduce dust traps and support cleaning regimes.\nCold-store reliability | Drivers are specified for low-temperature starting and stable output.\nAudit support | Material and sealing documentation can support HACCP files.",
+        "category_selection_guide": "Map cleaning zones | Identify direct washdown, splash and dry-cold areas.\nConfirm temperature | Check ambient range, cold-store start and heat dissipation.\nReview materials | Match housings and fixings to cleaning chemicals and corrosion risk.\nPlan installation | Keep mounting accessible for inspection and cleaning cycles.\nPrepare audits | Collect sealing, material and conformity documentation.",
+        "category_specifications": "Ingress protection | IP69K\nCleaning exposure | High-pressure, high-temperature washdown\nAmbient range | Cold-store options available\nHousing | Corrosion-resistant sealed construction\nDocumentation | Material and sealing summaries",
+        "category_applications": "Food processing lines\nCold stores\nPackaging areas\nWashdown zones\nCommercial kitchens\nPharmaceutical-style environments",
+        "category_use_cases": "Processing lines | Sealed housings handle frequent cleaning and moisture exposure.\nCold stores | Low-temperature starting supports reliable operation at depth.\nPackaging areas | Smooth surfaces reduce dust collection around machinery.\nWashdown zones | IP69K construction survives caustic and high-pressure cycles.",
+        "category_standards": "IP69K\nHACCP-ready documentation\nFood-safe material options\nCE\nRoHS",
+        "category_process": "Send cleaning regime | Describe pressure, temperature, chemicals and frequency.\nConfirm layout | Share ceiling type, mounting height and cold-store temperatures.\nReview sealing | We match housings, fixings and documentation to the zone.\nFinalise quotation | Receive configuration, lead time and audit documents.",
+        "category_checklist": "Cleaning pressure and chemicals\nTemperature range\nCeiling and mounting details\nHygiene or HACCP requirements\nCertification and audit documents",
+        "category_resources": "Food-grade products | /products/\nExport certifications guide | /guides/export-certifications/\nContact engineering | /contact/",
+        "category_faq": "What does IP69K cover? | It covers close-range high-pressure, high-temperature washdown beyond common IP66 and IP67 use.\nWhich surface finish should be used? | Food-safe, corrosion-resistant housings are selected according to cleaning chemicals and exposure.\nDo you support audit documentation? | Yes, sealing and material documentation can be supplied for audit files.",
+        "category_long_description": "<p>In food and washdown environments, lighting is part of the hygiene system. A fitting must survive cleaning chemicals, direct jets, condensation, low temperature and repeated thermal change while remaining easy to inspect.</p><h2>Specify by cleaning zone</h2><p>Dry packaging areas, splash zones and direct washdown lines have different risks. The first step is to map where water, chemicals and pressure actually reach the fitting. Cold stores add another layer: starting reliability, material behaviour and maintenance access.</p><h3>Documentation for audits</h3><ul><li>Ingress-protection summary</li><li>Material and sealing information</li><li>Cleaning compatibility notes</li><li>Conformity and test documentation</li></ul><p>Providing these details with the enquiry helps ensure the selected product is suitable for both operation and inspection.</p>",
+        "category_cta_title": "Specifying washdown lighting?",
+        "category_cta_text": "Send the cleaning regime and layout for a sealed, audit-ready recommendation.",
+        "category_cta_button": "Request a quotation"
+      }
+    }
+  ],
+  "products": [
+    {
+      "title": "UFO LED High Bay 150W",
+      "slug": "ufo-highbay-150w",
+      "excerpt": "Compact 150W high bay with 22,500 lm output for 8–12 m mounting heights in warehouses and production halls.",
+      "content": "<p>The UFO series replaces 400W metal halide fittings one-for-one. A die-cast aluminium body and passive cooling keep junction temperatures low, while the standard 60° and 90° beam covers racking aisles and open production floors.</p><p>Drivers and boards are accessible from the rear cover, so on-site maintenance does not require removing the whole fitting.</p><h2>Project documentation</h2><p>Use this rich-text area for longer product explanations, application photos, packaging details, factory evidence, certification summaries and tables. The Starter keeps this editor free-form so marketing teams can describe each product without changing code.</p><h3>Recommended content</h3><ul><li>Application and installation notes</li><li>Material, finish or configuration options</li><li>Packing, loading and maintenance details</li><li>Certification or test evidence</li></ul>",
+      "terms": [
+        "industrial"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Capacity",
+            "value": "150 W"
+          },
+          {
+            "label": "Efficiency",
+            "value": "150 lm/W"
+          },
+          {
+            "label": "Protection",
+            "value": "IP65"
+          },
+          {
+            "label": "Warranty",
+            "value": "5 years"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Luminous flux",
+            "value": "22,500 lm"
+          },
+          {
+            "label": "CCT options",
+            "value": "4000 K / 5000 K / 5700 K"
+          },
+          {
+            "label": "CRI",
+            "value": ">80"
+          },
+          {
+            "label": "Beam angles",
+            "value": "60° / 90° / 120°"
+          },
+          {
+            "label": "Surge protection",
+            "value": "4 kV"
+          },
+          {
+            "label": "Certifications",
+            "value": "CE, RoHS, SAA (option)"
+          }
+        ],
+        "product_cta_label": "Request pricing for this model",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Can this product be configured for a project?",
+            "value": "Yes. Send the application details and target specification for a project-specific recommendation."
+          },
+          {
+            "label": "Which documents are supplied?",
+            "value": "Datasheets, installation guidance and certification documents are available before shipment."
+          },
+          {
+            "label": "How is pricing confirmed?",
+            "value": "Share the quantity and delivery window; the export team returns an itemised quotation."
+          }
+        ],
+        "product_details_title": "Product details"
+      }
+    },
+    {
+      "title": "Linear LED High Bay 100W",
+      "slug": "linear-highbay-100w",
+      "excerpt": "100W linear high bay with wide beam for aisle racking, cold stores and workshop benches.",
+      "content": "<p>The linear form factor puts light where narrow aisles need it, reducing fixture count in racking layouts. An optional emergency kit maintains 10% output for 90 minutes.</p><h2>Project documentation</h2><p>Use this rich-text area for longer product explanations, application photos, packaging details, factory evidence, certification summaries and tables. The Starter keeps this editor free-form so marketing teams can describe each product without changing code.</p><h3>Recommended content</h3><ul><li>Application and installation notes</li><li>Material, finish or configuration options</li><li>Packing, loading and maintenance details</li><li>Certification or test evidence</li></ul>",
+      "terms": [
+        "industrial"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Capacity",
+            "value": "100 W"
+          },
+          {
+            "label": "Efficiency",
+            "value": "145 lm/W"
+          },
+          {
+            "label": "Protection",
+            "value": "IP65"
+          },
+          {
+            "label": "Warranty",
+            "value": "5 years"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Luminous flux",
+            "value": "14,500 lm"
+          },
+          {
+            "label": "CCT options",
+            "value": "4000 K / 5000 K"
+          },
+          {
+            "label": "CRI",
+            "value": ">80"
+          },
+          {
+            "label": "Emergency option",
+            "value": "90 min / 10%"
+          },
+          {
+            "label": "Operating temperature",
+            "value": "-30 °C to +45 °C"
+          }
+        ],
+        "product_cta_label": "Request pricing for this model",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Can this product be configured for a project?",
+            "value": "Yes. Send the application details and target specification for a project-specific recommendation."
+          },
+          {
+            "label": "Which documents are supplied?",
+            "value": "Datasheets, installation guidance and certification documents are available before shipment."
+          },
+          {
+            "label": "How is pricing confirmed?",
+            "value": "Share the quantity and delivery window; the export team returns an itemised quotation."
+          }
+        ],
+        "product_details_title": "Product details"
+      }
+    },
+    {
+      "title": "LED Flood Light 200W",
+      "slug": "led-flood-200w",
+      "excerpt": "200W IP66 flood light with asymmetric optic for facades, yards and sports courts.",
+      "content": "<p>A tempered glass lens and marine-grade coating make the flood series suitable for coastal installations. The asymmetric optic limits spill light towards neighbours and roads.</p><h2>Project documentation</h2><p>Use this rich-text area for longer product explanations, application photos, packaging details, factory evidence, certification summaries and tables. The Starter keeps this editor free-form so marketing teams can describe each product without changing code.</p><h3>Recommended content</h3><ul><li>Application and installation notes</li><li>Material, finish or configuration options</li><li>Packing, loading and maintenance details</li><li>Certification or test evidence</li></ul>",
+      "terms": [
+        "outdoor"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Capacity",
+            "value": "200 W"
+          },
+          {
+            "label": "Efficiency",
+            "value": "140 lm/W"
+          },
+          {
+            "label": "Protection",
+            "value": "IP66"
+          },
+          {
+            "label": "Warranty",
+            "value": "5 years"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Luminous flux",
+            "value": "28,000 lm"
+          },
+          {
+            "label": "Optics",
+            "value": "Asymmetric 30°×70° / 60° / 90°"
+          },
+          {
+            "label": "Surge protection",
+            "value": "6 kV"
+          },
+          {
+            "label": "Corrosion class",
+            "value": "C5-M coating option"
+          }
+        ],
+        "product_cta_label": "Request pricing for this model",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Can this product be configured for a project?",
+            "value": "Yes. Send the application details and target specification for a project-specific recommendation."
+          },
+          {
+            "label": "Which documents are supplied?",
+            "value": "Datasheets, installation guidance and certification documents are available before shipment."
+          },
+          {
+            "label": "How is pricing confirmed?",
+            "value": "Share the quantity and delivery window; the export team returns an itemised quotation."
+          }
+        ],
+        "product_details_title": "Product details"
+      }
+    },
+    {
+      "title": "LED Street Light 120W",
+      "slug": "street-light-120w",
+      "excerpt": "120W road luminaire with tool-free maintenance and ME3 lighting class compliance.",
+      "content": "<p>Designed for municipal retrofits, the street series accepts 3–5 m arms and standard NEMA/Zhaga sockets for future smart-city upgrades.</p><h2>Project documentation</h2><p>Use this rich-text area for longer product explanations, application photos, packaging details, factory evidence, certification summaries and tables. The Starter keeps this editor free-form so marketing teams can describe each product without changing code.</p><h3>Recommended content</h3><ul><li>Application and installation notes</li><li>Material, finish or configuration options</li><li>Packing, loading and maintenance details</li><li>Certification or test evidence</li></ul>",
+      "terms": [
+        "outdoor"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Capacity",
+            "value": "120 W"
+          },
+          {
+            "label": "Efficiency",
+            "value": "150 lm/W"
+          },
+          {
+            "label": "Protection",
+            "value": "IP66"
+          },
+          {
+            "label": "Warranty",
+            "value": "5 years"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Luminous flux",
+            "value": "18,000 lm"
+          },
+          {
+            "label": "Pole interface",
+            "value": "Ø48/60 mm arms"
+          },
+          {
+            "label": "Control socket",
+            "value": "NEMA / Zhaga (option)"
+          },
+          {
+            "label": "Certifications",
+            "value": "CE, ENEC-ready design"
+          }
+        ],
+        "product_cta_label": "Request pricing for this model",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Can this product be configured for a project?",
+            "value": "Yes. Send the application details and target specification for a project-specific recommendation."
+          },
+          {
+            "label": "Which documents are supplied?",
+            "value": "Datasheets, installation guidance and certification documents are available before shipment."
+          },
+          {
+            "label": "How is pricing confirmed?",
+            "value": "Share the quantity and delivery window; the export team returns an itemised quotation."
+          }
+        ],
+        "product_details_title": "Product details"
+      }
+    },
+    {
+      "title": "LED Panel 600×600",
+      "slug": "led-panel-600",
+      "excerpt": "Low-glare recessed panel with UGR below 19 for offices and retail floors, 0-10V dimming.",
+      "content": "<p>A micro-prismatic diffuser keeps UGR below 19 for screen-heavy workspaces. The frame is compatible with standard 600×600 grid ceilings and surface-mount kits.</p><h2>Project documentation</h2><p>Use this rich-text area for longer product explanations, application photos, packaging details, factory evidence, certification summaries and tables. The Starter keeps this editor free-form so marketing teams can describe each product without changing code.</p><h3>Recommended content</h3><ul><li>Application and installation notes</li><li>Material, finish or configuration options</li><li>Packing, loading and maintenance details</li><li>Certification or test evidence</li></ul>",
+      "terms": [
+        "commercial-indoor"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Capacity",
+            "value": "40 W"
+          },
+          {
+            "label": "Efficiency",
+            "value": "130 lm/W"
+          },
+          {
+            "label": "Protection",
+            "value": "IP44"
+          },
+          {
+            "label": "Warranty",
+            "value": "5 years"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Luminous flux",
+            "value": "5,200 lm"
+          },
+          {
+            "label": "UGR",
+            "value": "Below 19"
+          },
+          {
+            "label": "Dimming",
+            "value": "0–10V / DALI (option)"
+          },
+          {
+            "label": "Lifetime",
+            "value": "L80B10 @ 50,000 h"
+          }
+        ],
+        "product_cta_label": "Request pricing for this model",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Can this product be configured for a project?",
+            "value": "Yes. Send the application details and target specification for a project-specific recommendation."
+          },
+          {
+            "label": "Which documents are supplied?",
+            "value": "Datasheets, installation guidance and certification documents are available before shipment."
+          },
+          {
+            "label": "How is pricing confirmed?",
+            "value": "Share the quantity and delivery window; the export team returns an itemised quotation."
+          }
+        ],
+        "product_details_title": "Product details"
+      }
+    },
+    {
+      "title": "Tri-Proof LED 40W",
+      "slug": "tri-proof-40w",
+      "excerpt": "Sealed IP69K tri-proof luminaire for food processing, cold stores and washdown areas.",
+      "content": "<p>Food-grade gaskets and stainless clips survive daily high-pressure washdowns, and the smooth housing leaves no dust traps. Connection is through rear cable glands with through-wiring.</p><h2>Project documentation</h2><p>Use this rich-text area for longer product explanations, application photos, packaging details, factory evidence, certification summaries and tables. The Starter keeps this editor free-form so marketing teams can describe each product without changing code.</p><h3>Recommended content</h3><ul><li>Application and installation notes</li><li>Material, finish or configuration options</li><li>Packing, loading and maintenance details</li><li>Certification or test evidence</li></ul>",
+      "terms": [
+        "food-grade"
+      ],
+      "acf": {
+        "quick_specs": [
+          {
+            "label": "Capacity",
+            "value": "40 W"
+          },
+          {
+            "label": "Efficiency",
+            "value": "140 lm/W"
+          },
+          {
+            "label": "Protection",
+            "value": "IP69K"
+          },
+          {
+            "label": "Warranty",
+            "value": "5 years"
+          }
+        ],
+        "spec_table": [
+          {
+            "label": "Luminous flux",
+            "value": "5,600 lm"
+          },
+          {
+            "label": "Housing",
+            "value": "PC body, stainless clips"
+          },
+          {
+            "label": "Operating temperature",
+            "value": "-30 °C to +50 °C"
+          },
+          {
+            "label": "Certifications",
+            "value": "CE, RoHS, HACCP-ready design"
+          }
+        ],
+        "product_cta_label": "Request pricing for this model",
+        "related_products": [],
+        "product_faq": [
+          {
+            "label": "Can this product be configured for a project?",
+            "value": "Yes. Send the application details and target specification for a project-specific recommendation."
+          },
+          {
+            "label": "Which documents are supplied?",
+            "value": "Datasheets, installation guidance and certification documents are available before shipment."
+          },
+          {
+            "label": "How is pricing confirmed?",
+            "value": "Share the quantity and delivery window; the export team returns an itemised quotation."
+          }
+        ],
+        "product_details_title": "Product details"
+      }
+    }
+  ],
+  "industries": [
+    {
+      "title": "Warehouse & Logistics Lighting",
+      "slug": "warehouse-lighting",
+      "excerpt": "High bay layouts that cut fixture count in narrow racking aisles and survive 24/7 dock operation.",
+      "content": "<p>We size high bay layouts from racking drawings, not generic spacing rules. Linear optics in aisles and UFO fittings at docks give the cleanest energy-per-lux result.</p>",
+      "acf": {
+        "challenge": "Narrow racking aisles waste light from round high bays, while 24/7 dock operation punishes drivers that cannot handle frequent switching.",
+        "outcome": "A typical 10,000 m² retrofit reduces connected load by 55–65% and pays back in 14–24 months at European industrial tariffs."
+      }
+    },
+    {
+      "title": "Parking & Exterior Area Lighting",
+      "slug": "parking-lighting",
+      "excerpt": "Spill-light controlled floods and street fittings for car parks, yards and access roads.",
+      "content": "<p>Car park and yard projects usually fail on spill light and glare complaints, not on lux numbers. We select asymmetric optics per pole position and verify beam edges against site boundaries.</p>",
+      "acf": {
+        "challenge": "Open car parks need uniform ground lighting without throwing light into neighbouring residential windows.",
+        "outcome": "Asymmetric distributions keep boundary spill below EPL limits while cutting pole count on most sites."
+      }
+    },
+    {
+      "title": "Retail & Supermarket Lighting",
+      "slug": "retail-lighting",
+      "excerpt": "Low-glare panels and accent lighting that keep shelves bright without washing out displays.",
+      "content": "<p>Retail lighting has two jobs: keep UGR below 19 for staff comfort, and keep colour consistent across fresh food zones. We combine panels for ambient light with high-CRI options where merchandising needs it.</p>",
+      "acf": {
+        "challenge": "Open ceiling retail spaces mix office-style comfort requirements with food-zone colour rendering rules.",
+        "outcome": "Panel grids at 300–400 lux with targeted high-CRI zones keep both facilities managers and merchandisers satisfied."
+      }
+    }
+  ],
+  "guides": [
+    {
+      "title": "How to Choose LED High Bay Wattage",
+      "slug": "choose-high-bay-wattage",
+      "excerpt": "A four-step method for sizing high bay wattage from mounting height, lux targets and racking layout.",
+      "content": "<h2>Start from lux, not wattage</h2><p>Define the task first: 150–200 lux for storage, 300 lux for packing, 500 lux for fine assembly. Wattage is only a consequence of the required lumens and the fitting's efficacy.</p><h2>Convert height to beam choice</h2><p>Below 6 m use wide beams; 8–12 m suits 60°–90° UFO optics; above 12 m tighten the beam and raise wattage per fitting instead of adding fixtures.</p><h2>Check the racking layout</h2><p>In aisles narrower than 4 m, linear optics beat round fittings on uniformity and fixture count.</p><h2>Validate the payback</h2><p>Compare connected load and annual hours; most industrial retrofits pay back in under two years.</p>"
+    },
+    {
+      "title": "IP Ratings Explained for Lighting Buyers",
+      "slug": "ip-ratings-explained",
+      "excerpt": "What IP65, IP66 and IP69K actually protect against, and which one your project needs.",
+      "content": "<h2>The two digits</h2><p>The first digit covers solids and dust, the second covers water. IP6x means dust-tight; the second digit scales from dripping water (3) to high-pressure jets (6) and washdown (9K).</p><h2>Common mistakes</h2><p>IP65 is not automatically better than IP66 for every project: IP66 focuses on heavy seas and jets, while IP69K adds close-range high-temperature washdown. Food plants should specify IP69K explicitly.</p><h2>Match rating to location</h2><p>Dry indoor: IP44. Covered outdoor: IP65. Open yard: IP66. Food processing and cold store washdown: IP69K.</p>"
+    },
+    {
+      "title": "Export Certifications: CE, SAA and ETL",
+      "slug": "export-certifications",
+      "excerpt": "Which certifications European, Australian and North American buyers ask for, and how we document them.",
+      "content": "<h2>Europe</h2><p>CE marking covers EMC and LVD directives; ENEC is a voluntary quality mark that tender documents increasingly reference.</p><h2>Australia and New Zealand</h2><p>SAA approval is required for luminaires sold into Australia. We ship test reports with container documents to smooth customs checks.</p><h2>North America</h2><p>ETL or UL listing is the practical baseline, plus DLC listing where utility rebate programmes apply.</p><h2>Documentation we provide</h2><p>Every project ships with declarations of conformity, test reports and warranty terms in a single PDF pack.</p>"
+    }
+  ],
+  "news": [
+    {
+      "title": "Your Company Opens Third Production Line",
+      "slug": "company-third-production-line",
+      "excerpt": "The new line doubles monthly high bay capacity for European and Australian projects.",
+      "content": "<p>Your Company has commissioned a third automated production line, lifting high bay output to 40,000 units per month. The line adds in-house driver burn-in testing for every batch.</p>"
+    }
+  ],
+  "pages": {
+    "home": {
+      "title": "Industrial LED Lighting Manufacturer for Global Projects",
+      "slug": "home",
+      "content": "<p>Your Company engineers high bay, flood and street luminaires for distributors, electrical contractors and project tenders across Europe, Australia and North America.</p><p>Every project is sized from real drawings — racking layouts, pole positions, ceiling heights — and ships with certification packs, DIM/IES files and a 5-year warranty.</p>",
+      "excerpt": "Export-ready products for distributors, contractors and project buyers."
+    },
+    "about": {
+      "title": "About Your Company",
+      "slug": "about",
+      "content": "<h2>Who we are</h2><p>Your Company is a demonstration brand assembled for this acceptance site: a factory-backed LED luminaire supplier serving wholesale distributors and project contractors.</p><h2>How we work with project buyers</h2><p>Send drawings or a lighting schedule; we return a photometric layout, an itemised quotation and certification documents within three working days.</p><h2>Quality and compliance</h2><p>Production runs include driver burn-in testing, and every shipment carries declarations of conformity with a five-year warranty.</p>"
+    },
+    "contact": {
+      "title": "Contact & Request for Quotation",
+      "slug": "contact",
+      "content": "<p>Send your drawings, a lighting schedule or a simple description of the project. Our export team replies with photometric recommendations and itemised pricing within one working day.</p>[starter_rfq_form]",
+      "acf": {
+        "contact_intro": "Send project details and receive a direct response from the responsible team.",
+        "contact_path_quote_title": "Request a quotation",
+        "contact_path_quote_description": "Send specifications, quantities and delivery requirements.",
+        "contact_path_quote_action": "Start RFQ",
+        "contact_path_project_title": "OEM / ODM project",
+        "contact_path_project_description": "Share drawings, target market and configuration requirements.",
+        "contact_path_project_action": "Discuss project",
+        "contact_path_visit_title": "Audit or factory visit",
+        "contact_path_visit_description": "Arrange production, QC and packaging information for your review.",
+        "contact_path_visit_action": "Send request",
+        "contact_checklist": "Product type and application\nQuantity and delivery window\nTarget market or certification requirement\nDrawings, schedule or a short project brief",
+        "form_title": "Request for quotation",
+        "form_note": "Attachments and detailed specifications are welcome.",
+        "contact_process": "Review | We check the application, specification and market requirements.\nClarify | We ask for drawings or missing commercial details if needed.\nProposal | You receive suitable configurations and itemised pricing.\nSupport | Documentation, samples or production planning can follow."
+      }
+    },
+    "news": {
+      "title": "News & insights",
+      "slug": "news",
+      "excerpt": "Factory updates, certification news and practical notes for export buyers.",
+      "content": ""
+    }
+  },
+  "global_options": {
+    "factory_stats": "3 lines | Automated SMT, assembly and burn-in\n40k / mo | High bay output capacity\n100% | Driver burn-in before packing\n5 years | Warranty on every luminaire",
+    "factory_capabilities": "Automated production | Three lines with in-house SMT, assembly and ageing.\nDriver burn-in | Every batch completes a full-power burn-in before packing.\nPhotometric lab | Photometry verified for each SKU; files maintained with revisions.\nCertification handling | Declarations and reports prepared with shipping documents.\nOEM / ODM | Private labels, cable lengths and optics configured from drawings.\nExport logistics | Container loading, documentation packs and market compliance.",
+    "response_promise": "Every enquiry receives a human reply within one working day.",
+    "about_cta_title": "See the quality yourself",
+    "about_cta_text": "Request a sample or visit our production line.",
+    "about_cta_button": "Contact export team",
+    "product_archive_description": "A distributor-ready catalogue with project-rated products, specifications and documentation.",
+    "industry_archive_description": "Application-led recommendations for common commercial and industrial projects.",
+    "guide_archive_description": "Practical buying and specification guides for international project buyers.",
+    "news_archive_description": "Company, production and product updates.",
+    "not_found_description": "The page may have moved. Use the routes below to return to the catalogue.",
+    "factory_intro": "A factory-controlled production workflow helps buyers stabilise quality, documentation and delivery across repeat projects.",
+    "factory_certifications": "ISO 9001-ready process\nCE\nRoHS\nSAA\nETL options\nDALI / 0-10V",
+    "factory_process": "Specification review | Confirm application, environment, standards and project constraints.\nProduction planning | Match configuration, components and capacity to the confirmed order.\nAssembly & testing | Complete assembly, ageing, driver burn-in and photometric checks.\nPacking & export | Prepare documentation, packing and loading support for destination markets.",
+    "factory_quality_tests": "Incoming component inspection\nDriver burn-in testing\nPhotometric and colour checks\nFinal assembly inspection\nExport packing review",
+    "factory_markets": "EU / AU / NA export projects"
+  },
+  "page_templates": {
+    "about": "page-templates/about.php",
+    "contact": "page-templates/contact.php"
+  }
+}

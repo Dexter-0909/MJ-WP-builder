@@ -1,0 +1,112 @@
+{
+  "title": "Precision Components Demo",
+  "description": "Illustrative drawing-led B2B component manufacturer showroom; replace all demo content before publication.",
+  "livePages": [
+    "/",
+    "/products/",
+    "/products/demo-s01-custom-shaft/",
+    "/products/demo-h02-machined-housing/",
+    "/products/demo-a03-assembly-kit/",
+    "/product-category/precision-components/",
+    "/product-category/turned-shafts/",
+    "/product-category/milled-housings/",
+    "/product-category/assembly-kits/",
+    "/news/",
+    "/about/",
+    "/contact/",
+    "/machined-part-rfq-checklist/",
+    "/critical-dimensions-supplier-quotes/"
+  ],
+  "screenshotModes": {
+    "smoke": [
+      "/",
+      "/products/",
+      "/product-category/turned-shafts/",
+      "/products/demo-s01-custom-shaft/",
+      "/contact/",
+      "/machined-part-rfq-checklist/",
+      "/critical-dimensions-supplier-quotes/"
+    ],
+    "templates": [
+      "/",
+      "/products/",
+      "/product-category/precision-components/",
+      "/product-category/turned-shafts/",
+      "/products/demo-s01-custom-shaft/",
+      "/about/",
+      "/contact/",
+      "/machined-part-rfq-checklist/",
+      "/critical-dimensions-supplier-quotes/"
+    ],
+    "full": [
+      "/",
+      "/products/",
+      "/products/demo-s01-custom-shaft/",
+      "/products/demo-h02-machined-housing/",
+      "/products/demo-a03-assembly-kit/",
+      "/product-category/precision-components/",
+      "/product-category/turned-shafts/",
+      "/product-category/milled-housings/",
+      "/product-category/assembly-kits/",
+      "/news/",
+      "/about/",
+      "/contact/",
+      "/machined-part-rfq-checklist/",
+      "/critical-dimensions-supplier-quotes/"
+    ]
+  },
+  "contentMarkers": [
+    "Precision Components Demo"
+  ],
+  "contentCounts": [
+    {
+      "label": "Products",
+      "postType": "starter_product",
+      "expected": 3
+    },
+    {
+      "label": "Product categories",
+      "postType": "product_collection",
+      "expected": 4,
+      "kind": "term"
+    }
+  ],
+  "media": {
+    "sources": [
+      {
+        "name": "showroom-products",
+        "path": "content/showroom-media/products"
+      }
+    ]
+  },
+  "seo": {
+    "organization": "Precision Components Demo",
+    "postTypes": [
+      {
+        "name": "post",
+        "sitemap": true,
+        "metaBox": true,
+        "richSnippet": "article"
+      },
+      {
+        "name": "page",
+        "sitemap": true,
+        "metaBox": true
+      },
+      {
+        "name": "starter_product",
+        "sitemap": true,
+        "metaBox": true,
+        "richSnippet": "product"
+      }
+    ],
+    "taxonomies": [
+      {
+        "name": "product_collection",
+        "sitemap": true,
+        "metaBox": true
+      }
+    ],
+    "noindex": []
+  }
+}

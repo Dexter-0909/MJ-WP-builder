@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "business": {
+    "name": "",
+    "summary": "",
+    "contactEmail": ""
+  },
+  "buyers": [],
+  "conversionGoal": "rfq",
+  "productFamilies": [],
+  "factoryEvidence": [],
+  "pages": [
+    {"path": "/", "buyerTask": "", "status": "draft"},
+    {"path": "/products/", "buyerTask": "", "status": "draft"},
+    {"path": "/about/", "buyerTask": "", "status": "draft"},
+    {"path": "/contact/", "buyerTask": "", "status": "draft"}
+  ],
+  "design": {
+    "preset": "catalogue",
+    "brand": {"primary": "#202826", "accent": "#215D50", "surface": "#F2F4F3"}
+  },
+  "contentSources": []
+}
